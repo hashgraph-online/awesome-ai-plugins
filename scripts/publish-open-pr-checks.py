@@ -90,7 +90,11 @@ def guard_candidates_for_items(items: list[dict[str, object]], token: str) -> li
         owner, repo = item.get("owner"), item.get("repo")
         if not all(isinstance(value, str) and NAME_RE.fullmatch(value) for value in (owner, repo)):
             continue
-        signals = guard_signals(source_readme(owner, repo, token))
+        declared = item.get("guard_signals")
+        if isinstance(declared, list) and all(isinstance(signal, str) for signal in declared):
+            signals = tuple(declared)
+        else:
+            signals = guard_signals(source_readme(owner, repo, token))
         if signals:
             candidates.append({"owner": owner, "repo": repo, "signals": signals})
     return candidates
@@ -884,7 +888,7 @@ def publish_check(
 
     conclusion, check_title, summary = check_summary(result, scanner_jobs)
     pr_reports = (reports or {}).get(number)
-    guard_candidates = guard_candidates_for_items(pr_reports or [], token) if result.get("state") == "scan" else []
+    guard_candidates = guard_candidates_for_items(result.get("contributions", []), token) if result.get("state") == "scan" else []
     rendered = summary
     if result.get("state") == "scan" and pr_reports:
         scores = [item["report"]["score"] for item in pr_reports if item["report"] is not None]

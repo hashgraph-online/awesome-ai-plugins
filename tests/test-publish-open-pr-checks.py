@@ -365,6 +365,14 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertEqual(candidates[0]["signals"], ("receipts", "reconciliation"))
         self.assertEqual(api.call_args.args[:2], ("owner/plugin", "/readme"))
 
+    def test_guard_detector_prefers_validator_metadata(self):
+        with patch.object(MODULE, "github_api", side_effect=AssertionError("metadata should avoid another API read")):
+            candidates = MODULE.guard_candidates_for_items(
+                [{"owner": "owner", "repo": "plugin", "guard_signals": ["approval-controls"]}],
+                "token",
+            )
+        self.assertEqual(candidates[0]["signals"], ("approval-controls",))
+
     def test_merged_and_closed_comments_do_not_ask_for_a_push(self):
         merged = self.render({**self.scan_result(), "pr_state": "merged"}, "success",
                              [self.scan_report(score=88, findings=[])])
