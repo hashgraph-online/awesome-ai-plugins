@@ -127,6 +127,14 @@ class ValidateContributionTests(unittest.TestCase):
             evidence = MODULE.validate_ecosystem_entry(contribution(), "main")
         self.assertEqual(evidence.surfaces, ("agent-skills",))
 
+    def test_ecosystem_validation_records_guard_signals_from_readme(self) -> None:
+        tree = {"tree": [{"path": ".mcp.json"}]}
+        with patch.object(MODULE, "github_json", return_value=tree), patch.object(
+            MODULE, "content_file", return_value="Writes use reconciliation and produce signed receipts."
+        ):
+            evidence = MODULE.validate_ecosystem_entry(contribution(), "main")
+        self.assertEqual(evidence.guard_signals, ("receipts", "reconciliation"))
+
     def test_ecosystem_validation_rejects_repository_without_extension_surface(self) -> None:
         with patch.object(MODULE, "github_json", return_value={"tree": []}), patch.object(
             MODULE, "content_file", return_value="A Python library."

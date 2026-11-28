@@ -70,6 +70,7 @@ class EcosystemEvidence:
     """Recognized install or integration surfaces in a source repository."""
 
     surfaces: tuple[str, ...]
+    guard_signals: tuple[str, ...] = ()
 
     @property
     def has_skill(self) -> bool:
@@ -411,6 +412,19 @@ INSTALL_EVIDENCE_RE = re.compile(
     r"model\s+context\s+protocol|(?:claude|codex|grok|kimi|herdr|opencode)\s+plugin|"
     r"dsh\s+plugin)"
 )
+GUARD_SIGNAL_PATTERNS = (
+    ("system-of-record", re.compile(r"\bsystem of record\b", re.I)),
+    ("write-verification", re.compile(r"\b(?:verify|verif(?:ies|y|ied|ication))\b.{0,40}\bwrite|\bwrite.{0,40}\bverif", re.I | re.S)),
+    ("receipts", re.compile(r"\b(?:write|audit|signed|proof)\s+receipts?\b|\breceipts?\b", re.I)),
+    ("reconciliation", re.compile(r"\breconcil(?:e|iation|ing|es)\b|\bstate integrity\b", re.I)),
+    ("approval-controls", re.compile(r"\b(?:approval|approvals|approval gate|human[- ]in[- ]the[- ]loop)\b", re.I)),
+    ("drift-detection", re.compile(r"\b(?:drift detection|detect(?:s|ing)? drift|capability drift)\b", re.I)),
+    ("audit-trail", re.compile(r"\baudit trail\b|\bprovenance\b", re.I)),
+)
+
+
+def guard_signals(text: str) -> tuple[str, ...]:
+    return tuple(label for label, pattern in GUARD_SIGNAL_PATTERNS if pattern.search(text))
 
 
 def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -> EcosystemEvidence:
@@ -449,7 +463,7 @@ def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -
         readme = ""
     if INSTALL_EVIDENCE_RE.search(readme):
         surfaces.add("documented-install")
-    return EcosystemEvidence(tuple(sorted(surfaces)))
+    return EcosystemEvidence(tuple(sorted(surfaces)), guard_signals(readme))
 
 
 def validate_ecosystem_entry(
@@ -727,13 +741,13 @@ def scan_open_pull_requests(
             continue
 
         report_lines.append(f"- **{prefix}**")
-        scanner_contributions: list[dict[str, str]] = []
+        scanner_contributions: list[dict[str, object]] = []
         catalog_failures: list[str] = []
         for entry in entries:
             contribution = f"{entry.owner}/{entry.repo}"
             try:
                 default_branch = ensure_public_github_repository(entry)
-                validate_ecosystem_entry(entry, default_branch)
+                evidence = validate_ecosystem_entry(entry, default_branch)
             except ValidationError as error:
                 catalog_failures.append(str(error))
                 report_lines.append(f"  - `{contribution}`: **FAIL** — {error}")
@@ -746,6 +760,8 @@ def scan_open_pull_requests(
             }
             if default_branch:
                 scanner_contribution["default_branch"] = default_branch
+            if evidence.guard_signals:
+                scanner_contribution["guard_signals"] = list(evidence.guard_signals)
             scanner_contributions.append(scanner_contribution)
             matrix.append(
                 {
