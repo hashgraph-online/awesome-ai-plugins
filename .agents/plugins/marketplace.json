@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -3878,6 +3878,21 @@
       "repo": "axonflow-codex-plugin",
       "url": "https://github.com/getaxonflow/axonflow-codex-plugin",
       "install_url": "https://raw.githubusercontent.com/getaxonflow/axonflow-codex-plugin/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "B2B Market & Lead Intelligence",
+      "displayName": "B2B Market & Lead Intelligence",
+      "description": "15 portable B2B intelligence Agent Skills, zero-key public pipelines (Google News URL decoding, UK Gov Tenders, ClinicalTrials.gov), n8n/Make blueprints, and optional APIFY_TOKEN batch scrapers.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "truonggiang0111",
+      "repo": "b2b-ai-mcp-skills",
+      "url": "https://github.com/truonggiang0111/b2b-ai-mcp-skills",
+      "install_url": "https://raw.githubusercontent.com/truonggiang0111/b2b-ai-mcp-skills/HEAD/plugin.json"
     },
     {
       "name": "BabelDOC PDF Translate",
@@ -10001,6 +10016,17 @@
       "installation_url": "https://github.com/Dunphil692/antigravity-context-meter#readme"
     },
     {
+      "name": "Antigravity Meta Plugin Kit",
+      "displayName": "Antigravity Meta Plugin Kit",
+      "description": "Zero-dependency Node 20+ plugin authoring toolkit for Google Antigravity (CLI, Desktop, IDE) with 7 scaffold profiles, an 11-module offline linter, read-only local doctor, drift radar, fail-open hook SDK, 11 skills, and 3 isolated subagents",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "sipki-tech",
+      "repo": "antigravity-meta-plugin-kit",
+      "url": "https://github.com/sipki-tech/antigravity-meta-plugin-kit",
+      "installation_url": "https://github.com/sipki-tech/antigravity-meta-plugin-kit#readme"
+    },
+    {
       "name": "Antigravity Pet",
       "displayName": "Antigravity Pet",
       "description": "Native Windows & macOS pixel desktop pet for Google Antigravity \u2014 6 animated pets, live agent status sync, click to jump back to chat",
@@ -10010,6 +10036,17 @@
       "repo": "antigravity-pet",
       "url": "https://github.com/Wlaeg/antigravity-pet",
       "installation_url": "https://github.com/Wlaeg/antigravity-pet#readme"
+    },
+    {
+      "name": "Antigravity Research Kit",
+      "displayName": "Antigravity Research Kit",
+      "description": "Zero-dependency, zero-API-key multi-agent deep research plugin for Google Antigravity (CLI, Desktop, IDE) pairing parallel research scouts, an adversarial Red-Team verifier, an offline editorial writer with ADR profiles, and a citation-auditing CLI",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "sipki-tech",
+      "repo": "antigravity-research-kit",
+      "url": "https://github.com/sipki-tech/antigravity-research-kit",
+      "installation_url": "https://github.com/sipki-tech/antigravity-research-kit#readme"
     },
     {
       "name": "Aplica",
@@ -21953,6 +21990,21 @@
       "install_url": "https://raw.githubusercontent.com/tlgrcli/tlgr/HEAD/plugin/.claude-plugin/plugin.json"
     },
     {
+      "name": "TokenDefrag",
+      "displayName": "TokenDefrag",
+      "description": "Go CLI that estimates potential context-token savings from local Claude Code and OpenCode session history, with a Claude Code wrapper and an OpenCode V2 plugin that measure live requests in shadow mode without rewriting them",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "standalone",
+      "ecosystems": [
+        "standalone",
+        "opencode"
+      ],
+      "owner": "yuseferi",
+      "repo": "token-defrag",
+      "url": "https://github.com/yuseferi/token-defrag"
+    },
+    {
       "name": "Toolbox POD",
       "displayName": "Toolbox POD",
       "description": "MCP server: hosted, closed-source server at `https://mcp.toolboxpod.com/mcp` (OAuth sign-in) to design custom tees and hoodies, see mockups, and order prints made and shipped from Utah, with a Claude Code plugin, Cursor plugin, Grok plugin and Gemini CLI extension in the repository",
@@ -23846,21 +23898,6 @@
       "repo": "RTL_OpenCode",
       "url": "https://github.com/programmer-1998/RTL_OpenCode",
       "installation_url": "https://github.com/programmer-1998/RTL_OpenCode#readme"
-    },
-    {
-      "name": "TokenDefrag",
-      "displayName": "TokenDefrag",
-      "description": "OpenCode V2 plugin that estimates potential context-token savings on live requests in shadow mode without rewriting them",
-      "category": "OpenCode Plugins",
-      "source": "awesome-ai-plugins",
-      "platform": "opencode",
-      "ecosystems": [
-        "opencode"
-      ],
-      "owner": "yuseferi",
-      "repo": "token-defrag",
-      "url": "https://github.com/yuseferi/token-defrag",
-      "installation_url": "https://github.com/yuseferi/token-defrag#readme"
     }
   ]
 }

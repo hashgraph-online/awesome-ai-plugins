@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-11-28",
-  "total": 1650,
+  "last_updated": "2026-11-29",
+  "total": 1653,
   "platforms": [
     "codex",
     "grok",
@@ -3636,6 +3636,20 @@
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/getaxonflow/axonflow-codex-plugin/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
+      "name": "B2B Market & Lead Intelligence",
+      "url": "https://github.com/truonggiang0111/b2b-ai-mcp-skills",
+      "owner": "truonggiang0111",
+      "repo": "b2b-ai-mcp-skills",
+      "description": "15 portable B2B intelligence Agent Skills, zero-key public pipelines (Google News URL decoding, UK Gov Tenders, ClinicalTrials.gov), n8n/Make blueprints, and optional APIFY_TOKEN batch scrapers.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/truonggiang0111/b2b-ai-mcp-skills/HEAD/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -9358,6 +9372,16 @@
       "installation_url": "https://github.com/Dunphil692/antigravity-context-meter#readme"
     },
     {
+      "name": "Antigravity Meta Plugin Kit",
+      "url": "https://github.com/sipki-tech/antigravity-meta-plugin-kit",
+      "owner": "sipki-tech",
+      "repo": "antigravity-meta-plugin-kit",
+      "description": "Zero-dependency Node 20+ plugin authoring toolkit for Google Antigravity (CLI, Desktop, IDE) with 7 scaffold profiles, an 11-module offline linter, read-only local doctor, drift radar, fail-open hook SDK, 11 skills, and 3 isolated subagents",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/sipki-tech/antigravity-meta-plugin-kit#readme"
+    },
+    {
       "name": "Antigravity Pet",
       "url": "https://github.com/Wlaeg/antigravity-pet",
       "owner": "Wlaeg",
@@ -9366,6 +9390,16 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/Wlaeg/antigravity-pet#readme"
+    },
+    {
+      "name": "Antigravity Research Kit",
+      "url": "https://github.com/sipki-tech/antigravity-research-kit",
+      "owner": "sipki-tech",
+      "repo": "antigravity-research-kit",
+      "description": "Zero-dependency, zero-API-key multi-agent deep research plugin for Google Antigravity (CLI, Desktop, IDE) pairing parallel research scouts, an adversarial Red-Team verifier, an offline editorial writer with ADR profiles, and a citation-auditing CLI",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/sipki-tech/antigravity-research-kit#readme"
     },
     {
       "name": "Aplica",
@@ -20458,6 +20492,20 @@
       ]
     },
     {
+      "name": "TokenDefrag",
+      "url": "https://github.com/yuseferi/token-defrag",
+      "owner": "yuseferi",
+      "repo": "token-defrag",
+      "description": "Go CLI that estimates potential context-token savings from local Claude Code and OpenCode session history, with a Claude Code wrapper and an OpenCode V2 plugin that measure live requests in shadow mode without rewriting them",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "standalone",
+      "ecosystems": [
+        "standalone",
+        "opencode"
+      ]
+    },
+    {
       "name": "Toolbox POD",
       "url": "https://github.com/Toolbox-POD/toolbox-pod-mcp",
       "owner": "Toolbox-POD",
@@ -22216,20 +22264,6 @@
       "source": "awesome-ai-plugins",
       "platform": "opencode",
       "installation_url": "https://github.com/programmer-1998/RTL_OpenCode#readme",
-      "ecosystems": [
-        "opencode"
-      ]
-    },
-    {
-      "name": "TokenDefrag",
-      "url": "https://github.com/yuseferi/token-defrag",
-      "owner": "yuseferi",
-      "repo": "token-defrag",
-      "description": "OpenCode V2 plugin that estimates potential context-token savings on live requests in shadow mode without rewriting them",
-      "category": "OpenCode Plugins",
-      "source": "awesome-ai-plugins",
-      "platform": "opencode",
-      "installation_url": "https://github.com/yuseferi/token-defrag#readme",
       "ecosystems": [
         "opencode"
       ]
