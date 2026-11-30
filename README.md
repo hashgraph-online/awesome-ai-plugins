@@ -136,7 +136,6 @@ Community-built plugins, native skills, MCP servers, and related agent extension
 Native plugins for the Herdr agent multiplexer. Herdr plugins declare their actions and hooks in `herdr-plugin.toml` and install from a GitHub repository with `herdr plugin install`.
 
 - [agentglass-herdr](https://github.com/BjoernSchotte/agentglass-herdr) - Herdr plugin that opens AgentGlass as a popup, jumps from any agent pane to its session, and adds opt-in cost and alert tokens to the Herdr sidebar.
-- [herdr-insights](https://github.com/GaganSD/coding-agent-toolkit/) - A Herdr dashboard for coding-agent token usage. See which models you use and how usage changes over time.
 - [herdr-toolkit](https://github.com/shimo4228/herdr-toolkit) - Herdr plugin skills for spawning detached Remote Control sessions and sending prompts to agents in Herdr panes.
 - [herdrpowers](https://github.com/transparent-pegasus/herdrpowers) - Herdr workflow pack for a multi-phase TDD cycle with delegated implementation, testing, and review panes.
 
@@ -556,6 +555,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [hemingway](https://github.com/sysangel/hemingway) - Claude Code skill that cuts any draft down to point-first text, with no filler or backstory.
 - [Hera Agent Godot](https://github.com/NotNull92/hera-agent-godot) - Drives a live Godot 4.x editor through the low-token Hera CLI — scene, node, and signal edits, play control, and runtime QA with verifiable compact JSON output, with the companion addon published on the official Godot Asset Store.
 - [Hera Agent Unity](https://github.com/NotNull92/hera-agent-unity) - Controls and verifies a live Unity Editor through a low-token CLI, with scene, asset, Inspector, Play Mode, test, screenshot, and runtime C# workflows for Codex and other coding agents.
+- [herdr-insights](https://github.com/GaganSD/coding-agent-toolkit) - Herdr dashboard mod that reads local coding-agent sessions to show token usage trends, model rankings, and a daily activity heatmap.
 - [herdr-nagne-custom](https://github.com/ggleebwg-stack/herdr-nagne-custom) - herdr layout, mods and worker templates for supervising Claude Code, Codex, Grok and OpenRouter workers, with a live worker column, usage bars, read-only workers where each CLI enforces its own limit, and linking computers over Tailscale without ssh.
 - [herdr-toolkit](https://github.com/shimo4228/herdr-toolkit) - Claude Code plugin with two skills for the Herdr agent multiplexer: spawn-session starts detached Remote Control sessions in Herdr panes, and agent-send sends prompts to agents in Herdr panes and reports whether each one landed and when the work is done.
 - [herdrpowers](https://github.com/transparent-pegasus/herdrpowers) - Skill and command pack that runs a multi-phase TDD development cycle, delegating implementation, testing, and review to sibling agent panes.
