@@ -1741,7 +1741,7 @@ The score is best used as a quick trust signal and triage summary (not the only 
 - [Codex Plugins: Slack, Figma, Google Drive](https://arstechnica.com/ai/2026/03/openai-brings-plugins-to-codex-closing-some-of-the-gap-with-claude-code/) - Ars Technica feature deep dive.
 - [Codex v0.117.0 Plugin Walkthrough](https://reddit.com/r/codex/) - Reddit explainer.
 - [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
-- [How to Evaluate an Agent Skill Before Installing](https://skilldex.io/guides/evaluate-agent-skills) - Practical checklist for reviewing an agent skill's upstream source, permissions, dependencies, and license before installation.
+- [Best Pi extensions for unattended runs: 20 tested](https://orbi.build/blog/best-pi-extensions/?ref=dir-awesome-ai-plugins) - 20 Pi coding agent extensions tested with no terminal or desktop session (MCP, web search, subagents, task and command guards); which work, which change config for the next session, and which need a UI. By the Orbi team.
 - [OpenAI's Codex Gets Plugins](https://thenewstack.io/openais-codex-gets-plugins/) - The New Stack ecosystem overview.
 
 ## Related Projects
