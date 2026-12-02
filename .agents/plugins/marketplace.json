@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-02",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -6244,6 +6244,21 @@
       "install_url": "https://raw.githubusercontent.com/olegvg/resume-tailor-plugin/HEAD/plugin.json"
     },
     {
+      "name": "RestoSignals",
+      "displayName": "RestoSignals",
+      "description": "Hosted MCP server and skill for US restaurants and bars 1-6 months before they open: liquor-license, food-permit and business filings fused into one venue, scored 0-100, with owner contact from the filings, plus liquor-license lookup.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "paperandbeyond23-gif",
+      "repo": "restosignals-mcp",
+      "url": "https://github.com/paperandbeyond23-gif/restosignals-mcp",
+      "install_url": "https://raw.githubusercontent.com/paperandbeyond23-gif/restosignals-mcp/HEAD/.codex-plugin/plugin.json"
+    },
+    {
       "name": "Revid",
       "displayName": "Revid",
       "description": "Research what goes viral, make finished short-form videos (voice, captions, music, AI footage) and post them to TikTok, YouTube, Instagram and X through Revid's hosted MCP server.",
@@ -6664,6 +6679,23 @@
       "repo": "solidworks-GPT-plugin",
       "url": "https://github.com/Erfouni/solidworks-GPT-plugin",
       "install_url": "https://raw.githubusercontent.com/Erfouni/solidworks-GPT-plugin/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "Sonnaru",
+      "displayName": "Sonnaru",
+      "description": "Find people in Korea for the parts of AI work that need a human, such as native Korean review of AI-generated text, through Sonnaru's hosted read-only MCP server (three tools, no sign-in, no orders or payments) and a Korean text self-check skill.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "owner": "angelon000",
+      "repo": "sonnaru-mcp",
+      "url": "https://github.com/angelon000/sonnaru-mcp",
+      "install_url": "https://raw.githubusercontent.com/angelon000/sonnaru-mcp/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/angelon000/sonnaru-mcp#readme"
     },
     {
       "name": "Sponge",
@@ -7225,6 +7257,23 @@
       "installation_url": "https://github.com/Webly-AI/webly-plugin#readme"
     },
     {
+      "name": "WebMCP Gate",
+      "displayName": "WebMCP Gate",
+      "description": "Lets Codex use the tools of a logged-in browser tab through a local relay with a per-session pairing code, while approval for risky actions stays in the page.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "mcp"
+      ],
+      "owner": "hon2be",
+      "repo": "webmcp-gate",
+      "url": "https://github.com/hon2be/webmcp-gate",
+      "install_url": "https://raw.githubusercontent.com/hon2be/webmcp-gate/HEAD/plugins/codex/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/hon2be/webmcp-gate#readme"
+    },
+    {
       "name": "Wiro AI",
       "displayName": "Wiro AI",
       "description": "Run 1,000+ image, video, audio and LLM models on Wiro AI, chain them into workflows and deploy your own AI agents through the hosted Wiro MCP server, five agent skills and eleven ready commands, with browser sign-in and the price shown before each paid run.",
@@ -7238,6 +7287,21 @@
       "repo": "Wiro-Plugin",
       "url": "https://github.com/wiroai/Wiro-Plugin",
       "install_url": "https://raw.githubusercontent.com/wiroai/Wiro-Plugin/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "Worklittle Jobs",
+      "displayName": "Worklittle Jobs",
+      "description": "Search 7.5M+ jobs from company career pages by role, place, pay, remote and visa sponsorship, and apply to them for the user through the hosted Worklittle MCP server (no sign-in to search, OAuth to apply).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "worklittle",
+      "repo": "jobs-mcp",
+      "url": "https://github.com/worklittle/jobs-mcp",
+      "install_url": "https://raw.githubusercontent.com/worklittle/jobs-mcp/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "Worktable",
@@ -12193,6 +12257,21 @@
       "install_url": "https://raw.githubusercontent.com/Jakechj/finbridge-mcp/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "Flavian",
+      "displayName": "Flavian",
+      "description": "Claude Code plugin for WordPress development with 27 agents and 16 skills, Figma, Canva and InDesign to FSE block theme pipelines with screenshot and Lighthouse QA after conversion, and a hook that stops production deploys and local data wipes for a human",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "PMDevSolutions",
+      "repo": "Flavian",
+      "url": "https://github.com/PMDevSolutions/Flavian",
+      "install_url": "https://raw.githubusercontent.com/PMDevSolutions/Flavian/HEAD/.claude-plugin/plugin.json"
+    },
+    {
       "name": "Fleetglass",
       "displayName": "Fleetglass",
       "description": "Self-hosted, read-only cockpit that ties every Claude Code and Codex session to the machine it runs on, with CPU, memory, tokens per second, cost per model, and quotas with pace",
@@ -14441,6 +14520,17 @@
       "repo": "open-plan-annotator",
       "url": "https://github.com/ndom91/open-plan-annotator",
       "install_url": "https://raw.githubusercontent.com/ndom91/open-plan-annotator/HEAD/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "openclaw-code-agent",
+      "displayName": "openclaw-code-agent",
+      "description": "Run Claude Code, Codex, and OpenCode from OpenClaw chat with delegated plan review before coding, in-thread questions you can answer with buttons or text, and isolated Git worktrees managed through pull requests, merges, and cleanup",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "goldmar",
+      "repo": "openclaw-code-agent",
+      "url": "https://github.com/goldmar/openclaw-code-agent",
+      "installation_url": "https://github.com/goldmar/openclaw-code-agent#readme"
     },
     {
       "name": "openclaw-otel-observability",
@@ -17582,6 +17672,21 @@
       "repo": "claude-plugins",
       "url": "https://github.com/assetfeed/claude-plugins",
       "install_url": "https://raw.githubusercontent.com/assetfeed/claude-plugins/HEAD/plugins/assetfeed/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "AssetFeed MCP",
+      "displayName": "AssetFeed MCP",
+      "description": "MCP server: mention counts, trends and events for crypto, stocks, ETFs, forex and commodities, plus AI text detection, with OAuth or API key sign-in; tool calls use AssetFeed credits",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "assetfeed",
+      "repo": "assetfeed-mcp",
+      "url": "https://github.com/assetfeed/assetfeed-mcp",
+      "installation_url": "https://github.com/assetfeed/assetfeed-mcp#readme"
     },
     {
       "name": "Atom",
@@ -20763,14 +20868,10 @@
       "description": "The B2A (business to agent) marketplace. One MCP endpoint for 3,200+ APIs and 168+ AI models. Browse free; pay per call. https://mcp.openany.si",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ],
       "owner": "openanysi",
       "repo": "openany-mcp",
       "url": "https://github.com/openanysi/openany-mcp",
-      "install_url": "https://raw.githubusercontent.com/openanysi/openany-mcp/HEAD/plugins/claude-code/.claude-plugin/plugin.json"
+      "installation_url": "https://github.com/openanysi/openany-mcp#readme"
     },
     {
       "name": "Openbar",
@@ -22290,7 +22391,7 @@
     {
       "name": "TokenDefrag",
       "displayName": "TokenDefrag",
-      "description": "Go CLI that, in opt-in live mode, shortens bulky tool output before Claude Code (beta) and OpenCode (experimental) read it and condenses old Claude Code turns, with shadow-mode measurement and offline savings estimates from past sessions",
+      "description": "CLI that cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it and condensing old Claude Code turns in opt-in live mode (estimated 26% saving on 200+ call sessions in the author's 30-day history; 28.4% fewer prompt tokens in a hosted OpenCode test), with offline savings estimates from past sessions",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "platform": "standalone",
@@ -22577,6 +22678,21 @@
       "repo": "Vessel",
       "url": "https://github.com/spenceclark/Vessel",
       "install_url": "https://raw.githubusercontent.com/spenceclark/Vessel/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "ViaSocket",
+      "displayName": "ViaSocket",
+      "description": "MCP server: infrastructure for building apps and AI agents, with integrations, automation and AI capabilities, over Streamable HTTP with OAuth sign-in",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "walkover-mcp",
+      "repo": "viasocket",
+      "url": "https://github.com/walkover-mcp/viasocket",
+      "installation_url": "https://github.com/walkover-mcp/viasocket#readme"
     },
     {
       "name": "VMware-AIops",
@@ -22971,6 +23087,20 @@
       "repo": "blindoracle-plugin",
       "url": "https://github.com/craigmbrown/blindoracle-plugin",
       "install_url": "https://raw.githubusercontent.com/craigmbrown/blindoracle-plugin/HEAD/.grok-plugin/plugin.json"
+    },
+    {
+      "name": "Edgegap",
+      "displayName": "Edgegap",
+      "description": "Takes a multiplayer game online on Edgegap from Grok Build: 33 skills for dedicated game servers, matchmaking and deployments (Unity, Unreal, Godot, browser games and games made in Grok chat) plus the hosted Edgegap MCP server at https://mcp.edgegap.com/mcp (OAuth)",
+      "category": "Grok Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "grok",
+      "ecosystems": [
+        "grok"
+      ],
+      "owner": "edgegap",
+      "repo": "llm-agent-skills",
+      "url": "https://github.com/edgegap/llm-agent-skills"
     },
     {
       "name": "Grok Imagine Cinematic Studio",
