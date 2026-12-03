@@ -1628,6 +1628,7 @@ OpenCode plugins are npm packages or local directories. Server plugins are regis
 - [Relay](https://github.com/knopkem/relay) - OpenCode plugin pipeline that plans with a strong model, implements with a fast one, then verifies and audits the work through file-based handoffs and a one-line protocol.
 - [RTL_OpenCode](https://github.com/programmer-1998/RTL_OpenCode) - OpenCode plugin that fixes bidirectional Persian, Arabic, and Hebrew text rendering with Unicode isolates, keeping code blocks and paths intact.
 - [TokenDefrag](https://github.com/yuseferi/token-defrag) - OpenCode V2 plugin that shortens large tool results and failed shell logs before the model reads them in opt-in live mode (28.4% fewer prompt tokens in a hosted noisy-build test); the same CLI also wraps Claude Code and estimates savings offline.
+- [Usage Insights](https://github.com/hugobatista/opencode-usage-insights) - OpenCode V2 plugin that shows per-turn and per-session cost in the TUI and Desktop, with a `/usage-insights` panel, token and cache metrics, latency, local history and an OpenCode Go allowance forecast.
 
 ### ZCode Plugins & Localization
 
