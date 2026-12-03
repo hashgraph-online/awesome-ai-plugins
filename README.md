@@ -1566,6 +1566,7 @@ submitting a repository.
 - [SteelUnion/dsh-softsensor-hub](https://github.com/SteelUnion/dsh-softsensor-hub) - Event hub for DSH: collectors produce events, rules rank them into critical/warn/info, and the store keeps them for later review. It never acts on its own.
 - [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - WeChat channel with a durable serial queue: messages land on disk first, one reply at a time, and unfinished work survives a restart.
 - [Vibe-Mathematics](https://github.com/ChongCyrus/Vibe-Mathematics) - Plugin bundle installing four multi-agent math problem-solving and cross-verification agent presets into DeepSeek Harness.
+- [whale-craft](https://github.com/yzi1b/whale-craft) - DeepSeek Harness plugin that runs a headless Minecraft bot per session, so the agent can join Java Edition servers and explore, build, and chat through tool calls; install with `dsh plugin add whale_craft`.
 
 ### OpenCode Plugins
 
