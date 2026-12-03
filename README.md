@@ -143,6 +143,7 @@ Native plugins for the Herdr agent multiplexer. Herdr plugins declare their acti
 
 Individually installable Agent Skills collections, rather than one client-specific plugin bundle.
 
+- [Agent Nexus](https://github.com/Strategiumfinancepartner/AgentNexus) - Discovery and live verification skill for Claude Code, Cursor, Codex and OpenCode agents to locate remote MCP servers, verify schema contracts, and check endpoint health.
 - [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Thirteen Agent Skills that plan the work before coding and verify it with real tests and bounded formal checks before calling it done, for Claude Code, Cursor, Codex and Grok.
 - [97](https://github.com/oribarilan/97) - Agent skills distilled from established programming practice that load at decision points like refactoring, testing, API design, and code review, packaged as a plugin for Claude Code, GitHub Copilot CLI, and OpenCode.
 - [Account Mapping](https://github.com/johnisanerd/claude-skill-account-mapping) - Agent skill for Claude Code, Cursor and other skills-compatible agents that lists the current people in the roles you name at your target accounts, from LinkedIn's public pages, grouped by role with coverage per account.
