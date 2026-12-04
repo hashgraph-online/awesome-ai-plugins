@@ -206,7 +206,6 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [formosa-humanizer](https://github.com/nagameTW/formosa-humanizer) - Agent skill that rewrites AI-generated Traditional Chinese prose, removing AI phrasing and mainland China terms across 49 patterns.
 - [fstack](https://github.com/Scino/fstack) - Cross-harness agent skill collection with 59 user-facing skills spanning founder operations and engineering, installable into Cursor, Claude Code, Codex, OpenCode, and more.
 - [Global Engineering Standards](https://github.com/Enki-DEV-expert/engineering-standards) - Twelve engineering standards and six Claude Code and Codex skills for security, privacy, cost and architecture, installable with `npm install -g @enki-dev-expert/global-engineering-standards`.
-- [Google Ads search terms review](https://github.com/Pipeyield/google-ads-search-terms-review) - A skill that reviews a Google Ads search terms export: a reason per exclusion, negatives with match types, checked for conflicts.
 - [GoVisit Toolkit](https://github.com/inhotel-io/govisit-toolkit) - 22 portable Agent Skills that help Codex, Claude Code, GitHub Copilot, and Cursor find and interpret public GoVisit destinations and places.
 - [grcskills](https://github.com/better-isms/grcskills) - 64 open GRC skills that draft risk registers, statements of applicability, audit prep and NIST RMF documents, leaving every sign-off to the practitioner, with an optional framework lookup MCP server.
 - [Handoff](https://github.com/YourAKShaw/handoff) - Agent skill that saves and resumes coding sessions across agents using a repository-root HANDOFF.md with goals, constraints, and next steps.
@@ -256,6 +255,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [OmniForge Launch Audit](https://github.com/zColdWater/omniforge-codex-plugin) - Agent skills and hosted MCP server for read-only web security (Supabase RLS and JS secrets), SPF/DKIM/DMARC email DNS, 78-TLD domain RDAP, and /llms.txt readiness.
 - [OursMeme](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills) - Agent Skills and Streamable HTTP MCP configs for BNB Chain 0-fee or low-fee BTC, ETH, and 24/7 Gold perp markets, exposing 48 general tools and 50 Binance Agentic Wallet tools.
 - [Perq](https://github.com/f-o-x11/perq-skill) - Agent skill and MCP server that find verified free AI credits, free tiers and startup programs, each with a source link and last-verified date. Built by Avatar 8 LLC.
+- [Pipeyield](https://github.com/Pipeyield/pipeyield-review) - Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
 - [Pixi’VN](https://github.com/DRincs-Productions/pixi-vn) - Agent skill collection teaching AI assistants to build story-driven games (visual novels, point-and-click, and interactive fiction) with the Pixi’VN engine.
 - [Pixi’VN Ink](https://github.com/DRincs-Productions/pixi-vn-ink) - Agent skills for writing interactive narratives with Ink in Pixi’VN, including dialogue, canvas, sound, and assets.
 
