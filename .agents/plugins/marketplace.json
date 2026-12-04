@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -1856,7 +1856,7 @@
     {
       "name": "Kling AI China Plugin",
       "displayName": "Kling AI China Plugin",
-      "description": "Official China-region Claude Code and Gemini CLI plugin for Kling image and video generation; uses the China OAuth MCP endpoint and China account credits. npm: @klingai/plugin-cn v1.3.3 (MIT).",
+      "description": "Official China-region OAuth MCP plugin for Claude and Gemini CLI, with image and video generation, Elements, motion-library browsing, and task tracking.",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "platform": "codex",
@@ -1871,7 +1871,7 @@
     {
       "name": "Kling AI Global Plugin",
       "displayName": "Kling AI Global Plugin",
-      "description": "Official Global Claude Code and Gemini CLI plugin for Kling image and video generation; uses the Global OAuth MCP endpoint and Global account credits. npm: @klingai/plugin-global v1.4.0 (MIT).",
+      "description": "Official Global-region OAuth MCP plugin for Claude and Gemini CLI, with image and video generation, Elements, and task tracking.",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "platform": "codex",
@@ -2214,6 +2214,21 @@
       "repo": "nemus-agent-kit",
       "url": "https://github.com/nemus-fyi/nemus-agent-kit",
       "install_url": "https://raw.githubusercontent.com/nemus-fyi/nemus-agent-kit/HEAD/plugin.json"
+    },
+    {
+      "name": "nicodeen",
+      "displayName": "nicodeen",
+      "description": "Habit-forming project decomposition, planning and test-first implementation for Codex and Claude Code (formerly Zagrosi Forge).",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "zagrosi-code",
+      "repo": "nicodeen",
+      "url": "https://github.com/zagrosi-code/nicodeen",
+      "install_url": "https://raw.githubusercontent.com/zagrosi-code/nicodeen/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "Nightshift",
@@ -3563,21 +3578,6 @@
       "install_url": "https://raw.githubusercontent.com/yylo-dev/yylo/HEAD/.codex-plugin/plugin.json"
     },
     {
-      "name": "Zagrosi Forge",
-      "displayName": "Zagrosi Forge",
-      "description": "Decompose broad project briefs into researched plans and implement sectioned work with TDD, quality gates, and traceability.",
-      "category": "Development & Workflow",
-      "source": "awesome-ai-plugins",
-      "platform": "codex",
-      "ecosystems": [
-        "codex"
-      ],
-      "owner": "zagrosi-code",
-      "repo": "zagrosi-forge",
-      "url": "https://github.com/zagrosi-code/zagrosi-forge",
-      "install_url": "https://raw.githubusercontent.com/zagrosi-code/zagrosi-forge/HEAD/.codex-plugin/plugin.json"
-    },
-    {
       "name": "ZCode Bridge",
       "displayName": "ZCode Bridge",
       "description": "Delegate development tasks from Codex to a local ZCode runtime, follow progress, and review the resulting changes.",
@@ -3925,6 +3925,23 @@
       "install_url": "https://raw.githubusercontent.com/matk0shub/apple-productivity-mcp/HEAD/plugins/apple-calendar/.codex-plugin/plugin.json"
     },
     {
+      "name": "ArchLang",
+      "displayName": "ArchLang",
+      "description": "Floor plans as code: Codex writes a plain-text `.arch` file and the compiler draws a dimensioned plan (SVG, DXF, PDF) and reports what is wrong, through agent skills and a hosted MCP server with no sign-in (MIT).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "owner": "ChanMeng666",
+      "repo": "archlang",
+      "url": "https://github.com/ChanMeng666/archlang",
+      "install_url": "https://raw.githubusercontent.com/ChanMeng666/archlang/HEAD/plugins/archlang/plugin.json",
+      "installation_url": "https://github.com/ChanMeng666/archlang#readme"
+    },
+    {
       "name": "Arcmira: YouTube Transcript Search",
       "displayName": "Arcmira: YouTube Transcript Search",
       "description": "Search YouTube transcripts for timestamped quotes, speaker appearances, sponsors and recommendations.",
@@ -3953,6 +3970,21 @@
       "repo": "aso-skills",
       "url": "https://github.com/ASOScan/aso-skills",
       "install_url": "https://raw.githubusercontent.com/ASOScan/aso-skills/HEAD/plugin.json"
+    },
+    {
+      "name": "AuditDeck",
+      "displayName": "AuditDeck",
+      "description": "100% local-first 5-pillar Git repository auditor and handover PDF generator via zero-dependency stdio MCP server: masked secret scanning, lockfile hygiene, CI/test checks, Git bus-factor, and remediation exports.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "danielneuron",
+      "repo": "auditdeck",
+      "url": "https://github.com/danielneuron/auditdeck",
+      "install_url": "https://raw.githubusercontent.com/danielneuron/auditdeck/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "AutoCAD Tianzheng Tools",
@@ -4268,6 +4300,23 @@
       "repo": "centricmem-skill",
       "url": "https://github.com/zeyu-j/centricmem-skill",
       "install_url": "https://raw.githubusercontent.com/zeyu-j/centricmem-skill/HEAD/plugin.json"
+    },
+    {
+      "name": "ChordSI",
+      "displayName": "ChordSI",
+      "description": "Web3 skills from Chord for token safety checks, wallet PnL, smart money, market maps and swaps that the user's own wallet signs, with a hosted MCP server to search and install them.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "owner": "tuantqse90",
+      "repo": "chordsi",
+      "url": "https://github.com/tuantqse90/chordsi",
+      "install_url": "https://raw.githubusercontent.com/tuantqse90/chordsi/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/tuantqse90/chordsi#readme"
     },
     {
       "name": "Chrome DevTools",
@@ -5254,6 +5303,21 @@
       "install_url": "https://raw.githubusercontent.com/host0-ai/skills/HEAD/plugin.json"
     },
     {
+      "name": "InstallTally",
+      "displayName": "InstallTally",
+      "description": "Set up free app install measurement from your app repo: one link per campaign and daily Google Play and App Store reports, with no SDK.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "InstallTally",
+      "repo": "installtally-ai-plugins",
+      "url": "https://github.com/InstallTally/installtally-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/InstallTally/installtally-ai-plugins/HEAD/.codex-plugin/plugin.json"
+    },
+    {
       "name": "Jenkins CLI",
       "displayName": "Jenkins CLI",
       "description": "GitHub CLI-style interface for Jenkins controllers with jobs, pipelines, runs, logs, artifacts, credentials, and nodes.",
@@ -6199,6 +6263,21 @@
       "install_url": "https://raw.githubusercontent.com/MohamedAbdallah-14/prompt-to-asset/HEAD/plugins/prompt-to-asset/.codex-plugin/plugin.json"
     },
     {
+      "name": "PromptBill",
+      "displayName": "PromptBill",
+      "description": "100% local-first AI coding token tracker and client invoice generator for Codex CLI, Claude Code, Gemini CLI, Cline, and Roo Code, with per-Git-repo attribution, zero-dependency stdio MCP server, and PDF/CSV export.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "danielneuron",
+      "repo": "promptbill",
+      "url": "https://github.com/danielneuron/promptbill",
+      "install_url": "https://raw.githubusercontent.com/danielneuron/promptbill/HEAD/.codex-plugin/plugin.json"
+    },
+    {
       "name": "Pronounce",
       "displayName": "Pronounce",
       "description": "Pronounce developer jargon out loud: an MCP server (lookup/search) and skill backed by a 1,721-entry sourced dictionary with IPA, audio, and cited pronunciations for kubectl, nginx, YAML, JWT, and more.",
@@ -6743,6 +6822,21 @@
       "repo": "sfxmint-mcp",
       "url": "https://github.com/flreey/sfxmint-mcp",
       "install_url": "https://raw.githubusercontent.com/flreey/sfxmint-mcp/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "Shellway",
+      "displayName": "Shellway",
+      "description": "Adds the hosted Shellway MCP server (`https://mcp.getshellway.com/mcp`, OAuth sign-in) and a skill to Codex, so the agent can run commands and work with files on your own Windows, Mac or Linux computers and servers, which connect outbound only with read-only mode, allowed folders and blocked commands enforced on the machine.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "sandeepkumar466",
+      "repo": "shellway-agent",
+      "url": "https://github.com/sandeepkumar466/shellway-agent",
+      "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "Shopify AI SEO & Liquid",
@@ -7908,21 +8002,6 @@
       "installation_url": "https://github.com/GhabiX/ArborynSkills#readme"
     },
     {
-      "name": "archlang",
-      "displayName": "archlang",
-      "description": "Agent skills and MCP server that let coding agents write floor plans in the ArchLang `.arch` language and compile them to dimensioned SVG, DXF or PDF with lint and geometric validation",
-      "category": "Agent Skills",
-      "source": "awesome-ai-plugins",
-      "platform": "agent-skills",
-      "ecosystems": [
-        "agent-skills"
-      ],
-      "owner": "ChanMeng666",
-      "repo": "archlang",
-      "url": "https://github.com/ChanMeng666/archlang",
-      "installation_url": "https://github.com/ChanMeng666/archlang#readme"
-    },
-    {
       "name": "ART Prompt Framework",
       "displayName": "ART Prompt Framework",
       "description": "Agent skill that turns rough requests into structured, context-rich prompts using the Act As, Request, and Terms framework",
@@ -8056,21 +8135,6 @@
       "repo": "chime-scheduler",
       "url": "https://github.com/wednesday-solutions/chime-scheduler",
       "installation_url": "https://github.com/wednesday-solutions/chime-scheduler#readme"
-    },
-    {
-      "name": "ChordSI",
-      "displayName": "ChordSI",
-      "description": "46 web3 Agent Skills by Chord with Python standard-library scripts for token safety checks, approval, signature and scam checks, holders, charts, smart money, wallet PnL and market data, plus swaps prepared as unsigned transactions that the user's own wallet signs, also packaged as a Claude Code plugin marketplace",
-      "category": "Agent Skills",
-      "source": "awesome-ai-plugins",
-      "platform": "agent-skills",
-      "ecosystems": [
-        "agent-skills"
-      ],
-      "owner": "tuantqse90",
-      "repo": "chordsi",
-      "url": "https://github.com/tuantqse90/chordsi",
-      "installation_url": "https://github.com/tuantqse90/chordsi#readme"
     },
     {
       "name": "claude-skills",
@@ -8356,6 +8420,21 @@
       "repo": "ego-decision-layer",
       "url": "https://github.com/jiangkoumo/ego-decision-layer",
       "installation_url": "https://github.com/jiangkoumo/ego-decision-layer#readme"
+    },
+    {
+      "name": "everything-claude-codex (ECX)",
+      "displayName": "everything-claude-codex (ECX)",
+      "description": "Agent skills and workflow toolkit that gives Claude Code and Codex shared conversation memory, searchable Obsidian notes, and test-gated task completion. <!-- platform: agent-skills -->",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "saksham10arora-dotcom",
+      "repo": "everything-claude-codex",
+      "url": "https://github.com/saksham10arora-dotcom/everything-claude-codex",
+      "installation_url": "https://github.com/saksham10arora-dotcom/everything-claude-codex#readme"
     },
     {
       "name": "excalidraw-cli",
@@ -17226,6 +17305,21 @@
       "install_url": "https://raw.githubusercontent.com/Hedde/trigger_tree/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "truce",
+      "displayName": "truce",
+      "description": "Claude Code plugin that notices when two active skills give contradicting rules and injects a short Bridge you approve, so neither skill silently overrides the other and neither skill file is edited",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "danielrispler",
+      "repo": "skill-truce",
+      "url": "https://github.com/danielrispler/skill-truce",
+      "install_url": "https://raw.githubusercontent.com/danielrispler/skill-truce/HEAD/plugins/truce/.claude-plugin/plugin.json"
+    },
+    {
       "name": "UIZZE",
       "displayName": "UIZZE",
       "description": "Free MIT anti-ui-slop Skill with a product-specific design contract, required UI states, and a hard finish gate; full UIZZE adds live reference search, validation, and audits across 800,000+ real web and iOS screens through its authenticated MCP server at https://uizze.com/mcp",
@@ -17594,6 +17688,21 @@
       "repo": "xcode-mods",
       "url": "https://github.com/artemnovichkov/xcode-mods",
       "install_url": "https://raw.githubusercontent.com/artemnovichkov/xcode-mods/HEAD/mods/xcode-mods/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "Zagrosi Forge",
+      "displayName": "Zagrosi Forge",
+      "description": "Decompose broad project briefs into researched plans and implement sectioned work with TDD, quality gates, and traceability",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "zagrosi-code",
+      "repo": "zagrosi-forge",
+      "url": "https://github.com/zagrosi-code/zagrosi-forge",
+      "install_url": "https://raw.githubusercontent.com/zagrosi-code/zagrosi-forge/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "zui",
@@ -22517,14 +22626,14 @@
       "description": "Claude Code, Codex, Cursor and Gemini CLI plugin that adds the hosted Shellway MCP server (`https://mcp.getshellway.com/mcp`, OAuth sign-in) and a skill, so the agent can run commands and work with files on your own Windows, Mac or Linux computers and servers, which connect outbound only with read-only mode, allowed folders and blocked commands enforced on the machine",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "platform": "codex",
+      "platform": "claude-code",
       "ecosystems": [
-        "codex"
+        "claude-code"
       ],
       "owner": "sandeepkumar466",
       "repo": "shellway-agent",
       "url": "https://github.com/sandeepkumar466/shellway-agent",
-      "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/.codex-plugin/plugin.json"
+      "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/.claude-plugin/plugin.json"
     },
     {
       "name": "ShipStatic for Antigravity",
