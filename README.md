@@ -184,13 +184,13 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [conventional-commits-framework](https://github.com/YourAKShaw/conventional-commits-framework) - Agent skill for complete, atomic Conventional Commits with every field filled, breaking changes declared explicitly, and one consistent AI co-author trailer, plus commitlint, git hook, and release tooling setup.
 - [Cooper Email](https://github.com/cooper-email/cooper-email) - Agent Skills and a hosted MCP server that give an AI agent its own email inbox to send, receive, reply, and wait for replies or verification codes, with a Claude Code plugin and a Cursor plugin.
 - [CutWater](https://github.com/YourAKShaw/CutWater) - Agent skill that audits GitHub repositories and guides issue-first development from branches and commits to pull requests.
-- [Design Master](https://github.com/landie3310-bot/Design-master) - Agent skill for UI/UX design systems, layout architecture, and frontend styling workflows.
 - [DataLens Scrape](https://github.com/weird94/datalens-scrape-skill) - Agent skill that collects whole lists, tables and comment threads from a web page into CSV across pagination, infinite scroll and load-more, running locally on Playwright with no API key.
 - [DataXAPI Skills](https://github.com/data-x-api/skills) - Agent Skills for Claude Code, Codex, Cursor and other Agent Skills clients that fetch public posts, comments, creators and ads from Douyin, Xiaohongshu, WeChat, TikTok and X, and show the most a run can cost before it spends anything.
 - [DCC-MCP Agent Plugins](https://github.com/dcc-mcp/dcc-mcp-agent-plugins) - Agent Skills for discovering creative applications, using typed DCC tools, and developing DCC-MCP adapters and skills.
 - [de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) - 271 research skills that take a research direction from first question to tested hypothesis: 51 tactics drive 216 atomic steps across literature synthesis, gap validation, hypothesis formation, experiment design and result interpretation, backing out when the evidence is too thin instead of marching a fixed pipeline - the plan is approved before anything runs, checkpoints resume after an interruption, and one command installs it into any agent with no runtime and no API key.
 - [Deacon Skills](https://github.com/heydeacon/skills) - Two agent skills that install the Deacon AI support widget on a site or app, tell it who is signed in, and send it goals such as sign ups, also packaged as a Claude Code plugin marketplace.
 - [deed.page](https://github.com/f-o-x11/deed-page-skill) - Agent skill that publishes an HTML file or static folder to a permanent public deed.page URL with one curl request and no account.
+- [Design Master](https://github.com/landie3310-bot/Design-master) - Agent skill for UI/UX design systems, layout architecture, and frontend styling workflows.
 - [design-intelligence](https://github.com/ryuxdsgn/design-intelligence) - Helps AI agents understand your product and users first, then design UI with a direction that fits them, not a generic template.
 - [devops-mock-interview](https://github.com/georgesmomo/devops-mock-interview) - Agent skill that runs a DevOps, SRE or platform engineer mock interview with live production incidents and system design, then gives an honest score out of 10 and a written report.
 - [dex](https://github.com/exmergo/dex) - Agent skills for warehouse exploration, dbt transformation authoring, and schema-drift maintenance. Built by Exmergo.
@@ -264,15 +264,8 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Pipeyield](https://github.com/Pipeyield/pipeyield-review) - Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
 - [Pixi’VN](https://github.com/DRincs-Productions/pixi-vn) - Agent skill collection teaching AI assistants to build story-driven games (visual novels, point-and-click, and interactive fiction) with the Pixi’VN engine.
 - [Pixi’VN Ink](https://github.com/DRincs-Productions/pixi-vn-ink) - Agent skills for writing interactive narratives with Ink in Pixi’VN, including dialogue, canvas, sound, and assets.
-
-<details>
-<summary>Related Pixi’VN Agent Skills</summary>
-
 - [PlayCanvas Skills](https://github.com/playcanvas/skills) - 16 portable Agent Skills that teach AI coding agents to build, inspect, and verify PlayCanvas Engine, React, and Web Components applications, also packaged as Claude Code, Codex, and Cursor plugins.
 - [post](https://github.com/jack-reson8/post-skill) - Agent skill that builds Xiaohongshu and X share-image sets with App Store poster layouts, real screenshots, and faithful app-UI mocks.
-
-</details>
-
 - [PostOnce Skills](https://github.com/postoncehq/postonce-skills) - Agent Skills and a hosted MCP server that post one video or post to TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest and Bluesky through official APIs.
 - [PreviewShip](https://github.com/blockdancez/PreviewShip) - Agent Skills (`share-claude-code-chat`, `share-codex-chat`), CLI, and STDIO MCP server (`previewship-mcp`) that export Claude Code and Codex sessions into HTML and deploy browser-ready HTML, Markdown, PDF, or static frontend build output to fixed shareable HTTPS preview URLs.
 - [Principal Engineer OS](https://github.com/YourAKShaw/principal-engineer-os) - Agent skill that guides AI-assisted engineering with explicit trade-offs, boundary-focused correctness, security and privacy review, operational judgment, and evidence-based delivery.
@@ -324,6 +317,13 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [whatishipped](https://github.com/selan-ai/whatishipped) - A Claude Code skill that recreates a mobile app's UI as it ships: every screen, state, component and journey of an iOS or Android app, drawn from its code and checked against the app's own screenshots.
 - [writing-with-agents](https://github.com/Jeffallan/writing-with-agents) - Ten Agent Skills that turn Betty Flowers' Madman, Architect, Carpenter, Judge writing method into a human-in-the-loop workflow, with SEO, a quality rubric, and content strategy.
 - [YouTube Transcript Skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Agent Skill for Claude Code, Cursor, Codex and OpenClaw that fetches YouTube transcripts and browses search results, channels and playlists.
+
+<details>
+<summary>Related Pixi’VN Agent Skills</summary>
+
+
+</details>
+
 
 ### Development & Workflow
 
