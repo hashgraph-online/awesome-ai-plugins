@@ -1019,6 +1019,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Anywhere](https://github.com/raph559/anywhere) - Self-hosted web app to start, open and stop Claude Code Remote Control sessions on your own Linux, WSL and Windows machines from your phone: pick a device, pick a folder, tap Start.
 - [Apple Productivity](https://github.com/matk0shub/apple-productivity-mcp) - Local Apple Calendar and Reminders tooling for macOS with Codex plugin adapters.
 - [Arize Skills](https://github.com/Arize-ai/arize-skills) - A collection of agent skills for adding Arize observability and managing tracing, datasets, experiments, and prompt workflows via the Arize ax CLI.
+- [ArtifactKit](https://github.com/lefthookhq/artifactkit) - MCP server: publish, version, and share HTML artifacts across agents and teammates from a self-hosted workspace or ArtifactKit Cloud over OAuth.
 - [AssetFeed](https://github.com/assetfeed/claude-plugins) - Claude Code plugin with skills that check English text for AI-written content and read text from images with OCR, plus the AssetFeed MCP server; needs an AssetFeed API key.
 - [AssetFeed MCP](https://github.com/assetfeed/assetfeed-mcp) - MCP server: mention counts, trends and events for crypto, stocks, ETFs, forex and commodities, plus AI text detection, with OAuth or API key sign-in; tool calls use AssetFeed credits.
 - [Atom](https://github.com/Arnav8452/atom) - Pixel mascot plugin for Google Antigravity's app and agy CLI that reacts to agent activity through lifecycle hooks and a status line.
