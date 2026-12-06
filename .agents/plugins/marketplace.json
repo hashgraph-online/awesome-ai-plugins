@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-06",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -5243,6 +5243,21 @@
       "install_url": "https://raw.githubusercontent.com/zfifteen/gh-project-plugin/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "Global Database",
+      "displayName": "Global Database",
+      "description": "Company search and verification, KYB ownership (officers, shareholders, beneficial owners, group structure), filed financials and B2B prospecting from 400+ official company registries through the hosted Global Database MCP server with OAuth sign-in, plus due diligence, company snapshot and prospect list skills.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "global-database",
+      "repo": "mcp-server",
+      "url": "https://github.com/global-database/mcp-server",
+      "install_url": "https://raw.githubusercontent.com/global-database/mcp-server/HEAD/codex/.codex-plugin/plugin.json"
+    },
+    {
       "name": "Groundsocial",
       "displayName": "Groundsocial",
       "description": "Eight read-only social research skills (brand mentions, competitor audits, creator vetting, subreddit research, TikTok trends, YouTube transcripts, comment mining) on public data from Reddit, X, TikTok, YouTube and 70+ more platforms through the hosted Groundsocial MCP server.",
@@ -6017,6 +6032,21 @@
       "repo": "skills",
       "url": "https://github.com/okdataapi/skills",
       "install_url": "https://raw.githubusercontent.com/okdataapi/skills/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "OmniFire",
+      "displayName": "OmniFire",
+      "description": "Draft, preview, schedule and publish social media posts, reply to comments and reviews, and track results through OmniFire's hosted MCP server and a bundled skill.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "EasyJoy-Technologies",
+      "repo": "omnifire-agent-plugin",
+      "url": "https://github.com/EasyJoy-Technologies/omnifire-agent-plugin",
+      "install_url": "https://raw.githubusercontent.com/EasyJoy-Technologies/omnifire-agent-plugin/HEAD/plugin.json"
     },
     {
       "name": "OpenProject Codex",
@@ -13608,14 +13638,10 @@
       "description": "Claude Code plugin and Python CLI that strips hidden Unicode tags, bidi overrides, and HTML/CSS prompt-injection payloads from untrusted inputs, quarantines repository hook traps, and audits local transcripts via `xray`",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ],
       "owner": "argoness-prime",
       "repo": "iron-veil",
       "url": "https://github.com/argoness-prime/iron-veil",
-      "install_url": "https://raw.githubusercontent.com/argoness-prime/iron-veil/HEAD/.claude-plugin/plugin.json"
+      "installation_url": "https://github.com/argoness-prime/iron-veil#readme"
     },
     {
       "name": "Ironheights",
@@ -18137,6 +18163,21 @@
       "installation_url": "https://github.com/allscreenshots/allscreenshots-plugin#readme"
     },
     {
+      "name": "Almighty 3D",
+      "displayName": "Almighty 3D",
+      "description": "MCP server and Agent Skill: keyless remote Streamable HTTP server for 3D game asset pipelines (GLB, FBX, USDZ, VRM, Mixamo), Godot/Unity/Unreal/Babylon.js/three.js animation import code, and Studio prompt preparation",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "founden-bot",
+      "repo": "almighty-3d-mcp",
+      "url": "https://github.com/founden-bot/almighty-3d-mcp",
+      "install_url": "https://raw.githubusercontent.com/founden-bot/almighty-3d-mcp/HEAD/.claude-plugin/plugin.json"
+    },
+    {
       "name": "Anode",
       "displayName": "Anode",
       "description": "Claude Code plugin for a hidden background Windows desktop for agents: GUI automation, UI Automation, screenshots and app testing without taking over your mouse",
@@ -20813,6 +20854,21 @@
       "installation_url": "https://github.com/walkover-mcp/liliphant#readme"
     },
     {
+      "name": "LINE & STONE Icon Picker",
+      "displayName": "LINE & STONE Icon Picker",
+      "description": "MCP server: searches line icons by meaning and inserts the real SVG or React/Vue component in Cursor, Claude Code, VS Code or Claude Desktop, with 100 icons free",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "lineandstone",
+      "repo": "icons-mcp",
+      "url": "https://github.com/lineandstone/icons-mcp",
+      "installation_url": "https://github.com/lineandstone/icons-mcp#readme"
+    },
+    {
       "name": "LinkBit",
       "displayName": "LinkBit",
       "description": "MCP server: shorten URLs, generate QR codes, and read click analytics via LinkBit (npx linkbit-mcp, slk_ API key)",
@@ -22149,14 +22205,10 @@
       "description": "Claude Code plugin for the RankControl CLI: plan, write and publish SEO articles to your own CMS, then check Google rankings, site traffic and AI citations from the terminal",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ],
       "owner": "rankcontrol",
       "repo": "rankcontrol",
       "url": "https://github.com/rankcontrol/rankcontrol",
-      "install_url": "https://raw.githubusercontent.com/rankcontrol/rankcontrol/HEAD/.claude-plugin/plugin.json"
+      "installation_url": "https://github.com/rankcontrol/rankcontrol#readme"
     },
     {
       "name": "RAPR AI",

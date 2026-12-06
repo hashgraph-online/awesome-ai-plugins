@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-04",
-  "total": 1737,
+  "last_updated": "2026-12-06",
+  "total": 1741,
   "platforms": [
     "codex",
     "grok",
@@ -4918,6 +4918,20 @@
       ]
     },
     {
+      "name": "Global Database",
+      "url": "https://github.com/global-database/mcp-server",
+      "owner": "global-database",
+      "repo": "mcp-server",
+      "description": "Company search and verification, KYB ownership (officers, shareholders, beneficial owners, group structure), filed financials and B2B prospecting from 400+ official company registries through the hosted Global Database MCP server with OAuth sign-in, plus due diligence, company snapshot and prospect list skills.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/global-database/mcp-server/HEAD/codex/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
       "name": "Groundsocial",
       "url": "https://github.com/shivanshmehendiratta/groundsocial-skills",
       "owner": "shivanshmehendiratta",
@@ -5638,6 +5652,20 @@
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/okdataapi/skills/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
+      "name": "OmniFire",
+      "url": "https://github.com/EasyJoy-Technologies/omnifire-agent-plugin",
+      "owner": "EasyJoy-Technologies",
+      "repo": "omnifire-agent-plugin",
+      "description": "Draft, preview, schedule and publish social media posts, reply to comments and reviews, and track results through OmniFire's hosted MCP server and a bundled skill.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/EasyJoy-Technologies/omnifire-agent-plugin/HEAD/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -12713,11 +12741,7 @@
       "description": "Claude Code plugin and Python CLI that strips hidden Unicode tags, bidi overrides, and HTML/CSS prompt-injection payloads from untrusted inputs, quarantines repository hook traps, and audits local transcripts via `xray`",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/argoness-prime/iron-veil/HEAD/.claude-plugin/plugin.json",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ]
+      "installation_url": "https://github.com/argoness-prime/iron-veil#readme"
     },
     {
       "name": "Ironheights",
@@ -16915,6 +16939,20 @@
       ]
     },
     {
+      "name": "Almighty 3D",
+      "url": "https://github.com/founden-bot/almighty-3d-mcp",
+      "owner": "founden-bot",
+      "repo": "almighty-3d-mcp",
+      "description": "MCP server and Agent Skill: keyless remote Streamable HTTP server for 3D game asset pipelines (GLB, FBX, USDZ, VRM, Mixamo), Godot/Unity/Unreal/Babylon.js/three.js animation import code, and Studio prompt preparation",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/founden-bot/almighty-3d-mcp/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Anode",
       "url": "https://github.com/skulitom/Anode",
       "owner": "skulitom",
@@ -19402,6 +19440,20 @@
       ]
     },
     {
+      "name": "LINE & STONE Icon Picker",
+      "url": "https://github.com/lineandstone/icons-mcp",
+      "owner": "lineandstone",
+      "repo": "icons-mcp",
+      "description": "MCP server: searches line icons by meaning and inserts the real SVG or React/Vue component in Cursor, Claude Code, VS Code or Claude Desktop, with 100 icons free",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/lineandstone/icons-mcp#readme",
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "LinkBit",
       "url": "https://github.com/yutotanakastar/linkbit-mcp",
       "owner": "yutotanakastar",
@@ -20644,11 +20696,7 @@
       "description": "Claude Code plugin for the RankControl CLI: plan, write and publish SEO articles to your own CMS, then check Google rankings, site traffic and AI citations from the terminal",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/rankcontrol/rankcontrol/HEAD/.claude-plugin/plugin.json",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ]
+      "installation_url": "https://github.com/rankcontrol/rankcontrol#readme"
     },
     {
       "name": "RAPR AI",
