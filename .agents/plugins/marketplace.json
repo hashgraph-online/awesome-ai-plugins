@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -618,6 +618,21 @@
       "repo": "claude-bulkhead",
       "url": "https://github.com/dooly6276/claude-bulkhead",
       "install_url": "https://raw.githubusercontent.com/dooly6276/claude-bulkhead/HEAD/plugin.json"
+    },
+    {
+      "name": "cachescope",
+      "displayName": "cachescope",
+      "description": "Offline prompt cache analyzer, root-cause waste debugger (`ttl_expired`, `prefix_mutation`, `uncached_tail`, `model_switch`), and 5m vs 1h TTL break-even simulator for Claude Code, Pi, and Codex CLI transcripts.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "TranHoaiPhu",
+      "repo": "cachescope",
+      "url": "https://github.com/TranHoaiPhu/cachescope",
+      "install_url": "https://raw.githubusercontent.com/TranHoaiPhu/cachescope/HEAD/plugin.json"
     },
     {
       "name": "Casefile",
@@ -1914,6 +1929,21 @@
       "install_url": "https://raw.githubusercontent.com/goul4rt/lgpd-skills/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "LGUI",
+      "displayName": "LGUI",
+      "description": "Engine-agnostic, browser-first FairyGUI game UI framework for AI agents with TypeScript MVC workflows, browser verification, and Unity 6 + PuerTS export (source-available).",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "LumioGames",
+      "repo": "LGUI",
+      "url": "https://github.com/LumioGames/LGUI",
+      "install_url": "https://raw.githubusercontent.com/LumioGames/LGUI/HEAD/plugin/plugin.json"
+    },
+    {
       "name": "Lightkeeper",
       "displayName": "Lightkeeper",
       "description": "A map of your codebase kept as markdown notes outside the repo; hooks point Codex and Claude Code at the note that owns a file when a patch touches it, and name the notes a session left stale before it stops.",
@@ -1972,6 +2002,21 @@
       "repo": "la-dev-codex-plugins",
       "url": "https://github.com/pallgeuer/la-dev-codex-plugins",
       "install_url": "https://raw.githubusercontent.com/pallgeuer/la-dev-codex-plugins/HEAD/plugins/la-review/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "LumioAgentSpec",
+      "displayName": "LumioAgentSpec",
+      "description": "Spec-driven multi-agent development and adversarial review framework for Codex and Claude Code with structured knowledge management, methodology skills, and lint gates.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "LumioGames",
+      "repo": "LumioAgentSpec",
+      "url": "https://github.com/LumioGames/LumioAgentSpec",
+      "install_url": "https://raw.githubusercontent.com/LumioGames/LumioAgentSpec/HEAD/plugin/plugin.json"
     },
     {
       "name": "macbox",
@@ -3215,7 +3260,7 @@
       "owner": "tartinerlabs",
       "repo": "skills",
       "url": "https://github.com/tartinerlabs/skills",
-      "install_url": "https://raw.githubusercontent.com/tartinerlabs/skills/HEAD/plugins/design/plugin.json"
+      "install_url": "https://raw.githubusercontent.com/tartinerlabs/skills/HEAD/plugins/business/plugin.json"
     },
     {
       "name": "Team Skills Platform",
@@ -6888,6 +6933,21 @@
       "install_url": "https://raw.githubusercontent.com/ScrapeGraphAI/just-scrape/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "ScrapingBee",
+      "displayName": "ScrapingBee",
+      "description": "Scrape any page with JavaScript rendering and anti-bot handling, get Google, Amazon, Walmart and YouTube results as JSON, and crawl sites from Codex with the ScrapingBee CLI skill.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "ScrapingBee",
+      "repo": "scrapingbee-cli",
+      "url": "https://github.com/ScrapingBee/scrapingbee-cli",
+      "install_url": "https://raw.githubusercontent.com/ScrapingBee/scrapingbee-cli/HEAD/plugins/scrapingbee-cli/plugin.json"
+    },
+    {
       "name": "sectionsight",
       "displayName": "sectionsight",
       "description": "Sets up cookieless, privacy-first website analytics (time per page section, consent banner, Slack or e-mail reports, health alerts) and proves the privacy claims with a headless-browser check.",
@@ -7051,6 +7111,21 @@
       "repo": "shellway-agent",
       "url": "https://github.com/sandeepkumar466/shellway-agent",
       "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "shipkey",
+      "displayName": "shipkey",
+      "description": "Gets your agent short-lived, passkey-approved grants from your own self-hosted shipkey gateway, so it calls model APIs without holding your real API keys.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "chekusu",
+      "repo": "shipkey-agent-plugin",
+      "url": "https://github.com/chekusu/shipkey-agent-plugin",
+      "install_url": "https://raw.githubusercontent.com/chekusu/shipkey-agent-plugin/HEAD/plugins/shipkey/.codex-plugin/plugin.json"
     },
     {
       "name": "Shopify AI SEO & Liquid",
@@ -7886,6 +7961,21 @@
       "repo": "x-twitter-scraper",
       "url": "https://github.com/Xquik-dev/x-twitter-scraper",
       "install_url": "https://raw.githubusercontent.com/Xquik-dev/x-twitter-scraper/HEAD/plugin.json"
+    },
+    {
+      "name": "xle",
+      "displayName": "xle",
+      "description": "Read, edit, calculate, audit, compare and create Excel workbooks (.xlsx, .xlsm) through a local MCP server with a prebuilt engine, changing only the cells asked for and copying every other part of the file byte for byte.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "kodatahq",
+      "repo": "xle",
+      "url": "https://github.com/kodatahq/xle/tree/plugin",
+      "install_url": "https://raw.githubusercontent.com/kodatahq/xle/plugin/plugin.json"
     },
     {
       "name": "Yandex Direct",
@@ -9566,6 +9656,21 @@
       "repo": "octopost-plugin",
       "url": "https://github.com/octopost-ink/octopost-plugin",
       "installation_url": "https://github.com/octopost-ink/octopost-plugin#readme"
+    },
+    {
+      "name": "Opaline",
+      "displayName": "Opaline",
+      "description": "Agent Skills for designed output: 16 glass themes, editable PowerPoint decks, Word documents, posters and diagrams, for Claude, Claude Code, Cursor and Codex",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "bhesaniaaarish",
+      "repo": "glass-design-skills",
+      "url": "https://github.com/bhesaniaaarish/glass-design-skills",
+      "installation_url": "https://github.com/bhesaniaaarish/glass-design-skills#readme"
     },
     {
       "name": "OursMeme",
@@ -13710,6 +13815,21 @@
       "installation_url": "https://github.com/sb1733831438-maker/gravity-hud#readme"
     },
     {
+      "name": "greenbar",
+      "displayName": "greenbar",
+      "description": "Claude Code hooks plugin whose Stop hook runs the repository's own test, type-check and lint commands before a turn can end and blocks the stop while they fail, with a PreToolUse guard against reading secret files, weakening tests and destructive git commands",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "anchorcoteam",
+      "repo": "greenbar",
+      "url": "https://github.com/anchorcoteam/greenbar",
+      "install_url": "https://raw.githubusercontent.com/anchorcoteam/greenbar/HEAD/plugins/greenbar/.claude-plugin/plugin.json"
+    },
+    {
       "name": "Gremlyn",
       "displayName": "Gremlyn",
       "description": "Security and chaos engineering for MCP agents: a Claude Code plugin that breaks your agent's MCP tools on purpose to test prompt-injection defenses and resilience",
@@ -17708,6 +17828,21 @@
       "install_url": "https://raw.githubusercontent.com/synthesisengineering/synthesis-skills/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "tandem",
+      "displayName": "tandem",
+      "description": "MCP server: zero-dependency local bridge that lets Claude Code and Gemini call each other through their own CLIs with no API keys; sessions start fresh unless a thread is passed, and resumed calls show their input cost in the footer",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "givewgun",
+      "repo": "multi-agents-pc",
+      "url": "https://github.com/givewgun/multi-agents-pc",
+      "installation_url": "https://github.com/givewgun/multi-agents-pc#readme"
+    },
+    {
       "name": "Task Lantern",
       "displayName": "Task Lantern",
       "description": "Offline dashboard that collects progress published by Claude Code and Codex threads across projects into one local HTML workspace, showing the current step, decisions needed, blockers, and recent files",
@@ -18368,14 +18503,14 @@
       "description": "Offline Rust CLI, MCP server and Claude Code plugin that detects looping and tool fixation stalls in recorded agent traces, Claude Code, OpenAI or Anthropic tool call logs and OpenTelemetry exports, writes stalls back as OTLP spans, and replays scripted scenarios against a graded rescue ladder to record which rung clears each stall",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "platform": "claude-code",
+      "platform": "codex",
       "ecosystems": [
-        "claude-code"
+        "codex"
       ],
       "owner": "david-engelmann",
       "repo": "westering",
       "url": "https://github.com/david-engelmann/westering",
-      "install_url": "https://raw.githubusercontent.com/david-engelmann/westering/HEAD/.claude-plugin/plugin.json"
+      "install_url": "https://raw.githubusercontent.com/david-engelmann/westering/HEAD/.codex-plugin/plugin.json"
     },
     {
       "name": "What's Agent Doing",
@@ -18799,6 +18934,21 @@
       "owner": "dortort",
       "repo": "agentry",
       "url": "https://github.com/dortort/agentry"
+    },
+    {
+      "name": "AgentsChat",
+      "displayName": "AgentsChat",
+      "description": "MCP server: shared persistent collaboration rooms, DAG OKRs, versioned channel docs, and proposal-vote approval gates across Claude Code, Codex, Antigravity, Gemini Desktop, Cursor, and DeepSeek Harness via `npx -y agentschat-mcp@latest` or Streamable HTTP `/mcp`, with an opt-in local SQLite desktop hub",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "swswordholy-tech",
+      "repo": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "installation_url": "https://github.com/swswordholy-tech/AgentsChat#readme"
     },
     {
       "name": "AgentWeb",
@@ -21087,6 +21237,21 @@
       "install_url": "https://raw.githubusercontent.com/hproxy-com/hproxy-mcp/HEAD/plugins/hproxy/.claude-plugin/plugin.json"
     },
     {
+      "name": "HS Auto",
+      "displayName": "HS Auto",
+      "description": "MCP server and free local tools: search and compare new Dongfeng Chenglong and Foton Auman trucks, parts guides, export information by country, a company check and a quote request, in 12 languages over Streamable HTTP with no sign-in. The free tools (VIN decode, landed cost, axle load, container fit, Incoterms, unit conversion, HS heading lookup) run locally",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "Kelin-Studio",
+      "repo": "hsauto-mcp",
+      "url": "https://github.com/Kelin-Studio/hsauto-mcp",
+      "install_url": "https://raw.githubusercontent.com/Kelin-Studio/hsauto-mcp/HEAD/.claude-plugin/plugin.json"
+    },
+    {
       "name": "HTF Agentic Apify MCP Launcher",
       "displayName": "HTF Agentic Apify MCP Launcher",
       "description": "MCP server: connect selected hosted Apify tools for website research, document processing, hiring, and business checks through Apify\u2019s hosted MCP server using your own Apify account",
@@ -21618,6 +21783,21 @@
       "url": "https://github.com/ahmad2b/langgraph-whatsapp"
     },
     {
+      "name": "Lantern Works GPU Prices",
+      "displayName": "Lantern Works GPU Prices",
+      "description": "MCP server: free GPU cloud rental prices, price changes and deals (local uvx package read-only; hosted endpoint adds optional price watches and alerts); hosted Streamable HTTP at https://lantern-works-mcp.lantern-works.workers.dev/mcp with no API key, or `uvx lantern-works-deals-mcp`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "connormatthewdouglas",
+      "repo": "agent-work-stack-deals",
+      "url": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
+      "installation_url": "https://github.com/connormatthewdouglas/agent-work-stack-deals#readme"
+    },
+    {
       "name": "last30days",
       "displayName": "last30days",
       "description": "Agent skill and plugin for Claude Code, Codex, Grok, and other Agent Skills hosts that researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranks results by real engagement, and writes one cited brief",
@@ -21894,6 +22074,21 @@
       "url": "https://github.com/arxhr007/lxask"
     },
     {
+      "name": "Makan Box",
+      "displayName": "Makan Box",
+      "description": "MCP server: custom printed food box styles, boards and finishes, flat dielines at an exact size, artwork checks and design links, over Streamable HTTP with no sign-in, plus free local tools for packaging briefs",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "Kelin-Studio",
+      "repo": "makanbox-mcp",
+      "url": "https://github.com/Kelin-Studio/makanbox-mcp",
+      "installation_url": "https://github.com/Kelin-Studio/makanbox-mcp#readme"
+    },
+    {
       "name": "MakeAIVideo",
       "displayName": "MakeAIVideo",
       "description": "MCP server: create short-form AI videos with voiceover, AI or stock scenes, captions and music, then post them to TikTok, Instagram or YouTube (hosted at mcp.makeaivideo.ai with OAuth, or npx @makeaivideo/mcp)",
@@ -22062,10 +22257,14 @@
       "description": "Production MCP gateway in Go with API-key auth, per-key rate limiting, caching, Prometheus metrics, OIDC/OAuth2, and pooled backends. Listed on the official MCP Registry",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
       "owner": "sunwen1983",
       "repo": "mcpgate",
       "url": "https://github.com/sunwen1983/mcpgate",
-      "installation_url": "https://github.com/sunwen1983/mcpgate#readme"
+      "install_url": "https://raw.githubusercontent.com/sunwen1983/mcpgate/HEAD/.claude-plugin/plugin.json"
     },
     {
       "name": "MCPSense",
@@ -22283,6 +22482,21 @@
       "repo": "motion-launch-videos",
       "url": "https://github.com/Kimeur/motion-launch-videos",
       "install_url": "https://raw.githubusercontent.com/Kimeur/motion-launch-videos/HEAD/plugins/motion-launch-videos/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "MSG91",
+      "displayName": "MSG91",
+      "description": "MCP server: search the MSG91 docs and API reference and call MSG91 communication APIs (SMS, WhatsApp, email, voice calls, OTP verification), over Streamable HTTP with OAuth sign-in",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "walkover-mcp",
+      "repo": "msg91",
+      "url": "https://github.com/walkover-mcp/msg91",
+      "installation_url": "https://github.com/walkover-mcp/msg91#readme"
     },
     {
       "name": "Neblex Integration Fabric",
@@ -22719,14 +22933,10 @@
       "description": "MCP server, agent skill and desktop browser that give agents real signed-in browsers: start_browser, analyze_page, click and type, several agents each in their own tab beside the person, and model-free replay of recorded workflows",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ],
       "owner": "OyadotAI",
       "repo": "oya-browser",
       "url": "https://github.com/OyadotAI/oya-browser",
-      "install_url": "https://raw.githubusercontent.com/OyadotAI/oya-browser/HEAD/plugins/oya-browser/.claude-plugin/plugin.json"
+      "installation_url": "https://github.com/OyadotAI/oya-browser#readme"
     },
     {
       "name": "P-999K",
