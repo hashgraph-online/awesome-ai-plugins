@@ -992,6 +992,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [virtual-team](https://github.com/ovargas/virtual-team) - Claude Code and Codex plugin providing slash commands, skills, agents, and hooks that run a TDD feature pipeline from spec to shipping.
 - [Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic) - Zero-dependency 100+ language voice dictation and audio transcription plugin, skill, and stdio MCP server feeding workspace filenames as vocabulary hints with Clean-Takes mode.
 - [Waggle](https://github.com/Abhigyan-Shekhar/Waggle-mcp) - Persistent graph-backed conversational memory for Codex that recalls project decisions, constraints, preferences, and outcomes across sessions.
+- [walkie](https://github.com/Arhitect-Nagual-Agent/walkie) - A walkie-talkie for Claude Code and Codex sessions in VS Code: it tells you by voice which session is done or waiting for you and puts your spoken answer into that session.
 - [web-ai-agent-skills](https://github.com/webmaxru/web-ai-agent-skills) - Agent skills that guide coding agents through integrating browser Web AI APIs: Prompt API, Translator, Language Detector, Proofreader, WebMCP, and WebNN.
 - [web-mcp](https://github.com/amitnarw/web-mcp) - Local Chromium browser control for AI agents to automate websites, test UI, fill forms, navigate pages, and capture screenshots.
 - [WebLatexMCP](https://github.com/elias-ramzi/WebLatexMCP) - MCP server plus bundled skills for editing, compiling, and committing LaTeX in git-hosted projects like Overleaf.
