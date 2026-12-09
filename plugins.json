@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-08",
-  "total": 1825,
+  "last_updated": "2026-12-09",
+  "total": 1832,
   "platforms": [
     "codex",
     "grok",
@@ -5144,6 +5144,20 @@
       ]
     },
     {
+      "name": "Imagera",
+      "url": "https://github.com/alexadams6ix/imagera-skills",
+      "owner": "alexadams6ix",
+      "repo": "imagera-skills",
+      "description": "Generate and edit images, video, voice and music through the hosted Imagera MCP server (OAuth sign-in) and 37 skills, with the credit cost stated before each run. Website: https://imagera.ai/mcp",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/alexadams6ix/imagera-skills/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
       "name": "imzala",
       "url": "https://github.com/asimokat/imzala-eklenti",
       "owner": "asimokat",
@@ -7104,6 +7118,20 @@
       ]
     },
     {
+      "name": "ThreadFox Lite",
+      "url": "https://github.com/amflimited/threadfox-lite",
+      "owner": "amflimited",
+      "repo": "threadfox-lite",
+      "description": "Read-only Reddit research tools and the reddit-rules-first skill for Codex.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/amflimited/threadfox-lite/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
       "name": "TokenChronicle",
       "url": "https://github.com/HuaHuiJian/tokenchronicle-marketplace",
       "owner": "HuaHuiJian",
@@ -7909,6 +7937,20 @@
       ]
     },
     {
+      "name": "Baton",
+      "url": "https://github.com/Recoilx2/Baton",
+      "owner": "Recoilx2",
+      "repo": "Baton",
+      "description": "Agent skill that enforces a GitHub-backed ticket and review workflow so Claude Code, Codex, OpenCode or any harness can hand off work across sessions",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/Recoilx2/Baton#readme",
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "BeReach LinkedIn Prospecting Skills",
       "url": "https://github.com/bereach-ai/linkedin-prospecting-skills",
       "owner": "bereach-ai",
@@ -8679,6 +8721,20 @@
       ]
     },
     {
+      "name": "kenji skills",
+      "url": "https://github.com/kensaurus/skills",
+      "owner": "kensaurus",
+      "repo": "skills",
+      "description": "162 Agent Skills that run as playbooks for building, fixing, auditing, testing and shipping, with a completion gate that refuses \"done\" while checklist items remain",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/kensaurus/skills#readme",
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "kill-my-idea",
       "url": "https://github.com/RemiPelloux/kill-my-idea",
       "owner": "RemiPelloux",
@@ -8870,6 +8926,20 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/leeguooooo/memory-use#readme",
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Mint Three.js Agent Skills",
+      "url": "https://github.com/mintdotgg/mint-threejs-skills",
+      "owner": "mintdotgg",
+      "repo": "mint-threejs-skills",
+      "description": "MIT-licensed Agent Skills (`SKILL.md`) for building Three.js and WebGL/WebGPU 3D scenes with Claude Code, Cursor, and Codex, pairing with ~5,470 free CC0 3D models on mint.gg",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/mintdotgg/mint-threejs-skills#readme",
       "ecosystems": [
         "agent-skills"
       ]
@@ -9570,6 +9640,20 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/georgesmomo/tech-to-motion#readme",
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Tivrin Career & ATS Skills",
+      "url": "https://github.com/Tivrin/tivrin-claude-cursor-skills",
+      "owner": "Tivrin",
+      "repo": "tivrin-claude-cursor-skills",
+      "description": "Agent Skill (`skills/tivrin-job-search/SKILL.md`) and MIT-licensed IDE packs for Claude Code, Cursor, Windsurf, Copilot, and Cline covering live global job search across 465,000+ roles in 21 markets, visa sponsorship checks, employer-stated salary benchmarks, and ATS resume matching via Tivrin's zero-auth MCP server (`https://tivrin.com/mcp/public`)",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/Tivrin/tivrin-claude-cursor-skills#readme",
       "ecosystems": [
         "agent-skills"
       ]
@@ -10555,6 +10639,20 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/anglesvideo/angles-video-skills#readme"
+    },
+    {
+      "name": "Anki-Break",
+      "url": "https://github.com/JasperMeijerink/anki-break",
+      "owner": "JasperMeijerink",
+      "repo": "anki-break",
+      "description": "Claude Code plugin that opens Anki for flashcard reviews while Claude works and switches you back to your terminal when it is done or needs you",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/JasperMeijerink/anki-break/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "antidote",
