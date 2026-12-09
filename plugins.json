@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-09",
-  "total": 1833,
+  "total": 1834,
   "platforms": [
     "codex",
     "grok",
@@ -4718,6 +4718,20 @@
       ]
     },
     {
+      "name": "Devplan (devplan.com)",
+      "url": "https://github.com/devplaninc/devplan-plugins",
+      "owner": "devplaninc",
+      "repo": "devplan-plugins",
+      "description": "Hosted MCP server with OAuth sign-in and skills that give Codex a team's product memory: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/devplaninc/devplan-plugins/HEAD/plugins/devplan/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
       "name": "dex",
       "url": "https://github.com/exmergo/dex",
       "owner": "exmergo",
@@ -5714,6 +5728,20 @@
         "mcp"
       ],
       "installation_url": "https://github.com/mohamedalani/mimikflow-mcp#readme"
+    },
+    {
+      "name": "Mint",
+      "url": "https://github.com/mintdotgg/mint-agent-skills",
+      "owner": "mintdotgg",
+      "repo": "mint-agent-skills",
+      "description": "Search 8,573+ free CC0 1.0 GLB 3D models and generate or revise PBR 3D assets through Mint's hosted MCP server (`https://mcp.mint.gg/mcp`) with OAuth 2.1 and companion Codex skills.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/mintdotgg/mint-agent-skills/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
     },
     {
       "name": "Mobazha",
@@ -10003,20 +10031,6 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/not-so-fat/agent-deck/HEAD/.claude-plugin/plugin.json",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ]
-    },
-    {
-      "name": "Agent Guard",
-      "url": "https://github.com/JeongJaeSoon/agent-guard",
-      "owner": "JeongJaeSoon",
-      "repo": "agent-guard",
-      "description": "Real-time secret-leak guardrails for AI coding agents (Claude Code, Codex), Git hooks, and CI",
-      "category": "Development & Workflow",
-      "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/JeongJaeSoon/agent-guard/HEAD/plugins/agent-guard/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
