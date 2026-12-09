@@ -1014,6 +1014,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [xcode-mods](https://github.com/artemnovichkov/xcode-mods) - Claude Code plugin that brings Xcode build, run, tests, console and SwiftUI previews into live panes over the headless Xcode MCP server.
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents that creates a dedicated branch/worktree per task, delegates to Pi and Codex subagents, and enforces typed task, validation, merge, and release-readiness boundaries with receipt-backed repository changes.
 - [Zagrosi Forge](https://github.com/zagrosi-code/zagrosi-forge) - Decompose broad project briefs into researched plans and implement sectioned work with TDD, quality gates, and traceability.
+- [zhann](https://github.com/oguzhan-yildirim/zhann) - Visual multi-agent workflow canvas, 5-platform compiler (Claude Code, Codex, Cursor, Antigravity, Gemini CLI), and blind-jury MCP conductor with Permission Bubbles, score gates (plateau & regression detection), human-only checkpoints, and zero telemetry (MIT, npm `zhann@1.1.0`, 192 tests).
 - [zui](https://github.com/easysoft/zui) - Codex skills that integrate the ZUI 3 web UI framework into existing projects and generate standalone ZUI-powered pages from plain briefs.
 
 ### Tools & Integrations
