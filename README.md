@@ -1935,6 +1935,7 @@ The score is best used as a quick trust signal and triage summary (not the only 
 
 ## Guides & Articles
 
+- [Best Pi extensions for unattended runs: 20 tested](https://orbi.build/blog/best-pi-extensions/?ref=dir-awesome-ai-plugins) - 20 Pi coding agent extensions tested with no terminal or desktop session (MCP, web search, subagents, task and command guards); which work, which change config for the next session, and which need a UI. By the Orbi team.
 - [Claude Finance Plugin: Every Skill Explained](https://agentsfinance.io/entries/guide-claude-finance-plugin-skills-prompts-2026/) - Walkthrough of the eight skills in Anthropic's open finance plugin for Claude (journal entries, reconciliation, financial statements, variance analysis, SOX testing), with example prompts and first-hand practitioner reports.
 - [Codex Plugins, Visually Explained](https://adithyan.io/blog/codex-plugins-visual-explainer) - Visual walkthrough by @adithyan.
 - [Codex Plugins: Slack, Figma, Google Drive](https://arstechnica.com/ai/2026/03/openai-brings-plugins-to-codex-closing-some-of-the-gap-with-claude-code/) - Ars Technica feature deep dive.
