@@ -1143,6 +1143,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [claude-dev-suite](https://github.com/claude-dev-suite/claude-dev-suite) - Detects a project's stack and installs the matching agents, framework skills and MCP servers into it, writing each assistant's own config format for Claude Code, Copilot, Cursor, Gemini CLI, Codex CLI, Cline and Kimi Code.
 - [claude-fuer-deutsches-recht](https://github.com/Klotzkette/claude-fuer-deutsches-recht) - Experimental German-law skill collection with installable plugins, drafting workflows, legal source checks, and practice case files.
 - [claude-math](https://github.com/vladimirrott/claude-math) - Emit mathematics as copy- and search-safe inline Unicode (∑, ≤, ℝ, x², matrices, set-builder) instead of LaTeX so equations stay legible in the Codex TUI, terminals, and Claude Code.
+- [ClaudeRewrite](https://github.com/aidevelopers2/claudeclear-mcp) - MCP server: removes the invisible Claude watermark from any text by rewriting it at the sentence level, preserving meaning, facts, numbers, and code.
 - [Clawifi](https://github.com/ReARCLabs/clawifi-claude-plugin) - Claude Code plugin and MCP server for the hosted Clawifi API, giving agents web search, page fetch and scrape (including PDFs), site mapping, crawling and question-focused passage extraction.
 - [clawock](https://github.com/KCNyu/clawock) - A reusable investment decision-workflow extension that adds evidence-gated, code-settled trading decisions to external agents like Claude Code and OpenClaw.
 - [ClawRouter](https://github.com/BlockRunAI/ClawRouter) - OpenClaw plugin providing local LLM routing across 88 models with x402 USDC or API-key billing, plus crypto, market, and phone-call tools.
@@ -1915,6 +1916,7 @@ The score is best used as a quick trust signal and triage summary (not the only 
 - [Awesome DeepSeek Harness Plugins](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) - Community-maintained DSH plugin list and discovery reference.
 - [awesome-ai-coding-tools](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) - Curated 3-tier taxonomy of coding agents, CLI harnesses, MCP servers, `AGENTS.md` templates, and local LLM execution guides.
 - [awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) - Codex-focused catalog that inspired this cross-platform list.
+- [Claude Market](https://www.claudemarket.ai) - Directory and marketplace for AI agent skills, plugins, MCP servers, and workflows for Claude Code, Codex, and other agent tools.
 - [dsplugin.app](https://dsplugin.app/) - DeepSeek Harness plugin directory.
 - [FindOpenSource Agent Skill Builder](https://findoss.dev/en/skills) - Free, no-login web tool that turns a selection from 346 open-source agent skills (10 packs) into one paste-in install prompt or the matching `npx skills add` commands for Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot or OpenCode, at project or global scope.
 - [HOL Plugin Registry](https://hol.org/registry/plugins) - Browse plugins with scanner-backed security analysis and trust scores.
