@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+from collections import Counter
 import difflib
 import json
 import os
@@ -62,6 +63,18 @@ class ScannerCiInspection:
     status: str
     workflow_paths: tuple[str, ...] = ()
     detail: str = ""
+
+
+@dataclass(frozen=True)
+class EcosystemEvidence:
+    """Recognized install or integration surfaces in a source repository."""
+
+    surfaces: tuple[str, ...]
+    guard_signals: tuple[str, ...] = ()
+
+    @property
+    def has_skill(self) -> bool:
+        return "agent-skills" in self.surfaces
 
 
 @dataclass(frozen=True)
@@ -189,13 +202,35 @@ def readme_urls_in_section(readme: str, section: str) -> set[str]:
     return urls
 
 
+def readme_listing_signatures_in_section(
+    readme: str, section: str
+) -> set[tuple[str, str, str]]:
+    """Return name, normalized URL and description for rows in one section."""
+
+    current_section = ""
+    signatures: set[tuple[str, str, str]] = set()
+    for line in readme.splitlines():
+        heading = re.match(r"^##\s+(.+?)\s*$", line)
+        if heading:
+            current_section = heading.group(1).strip()
+            continue
+        if current_section != section:
+            continue
+        match = README_ENTRY_RE.match(line.strip())
+        if match:
+            signatures.add(
+                (match.group(1).strip(), normalize_url(match.group(2)), match.group(5).strip())
+            )
+    return signatures
+
+
 def get_new_readme_entries_from_diff(diff: str, base_readme: str, head_readme: str) -> list[Contribution]:
-    """Find newly added Community Plugins entries in a README diff."""
+    """Find added or revised Community Plugins rows in a README diff."""
 
     if not diff:
         return []
 
-    base_urls = readme_urls_in_section(base_readme, "Community Plugins")
+    base_signatures = readme_listing_signatures_in_section(base_readme, "Community Plugins")
     readme_lines = head_readme.splitlines()
 
     entries: list[Contribution] = []
@@ -211,7 +246,8 @@ def get_new_readme_entries_from_diff(diff: str, base_readme: str, head_readme: s
             match = README_ENTRY_RE.match(content.strip())
             if match and current_readme_section(readme_lines, added_line_number) == "Community Plugins":
                 url = normalize_url(match.group(2))
-                if url not in base_urls and url not in seen_urls:
+                signature = (match.group(1).strip(), url, match.group(5).strip())
+                if signature not in base_signatures and url not in seen_urls:
                     seen_urls.add(url)
                     entries.append(
                         Contribution(
@@ -231,7 +267,7 @@ def get_new_readme_entries_from_diff(diff: str, base_readme: str, head_readme: s
 
 
 def get_new_readme_entries(base_ref: str) -> list[Contribution]:
-    """Find newly added Community Plugins entries in the local README diff."""
+    """Find added or revised Community Plugins rows in the local README diff."""
 
     diff = git("diff", base_ref, "--", "README.md")
     if not diff or not README_PATH.exists():
@@ -337,8 +373,11 @@ def workflow_files(owner: str, repo: str) -> list[tuple[str, str]]:
     return files
 
 
-def ensure_public_github_repository(contribution: Contribution) -> None:
-    """Fail catalog validation when the source repository is not reachable."""
+def ensure_public_github_repository(contribution: Contribution) -> str | None:
+    """Fail catalog validation when the source repository is not reachable.
+
+    Returns the default branch when GitHub reports a conservative branch name.
+    """
 
     url = f"https://api.github.com/repos/{contribution.owner}/{contribution.repo}"
     try:
@@ -351,6 +390,107 @@ def ensure_public_github_repository(contribution: Contribution) -> None:
         raise ValidationError(
             f"{contribution.url} is not a reachable public GitHub repository"
         )
+    branch = payload.get("default_branch")
+    if isinstance(branch, str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._/-]{0,99}", branch) and ".." not in branch:
+        return branch
+    return None
+
+
+KNOWN_MANIFESTS = {
+    ".claude-plugin/plugin.json": "claude-code",
+    ".codex-plugin/plugin.json": "codex",
+    ".grok-plugin/plugin.json": "grok",
+    ".kimi-plugin/plugin.json": "kimi",
+    "kimi.plugin.json": "kimi",
+    "dsh.bundle": "deepseek-harness",
+    ".mcp.json": "mcp",
+    "mcp.json": "mcp",
+    "herdr-plugin.toml": "herdr",
+}
+INSTALL_EVIDENCE_RE = re.compile(
+    r"(?i)(?:npx\s+skills\s+add|agent\s+skills?|mcp\s+server|"
+    r"model\s+context\s+protocol|(?:claude|codex|grok|kimi|herdr|opencode)\s+plugin|"
+    r"dsh\s+plugin)"
+)
+GUARD_SIGNAL_PATTERNS = (
+    ("system-of-record", re.compile(r"\bsystem of record\b", re.I)),
+    ("write-verification", re.compile(r"\b(?:verify|verif(?:ies|y|ied|ication))\b.{0,40}\bwrite|\bwrite.{0,40}\bverif", re.I | re.S)),
+    ("receipts", re.compile(r"\b(?:write|audit|signed|proof)\s+receipts?\b|\breceipts?\b", re.I)),
+    ("reconciliation", re.compile(r"\breconcil(?:e|iation|ing|es)\b|\bstate integrity\b", re.I)),
+    ("approval-controls", re.compile(r"\b(?:approval|approvals|approval gate|human[- ]in[- ]the[- ]loop)\b", re.I)),
+    ("drift-detection", re.compile(r"\b(?:drift detection|detect(?:s|ing)? drift|capability drift)\b", re.I)),
+    ("audit-trail", re.compile(r"\baudit trail\b|\bprovenance\b", re.I)),
+)
+
+
+def guard_signals(text: str) -> tuple[str, ...]:
+    return tuple(label for label, pattern in GUARD_SIGNAL_PATTERNS if pattern.search(text))
+
+
+def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -> EcosystemEvidence:
+    """Find conservative evidence that a source repo is an AI extension."""
+
+    tree_url = (
+        f"https://api.github.com/repos/{contribution.owner}/{contribution.repo}"
+        f"/git/trees/{quote(default_branch, safe='')}?recursive=1"
+    )
+    payload = github_json(tree_url)
+    paths = (
+        {
+            item.get("path")
+            for item in payload.get("tree", [])
+            if isinstance(item, dict) and isinstance(item.get("path"), str)
+        }
+        if isinstance(payload, dict)
+        else set()
+    )
+    surfaces: set[str] = set()
+    for path, surface in KNOWN_MANIFESTS.items():
+        if path in paths:
+            surfaces.add(surface)
+    if any(
+        path.endswith("/SKILL.md")
+        and not path.startswith(("docs/", "examples/"))
+        for path in paths
+    ):
+        surfaces.add("agent-skills")
+
+    try:
+        readme = content_file(
+            f"{contribution.owner}/{contribution.repo}", "README.md", default_branch
+        )
+    except ValidationError:
+        readme = ""
+    if INSTALL_EVIDENCE_RE.search(readme):
+        surfaces.add("documented-install")
+    return EcosystemEvidence(tuple(sorted(surfaces)), guard_signals(readme))
+
+
+def validate_ecosystem_entry(
+    contribution: Contribution, default_branch: str | None
+) -> EcosystemEvidence:
+    """Require every new listing to identify a real AI extension surface."""
+
+    if not default_branch:
+        raise ValidationError(
+            f"{contribution.url} does not expose a safe default branch for ecosystem validation"
+        )
+    evidence = source_ecosystem_evidence(contribution, default_branch)
+    if not evidence.surfaces:
+        raise ValidationError(
+            f"{contribution.url} does not expose a recognized AI extension surface "
+            "such as a plugin manifest, Agent Skill, MCP server, or documented client install"
+        )
+    marker = re.search(r"<!--\s*platform:\s*([a-z0-9-]+)\s*-->", contribution.description)
+    if marker and marker.group(1) == "standalone" and evidence.has_skill and set(evidence.surfaces) <= {
+        "agent-skills",
+        "documented-install",
+    }:
+        raise ValidationError(
+            f"{contribution.url} exposes an Agent Skills extension; list it under "
+            "Community Plugins → Agent Skills with `platform: agent-skills`, not `platform: standalone`"
+        )
+    return evidence
 
 
 def inspect_scanner_ci(contribution: Contribution) -> ScannerCiInspection:
@@ -396,12 +536,35 @@ def inspect_scanner_ci(contribution: Contribution) -> ScannerCiInspection:
     )
 
 
-def malformed_community_plugin_lines(diff: str, head_readme: str) -> list[str]:
-    """Return added Community Plugins bullets that do not match the catalog format."""
+def malformed_community_plugin_lines(
+    diff: str,
+    base_readme: str,
+    head_readme: str,
+) -> list[str]:
+    """Return new Community Plugins bullets that do not match the catalog format.
+
+    Exact lines already present in the base Community Plugins section may appear
+    as additions when an existing entry is reordered. They are not new
+    submissions and should not be rejected for using a legacy or
+    repository-local URL format.
+    """
 
     if not diff:
         return []
+    base_lines = base_readme.splitlines()
+    base_community_lines = Counter(
+        line.strip()
+        for number, line in enumerate(base_lines, start=1)
+        if current_readme_section(base_lines, number) == "Community Plugins"
+        and line.strip().startswith("- [")
+    )
     readme_lines = head_readme.splitlines()
+    head_community_lines = Counter(
+        line.strip()
+        for number, line in enumerate(readme_lines, start=1)
+        if current_readme_section(readme_lines, number) == "Community Plugins"
+        and line.strip().startswith("- [")
+    )
     malformed: list[str] = []
     added_line_number = 0
     for line in diff.splitlines():
@@ -414,6 +577,7 @@ def malformed_community_plugin_lines(diff: str, head_readme: str) -> list[str]:
             if (
                 current_readme_section(readme_lines, added_line_number) == "Community Plugins"
                 and content.startswith("- [")
+                and head_community_lines[content] > base_community_lines[content]
                 and README_ENTRY_RE.match(content) is None
             ):
                 malformed.append(content)
@@ -438,6 +602,10 @@ def list_open_pull_requests(repository: str, pull_request_number: int | None) ->
     pull_requests: list[OpenPullRequest] = []
     for payload in payloads:
         if not isinstance(payload, dict):
+            continue
+        # A manually dispatched number can name a closed or merged pull request;
+        # skip it so the gate never posts to a pull request that is no longer open.
+        if payload.get("state", "open") != "open":
             continue
         number = payload.get("number")
         title = payload.get("title")
@@ -507,7 +675,7 @@ def entries_for_open_pull_request(repository: str, pull_request: OpenPullRequest
             tofile="README.md",
         )
     )
-    malformed = malformed_community_plugin_lines(diff, head_readme)
+    malformed = malformed_community_plugin_lines(diff, base_readme, head_readme)
     if malformed:
         raise ValidationError(
             "Community Plugins entries must use `- [Name](https://github.com/owner/repo) - description`: "
@@ -569,28 +737,32 @@ def scan_open_pull_requests(
                     "failure_reasons": [],
                 }
             )
-            report_lines.append(f"- **{prefix}: PASS** — no new Community Plugins entries")
+            report_lines.append(f"- **{prefix}: PASS** — no new or revised Community Plugins entries")
             continue
 
         report_lines.append(f"- **{prefix}**")
-        scanner_contributions: list[dict[str, str]] = []
+        scanner_contributions: list[dict[str, object]] = []
         catalog_failures: list[str] = []
         for entry in entries:
             contribution = f"{entry.owner}/{entry.repo}"
             try:
-                ensure_public_github_repository(entry)
+                default_branch = ensure_public_github_repository(entry)
+                evidence = validate_ecosystem_entry(entry, default_branch)
             except ValidationError as error:
                 catalog_failures.append(str(error))
                 report_lines.append(f"  - `{contribution}`: **FAIL** — {error}")
                 continue
             inspection = inspect_scanner_ci(entry)
-            scanner_contributions.append(
-                {
-                    "owner": entry.owner,
-                    "repo": entry.repo,
-                    "scanner_ci": inspection.status,
-                }
-            )
+            scanner_contribution = {
+                "owner": entry.owner,
+                "repo": entry.repo,
+                "scanner_ci": inspection.status,
+            }
+            if default_branch:
+                scanner_contribution["default_branch"] = default_branch
+            if evidence.guard_signals:
+                scanner_contribution["guard_signals"] = list(evidence.guard_signals)
+            scanner_contributions.append(scanner_contribution)
             matrix.append(
                 {
                     "pr_number": pull_request.number,
@@ -599,7 +771,7 @@ def scan_open_pull_requests(
                 }
             )
             report_lines.append(
-                f"  - `{contribution}`: scanner CI {inspection.status}; queued for advisory scan"
+                f"  - `{contribution}`: scanner CI {inspection.status}; queued for required source scan"
             )
 
         if catalog_failures:
@@ -639,7 +811,7 @@ def scan_open_pull_requests(
         report_lines.extend(
             [
                 "",
-                "Catalog validation passed. Centralized scanner results are advisory.",
+                "Catalog validation passed. Centralized source scans must pass before merge.",
             ]
         )
 
@@ -743,8 +915,9 @@ def main() -> int:
         return 1
 
     diff = git("diff", args.base_ref, "--", "README.md")
+    base_readme = git("show", f"{args.base_ref}:README.md")
     head_readme = README_PATH.read_text(encoding="utf-8") if README_PATH.exists() else ""
-    malformed = malformed_community_plugin_lines(diff, head_readme)
+    malformed = malformed_community_plugin_lines(diff, base_readme, head_readme)
     if malformed:
         print("ERROR: malformed Community Plugins entries:", file=sys.stderr)
         for line in malformed:
@@ -764,13 +937,14 @@ def main() -> int:
     for entry in entries:
         print(f"Checking {entry.display_name} ({entry.owner}/{entry.repo})...")
         try:
-            ensure_public_github_repository(entry)
+            default_branch = ensure_public_github_repository(entry)
+            validate_ecosystem_entry(entry, default_branch)
         except ValidationError as error:
             catalog_failures += 1
             print(f"  FAIL: {error}", file=sys.stderr)
             continue
         inspection = inspect_scanner_ci(entry)
-        print(f"  scanner CI {inspection.status}; queued for advisory centralized scan")
+        print(f"  scanner CI {inspection.status}; queued for required centralized scan")
 
     if catalog_failures:
         print(
