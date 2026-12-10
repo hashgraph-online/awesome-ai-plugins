@@ -590,6 +590,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [dryforge](https://github.com/prekuter/dryforge) - Intent to implementation: ready, then go.
 - [dsh-product-subagent-console](https://github.com/Jokasa7/dsh-product-subagent-console) - Designs multi-Agent plans, observes real child-session trees, compares approved tasks with runtime attempts, and prepares evidence-backed recovery inside DeepSeek Harness conversations.
 - [dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume) - Whale-girl desktop pet for the DSH Web UI with pat-to-raise growth, work-state poses, 494 dialogue lines, 30 achievements and a built-in settings panel; local-first, zero telemetry.
+- [DVERA](https://github.com/SuresoftTechnologies/dvera-plugin) - Claude Code plugin with a local MCP server and agent skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests for functional-safety projects; requires a licensed CT installation.
 - [easi.run](https://github.com/julianosig/easi.run) - Self-hosted Chrome for AI agents via MCP or REST, with live human handoff.
 - [Easy-MCP](https://github.com/Mark007-R/Easy-MCP) - Turns plain Python functions into secure MCP servers, with ready-made read-only GitHub and Postgres servers installable in one command.
 - [EditLens](https://github.com/mymotomaker-ai/EditLens) - EditLens highlights each Claude edit on the page you're building, with its file and line, and shows Claude's chat and code beside it.
