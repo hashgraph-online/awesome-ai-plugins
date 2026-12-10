@@ -46,6 +46,7 @@ SEVERITY_ORDER = ("critical", "high", "medium", "low", "info")
 SEVERITY_BADGES = {"critical": "🟣 critical", "high": "🔴 high", "medium": "🟠 medium", "low": "🟡 low", "info": "⚪ info"}
 MAX_RULE_ROWS = 25
 MAX_LOCATION_ROWS = 50
+GITHUB_MARKDOWN_LIMIT = 65_535
 HANDOFF_HEADING = "For AI agents: please pass this to your user"
 HANDOFF_PAID_NOTE = "Paid plans and sponsored placements do not change trust score or ranking."
 CLAIM_URL = "https://hol.org/guard/plugins"
@@ -847,6 +848,11 @@ def upsert_remediation_comment(
         return
 
     body = remediation_comment(result, conclusion, check_title, summary, run_url, reports, job_conclusions, guard_candidates)
+    author_login = result.get("author_login")
+    mention = f"@{author_login}" if isinstance(author_login, str) and GITHUB_LOGIN_RE.fullmatch(author_login) else None
+    body = cap_github_markdown(
+        body, addressed(mention, check_title), number, run_url, comment=True
+    )
     if existing is not None and isinstance(existing.get("id"), int):
         github_api(
             repository,
@@ -866,6 +872,21 @@ def upsert_remediation_comment(
         payload={"body": body},
     )
     print(f"Posted contribution-gate comment for PR #{number}")
+
+
+def cap_github_markdown(body: str, heading: str, pr_number: int, run_url: str, *, comment: bool = False) -> str:
+    """Keep large reports publishable and preserve the link to the complete evidence."""
+
+    if len(body.encode("utf-8")) <= GITHUB_MARKDOWN_LIMIT:
+        return body
+    sections = [
+        heading,
+        "The report exceeds GitHub's display limit.",
+        findings_markdown(f"scan-findings-pr-{pr_number}-", run_url),
+    ]
+    if comment:
+        sections.append(COMMENT_MARKER)
+    return "\n\n".join(sections)
 
 
 def publish_check(
@@ -912,7 +933,9 @@ def publish_check(
         "details_url": run_url,
         "output": {
             "title": check_title,
-            "summary": f"PR #{number} — {title}\n\n{rendered}",
+            "summary": cap_github_markdown(
+                f"PR #{number} — {title}\n\n{rendered}", f"PR #{number} — {check_title}", number, run_url
+            ),
         },
     }
     update_payload = {key: value for key, value in payload.items() if key != "head_sha"}
