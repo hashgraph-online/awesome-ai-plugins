@@ -119,6 +119,25 @@ class ValidateContributionTests(unittest.TestCase):
             evidence = MODULE.validate_ecosystem_entry(contribution(), "main")
         self.assertEqual(evidence.surfaces, ("herdr",))
 
+    def test_large_recursive_tree_keeps_nested_skill_discovery(self) -> None:
+        tree = (
+            b'{"tree":[{"path":"plugins/example/skills/review/SKILL.md"}],"extra":"'
+            + b"x" * MODULE.MAX_GITHUB_JSON_BYTES
+            + b'"}'
+        )
+
+        def request(url, *, max_bytes):
+            self.assertIn("/git/trees/main?recursive=1", url)
+            if len(tree) > max_bytes:
+                raise MODULE.ValidationError("response exceeded configured limit")
+            return tree
+
+        with patch.object(MODULE, "request_bytes", side_effect=request), patch.object(
+            MODULE, "content_file", return_value=""
+        ):
+            evidence = MODULE.validate_ecosystem_entry(contribution(), "main")
+        self.assertEqual(evidence.surfaces, ("agent-skills",))
+
     def test_ecosystem_validation_accepts_nested_agent_skill(self) -> None:
         tree = {"tree": [{"path": "vendor/skills/review/SKILL.md"}]}
         with patch.object(MODULE, "github_json", return_value=tree), patch.object(
