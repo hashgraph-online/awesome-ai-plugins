@@ -1755,6 +1755,7 @@ submitting a repository.
 - [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - WeChat channel with a durable serial queue: messages land on disk first, one reply at a time, and unfinished work survives a restart.
 - [Vibe-Mathematics](https://github.com/ChongCyrus/Vibe-Mathematics) - Plugin bundle installing four multi-agent math problem-solving and cross-verification agent presets into DeepSeek Harness.
 - [whale-craft](https://github.com/yzi1b/whale-craft) - DeepSeek Harness plugin that runs a headless Minecraft bot per session, so the agent can join Java Edition servers and explore, build, and chat through tool calls; install with `dsh plugin add whale_craft`.
+- [YUEYUEXYS/dsh-think-ultra](https://github.com/YUEYUEXYS/dsh-think-ultra) - DeepSeek Harness plugin adding an Ultra reasoning-effort tier (mapped to the host's native max) with branch verification, execution gates, tool gating and vision tooling, shipped as a closed-source release tarball.
 
 ### OpenCode Plugins
 
