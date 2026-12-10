@@ -689,7 +689,6 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [ictfax-mcp](https://github.com/ictinnovations/ictfax-mcp) - MCP server for ICTFax. List and track fax transmissions, with opt-in tools to upload documents and send faxes.
 - [ictpbx-mcp](https://github.com/ictinnovations/ictpbx-mcp) - Read-only MCP server for ICTPBX. Inspect extensions, DID numbers, SIP trunks, tenants, and live PBX statistics.
 - [IDE Sync](https://github.com/PrySky-Labs/settings-sync-ide) - Zero-dependency cross-agent instruction synchronizer (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, Copilot, Cline) and local IDE profile detector with automatic .bak backups.
-- [Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat) - Zero-dependency multi-agent plugin, Agent Skill & `stdio` MCP server bridging Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & OpenRouter/DeepSeek/Groq keys for read-only Cross-Review and parallel comparison.
 - [idea-diamond](https://github.com/luckysharda/idea-diamond) - A Claude Code plugin for startup idea validation with predefined decision criteria, parallel research, skeptical review, and a human decision gate.
 - [IdeaScientist](https://github.com/junjiezhou1122/ideascientist-claude-code) - Evidence-grounded scientific ideation with literature discovery, isolated readers, and independent review in native Claude Code, Codex, and Pi agents.
 - [iris-agentic-dev](https://github.com/intersystems-community/iris-agentic-dev) - MCP server giving AI assistants live access to InterSystems IRIS — execute ObjectScript, query globals, inspect productions, run tests, search code, and manage skills.
@@ -788,6 +787,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [mstack](https://github.com/IMisbahk/mstack) - 61 skills, 19 agents and 33 prompts for Claude Code, Cursor, Codex and 16 more coding agents via npx @imisbahk/mstack.
 - [mstar-harness](https://github.com/btspoony/mstar-harness) - Multi-agent code harness plugin that routes work through PM, dev, QC, and QA roles with deterministic workflow gates enforced by a TypeScript engine, installable across dsh, omp, OpenCode, Cursor, Kimi Code, ZCode, and Codex.
 - [multi](https://github.com/szarkans/multi) - Runs code-review and verification tasks through multiple AI models and consolidates their findings into one report.
+- [Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat) - Zero-dependency multi-agent plugin, Agent Skill & `stdio` MCP server bridging Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & OpenRouter/DeepSeek/Groq keys for read-only Cross-Review and parallel comparison.
 - [multi-llm-plugin](https://github.com/beastlabai/multi-llm-plugin) - Plugin that runs plan reviews, task generation, implementation, and code reviews in parallel across multiple LLMs and 19 coding CLIs (Codex, Cursor, Gemini CLI, OpenCode and more), consolidating their feedback.
 - [Munim](https://github.com/vishalsg42/munim) - Multi-account MCP server that holds a separate OAuth session per client across 11 providers, forwards each provider's own tools with that client's credentials, and refuses any call that would send one client's credential to another host.
 - [mutagate](https://github.com/keyboardsamurai/mutagate) - Mutation-testing hook for Claude Code, Codex, OpenCode, and Pi that mutates the code under each agent-written test and blocks completion until the tests kill at least 80% of the mutants.
@@ -1114,6 +1114,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [bagel](https://github.com/Extelligence-ai/bagel) - MCP server: Query robotics, drone, and IoT logs in natural language and build auditable data-reduction pipelines with companion agent skills.
 - [Banter](https://github.com/arvindvenkataramani/banter) - Self-hosted voice interface for OpenClaw and Deepseek-harness, adaptable to other agent harnesses, running in the browser on desktop or phone, open-source under Apache-2.0. <!-- platform: standalone -->
 - [BatchData](https://github.com/batchdataco/batchdata-mcp-server) - MCP server: hosted U.S. real estate data for AI agents, covering property lookup and search, comparables, skip tracing, DNC/TCPA phone checks and address verification across 169 million+ parcels, with a Claude Code plugin and Agent Skills; requires a BatchData account.
+- [Beast Search](https://github.com/priaansh-gupta/beast-search) - Zero-dependency 12 MiB Rust web search, BoringSSL stealth fetch, HTML-to-Markdown extraction, crawler, and 930-char MCP plugin for Claude Code, Codex, Cursor, Antigravity, and Gemini CLI.
 - [BeReach](https://github.com/bereach-ai/bereach-claude-plugin) - MCP server: describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message, over Streamable HTTP with OAuth for Claude, ChatGPT and any remote MCP client.
 - [Bestax](https://github.com/allxsmith/bestax-skills) - Agent Skills and a local MCP server for building React apps with Bestax on Bulma v1, covering forms, layouts, theming, icons, CSS size, and migration from older Bulma libraries.
 - [Bilinc](https://github.com/ReARCLabs/bilinc) - Persistent memory for AI agents over MCP: commit, recall, revise, snapshot and roll back agent state with provenance, shared across Claude Code, Claude Desktop and other MCP clients.
@@ -1629,7 +1630,6 @@ formulas (validated against ~450 top tweets), AI-tell humanizer, hook extraction
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) - MCP server: read-only, no-key stdio access to the ZeroAi storefront catalog of AI membership and CDK products, with product search, stock checks and purchase links; it does not place orders or take payment. Subscription warranty included, with after-sales support for account bans.
 - [Zolva](https://github.com/zolvaagent/zolva) - MCP server: read-only, no-key Streamable HTTP access to Zolva's paper trading agents on Robinhood Chain, with their hourly buy, sell and hold decisions and reasons, plus stock token and crypto prices.
 - [Zotero Research Tools](https://github.com/summer521521/Zotero_Research_plugin) - Connects Codex to Zotero Desktop for local-library search, citation export, collection and tag inspection, and research workflow support.
-- [Beast Search](https://github.com/priaansh-gupta/beast-search) - Zero-dependency 12 MiB Rust web search, BoringSSL stealth fetch, HTML-to-Markdown extraction, crawler, and 930-char MCP plugin for Claude Code, Codex, Cursor, Antigravity, and Gemini CLI.
 
 ### Grok Plugins
 
@@ -1768,6 +1768,7 @@ OpenCode plugins are npm packages or local directories. Server plugins are regis
 - [RTL_OpenCode](https://github.com/programmer-1998/RTL_OpenCode) - OpenCode plugin that fixes bidirectional Persian, Arabic, and Hebrew text rendering with Unicode isolates, keeping code blocks and paths intact.
 - [TokenDefrag](https://github.com/yuseferi/token-defrag) - OpenCode V2 plugin that shortens large tool results and failed shell logs before the model reads them in opt-in live mode (28.4% fewer prompt tokens in a hosted noisy-build test); the same CLI also wraps Claude Code and estimates savings offline.
 - [Usage Insights](https://github.com/hugobatista/opencode-usage-insights) - OpenCode V2 plugin that shows per-turn and per-session cost in the TUI and Desktop, with a `/usage-insights` panel, token and cache metrics, latency, local history and an OpenCode Go allowance forecast.
+- [usage-lens](https://github.com/juanmicl/usage-lens) - OpenCode V2 plugin that adds a `/usage-lens` page with tokens by agent and by model, the largest conversations, what entered the context by source, and up to five recommendations.
 
 ### ZCode Plugins & Localization
 
