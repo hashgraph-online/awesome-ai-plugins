@@ -343,6 +343,36 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertIn("/new/main?", body)
         self.assertTrue(body.endswith("\n" + MODULE.COMMENT_MARKER))
 
+    def test_scan_comment_surfaces_advisory_guard_opportunity(self):
+        body = MODULE.remediation_comment(
+            self.scan_result(),
+            "success",
+            "title",
+            "summary",
+            "https://github.com/example/repo/actions/runs/1",
+            reports=[self.scan_report(score=88, findings=[])],
+            guard_candidates=[{"owner": "owner", "repo": "plugin", "signals": ("write-verification", "receipts")}],
+        )
+        self.assertIn("Optional HOL Guard opportunity", body)
+        self.assertIn("`write-verification`", body)
+        self.assertIn("`receipts`", body)
+        self.assertIn("does not affect the scanner score or merge decision", body)
+
+    def test_guard_detector_reads_only_public_readme_signals(self):
+        encoded = MODULE.base64.b64encode(b"Writes use reconciliation and produce signed receipts.").decode()
+        with patch.object(MODULE, "github_api", return_value={"content": encoded}) as api:
+            candidates = MODULE.guard_candidates_for_items([{"owner": "owner", "repo": "plugin"}], "token")
+        self.assertEqual(candidates[0]["signals"], ("receipts", "reconciliation"))
+        self.assertEqual(api.call_args.args[:2], ("owner/plugin", "/readme"))
+
+    def test_guard_detector_prefers_validator_metadata(self):
+        with patch.object(MODULE, "github_api", side_effect=AssertionError("metadata should avoid another API read")):
+            candidates = MODULE.guard_candidates_for_items(
+                [{"owner": "owner", "repo": "plugin", "guard_signals": ["approval-controls"]}],
+                "token",
+            )
+        self.assertEqual(candidates[0]["signals"], ("approval-controls",))
+
     def test_merged_and_closed_comments_do_not_ask_for_a_push(self):
         merged = self.render({**self.scan_result(), "pr_state": "merged"}, "success",
                              [self.scan_report(score=88, findings=[])])
@@ -462,6 +492,39 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertIn("| Severity | Rule | Hits | How to fix |", output["summary"])
         self.assertNotIn(MODULE.COMMENT_MARKER, output["summary"])
         upsert.assert_called_once()
+
+    def test_oversized_scan_report_still_publishes_check_and_comment(self):
+        calls = {}
+
+        def fake_github_api(_repository, path, _token, *, method="GET", payload=None):
+            if method == "POST":
+                calls[path] = payload
+            return {"check_runs": []} if path.startswith("/commits/") else []
+
+        result = self.scan_result()
+        result.update({"head_sha": "a" * 40, "title": "Add example plugin", "author_login": "builder"})
+        run_url = "https://github.com/example/repo/actions/runs/1"
+        oversized = "📍" * 20_000
+        with patch.object(MODULE, "github_api", side_effect=fake_github_api), patch.object(
+            MODULE, "scan_report_comment", return_value=oversized
+        ):
+            MODULE.publish_check(
+                "example/repo", result, {411: ["failure"]}, run_url, "token", reports={411: [self.scan_report()]}
+            )
+
+        check = calls["/check-runs"]
+        self.assertEqual(check["conclusion"], "failure")
+        self.assertEqual(check["output"]["title"], "Scan score 63 / 100 (needs 75)")
+        summary = check["output"]["summary"]
+        comment = calls["/issues/411/comments"]["body"]
+        for body in (summary, comment):
+            self.assertLessEqual(len(body.encode("utf-8")), MODULE.GITHUB_MARKDOWN_LIMIT)
+            self.assertIn("scan score 63 / 100 (needs 75)", body.lower())
+            self.assertIn(run_url, body)
+            self.assertIn("scan-findings-pr-411-", body)
+        self.assertNotIn(MODULE.COMMENT_MARKER, summary)
+        self.assertIn("@builder", comment)
+        self.assertTrue(comment.endswith(MODULE.COMMENT_MARKER))
 
     def test_open_listing_comment_hands_owner_next_steps_to_agents(self):
         body = self.render(self.scan_result(), "success", [self.scan_report(score=88, findings=[])])
