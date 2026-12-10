@@ -12,8 +12,16 @@ Thank you for considering a contribution!
    ```
 4. **Add to the appropriate section** - Agent Skills, a platform-specific plugin subsection, or the shared Development & Workflow / Tools & Integrations categories
 
-Entries in the shared Community Plugins categories are ecosystem-neutral by
-default. A Codex `.codex-plugin/plugin.json` manifest is not required; the
+Every listing must expose an installable or documented integration surface for
+an AI ecosystem. A scanner score alone is not evidence that a repository is a
+plugin. Use the section that matches the source repository's manifest, skill,
+MCP server, or client install instructions. Reserve `platform: standalone` for
+an actual standalone AI client or agent tool. Repositories that ship
+`skills/*/SKILL.md` belong in Agent Skills.
+
+Entries in the shared Community Plugins categories may support more than one
+ecosystem, but they still need a documented AI extension surface. A Codex
+`.codex-plugin/plugin.json` manifest is not required for a shared listing. The
 generated catalogs only advertise a client-specific install target when the
 listing identifies that platform or a supported manifest is actually present.
 
@@ -57,6 +65,19 @@ use `kimi.plugin.json`; older bundles may use `.kimi-plugin/plugin.json` or
 https://github.com/owner/repo` flow and follow the [official Kimi plugin
 documentation](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/customization/plugins.md)
 before submitting.
+
+### Herdr submissions
+
+Herdr plugins must expose a root `herdr-plugin.toml` manifest and document the
+tested `herdr plugin install owner/repo` flow. Keep them under `Herdr Plugins`
+so the generated registry preserves the `herdr` platform.
+
+### OpenCode submissions
+
+OpenCode plugins belong under `OpenCode Plugins` and must document the tested
+OpenCode installation or loading flow in the source README. The validator uses
+the documented plugin surface as eligibility evidence while the generated
+registry preserves the `opencode` platform.
 
 ### DeepSeek Harness submissions
 
@@ -176,8 +197,9 @@ The example in [`SCANNER_GUIDE.md`](./SCANNER_GUIDE.md) pins GitHub Actions to i
 
 Pull requests that add a Community Plugin entry, including the DeepSeek Harness
 Plugins subsection, are checked automatically by
-`.github/workflows/validate-contribution.yml`. Catalog format, section, and
-discovery checks are required. Scanner CI in the source repository is optional.
+`.github/workflows/validate-contribution.yml`. Catalog format, section,
+discovery, and ecosystem-surface checks are required. Scanner CI in the source
+repository is optional.
 HOL clones and scans each valid new source repository. The centralized scan
 must pass before the listing can merge; the source repository does not need
 its own scanner workflow.
@@ -190,6 +212,14 @@ repository has no scanner CI, the bot recommends the action and explains the
 trust-score benefit. Missing scanner CI does not replace or waive the required
 centralized scan.
 Reruns update the existing bot comment and check in place.
+
+The scheduled `.github/workflows/audit-catalog.yml` workflow rechecks every
+Community Plugins listing, including entries added before ecosystem-surface
+validation existed. It produces JSON and Markdown reports for unreachable,
+unclassified, or otherwise unverifiable sources. The report also marks
+possible HOL Guard candidates for maintainer follow-up. Audit findings require
+a focused reclassification or removal pull request before the catalog is
+considered fully clean.
 
 ### First-time fork workflow approval
 
