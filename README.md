@@ -341,6 +341,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [WikiDrive](https://github.com/wikidrive-app/wikidrive-mcp) - Agent Skill and MIT-licensed MCP bridge (`npx -y wikidrive-mcp`) that keeps plain-text working rules, prompts, and boundary playbooks synced across Claude Code, ChatGPT, Cursor, Codex, and Gemini CLI with automatic `[SECRET]` masking and one-step undo.
 - [writing-with-agents](https://github.com/Jeffallan/writing-with-agents) - Ten Agent Skills that turn Betty Flowers' Madman, Architect, Carpenter, Judge writing method into a human-in-the-loop workflow, with SEO, a quality rubric, and content strategy.
 - [YouTube Transcript Skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Agent Skill for Claude Code, Cursor, Codex and OpenClaw that fetches YouTube transcripts and browses search results, channels and playlists.
+- [Zitieku Print](https://github.com/bryancat/zitieku-print) - Open-source Agent Skill (`SKILL.md`, `agents/openai.yaml`, Python 3 stdlib) and companion zero-auth remote MCP server (`https://www.zitieku.com/mcp`) for generating printable 300 dpi A4 PDF Chinese and English handwriting practice worksheets across 24 templates.
 
 <details>
 <summary>Related Pixi’VN Agent Skills</summary>
