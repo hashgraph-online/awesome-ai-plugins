@@ -6217,6 +6217,21 @@
       "install_url": "https://raw.githubusercontent.com/octo-patch/MorningAI/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "MoveKit",
+      "displayName": "MoveKit",
+      "description": "Search hundreds of looping 3D exercise animations, display workout cards with audited form cues, and import self-hosted clips via a keyless hosted MCP server and cross-platform app skill.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "movekit-dev",
+      "repo": "agent-skills",
+      "url": "https://github.com/movekit-dev/agent-skills",
+      "install_url": "https://raw.githubusercontent.com/movekit-dev/agent-skills/HEAD/plugin.json"
+    },
+    {
       "name": "Nia Teams Agent Bridge",
       "displayName": "Nia Teams Agent Bridge",
       "description": "Skill for connecting the local Codex CLI to Nia Teams group chats via the separately installed nia-codex bridge, with two-way messaging and human approval of tool requests.",
@@ -9105,6 +9120,21 @@
       "installation_url": "https://github.com/jiangkoumo/ego-decision-layer#readme"
     },
     {
+      "name": "everything-ai",
+      "displayName": "everything-ai",
+      "description": "Ten installable skills for Claude Code and Codex covering workflows such as AI evals, document extraction, bookkeeping, and data analysis. <!-- platform: agent-skills -->",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "saksham10arora-dotcom",
+      "repo": "everything-ai",
+      "url": "https://github.com/saksham10arora-dotcom/everything-ai",
+      "installation_url": "https://github.com/saksham10arora-dotcom/everything-ai#readme"
+    },
+    {
       "name": "everything-claude-codex (ECX)",
       "displayName": "everything-claude-codex (ECX)",
       "description": "Agent skills and workflow toolkit that gives Claude Code and Codex shared conversation memory, searchable Obsidian notes, and test-gated task completion. <!-- platform: agent-skills -->",
@@ -10005,6 +10035,21 @@
       "installation_url": "https://github.com/bhesaniaaarish/glass-design-skills#readme"
     },
     {
+      "name": "Open CSE Migration",
+      "displayName": "Open CSE Migration",
+      "description": "Agent skill for Claude Code that finds every Google Custom Search JSON API call in a repository before the January 1, 2027 shutdown, prices the move, and patches each call to a drop in endpoint that returns the same JSON",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "Specstreamai",
+      "repo": "open-cse-migration-skill",
+      "url": "https://github.com/Specstreamai/open-cse-migration-skill",
+      "installation_url": "https://github.com/Specstreamai/open-cse-migration-skill#readme"
+    },
+    {
       "name": "OursMeme",
       "displayName": "OursMeme",
       "description": "Agent Skills and Streamable HTTP MCP configs for BNB Chain 0-fee or low-fee BTC, ETH, and 24/7 Gold perp markets, exposing 48 general tools and 50 Binance Agentic Wallet tools",
@@ -10033,6 +10078,21 @@
       "repo": "perq-skill",
       "url": "https://github.com/f-o-x11/perq-skill",
       "installation_url": "https://github.com/f-o-x11/perq-skill#readme"
+    },
+    {
+      "name": "Philosopher",
+      "displayName": "Philosopher",
+      "description": "Agent skill that turns any topic into one self-contained HTML study page, with depth controlled by wording (\"quick\", standard, or \"in depth\"), an eight-step OKF workflow that loads only the needed files from twelve study domains, installable with `npx skills add frypan05/philosopher-OKF` in Claude Code, Cursor, Codex and OpenCode, or pasted into chat apps with browsing",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "frypan05",
+      "repo": "philosopher-OKF",
+      "url": "https://github.com/frypan05/philosopher-OKF",
+      "installation_url": "https://github.com/frypan05/philosopher-OKF#readme"
     },
     {
       "name": "Pi Bot",
@@ -13085,6 +13145,17 @@
       "install_url": "https://raw.githubusercontent.com/pawelkwaczynski/coffee-paladin/HEAD/.claude-plugin/plugin.json"
     },
     {
+      "name": "collet-skills",
+      "displayName": "collet-skills",
+      "description": "Collection of 100 local-first SKILL.md agent workflows covering live-DOM WCAG 2.2 accessibility, WebMCP, AppSec, DevOps, Shopify, WordPress, and mobile QA",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "TheVishalKumar369",
+      "repo": "collet-skills",
+      "url": "https://github.com/TheVishalKumar369/collet-skills",
+      "installation_url": "https://github.com/TheVishalKumar369/collet-skills#readme"
+    },
+    {
       "name": "CommitLore",
       "displayName": "CommitLore",
       "description": "Keeps constraints, rejected alternatives, and warnings in Git trailers and serves them back to the agent before it edits a file",
@@ -15876,6 +15947,21 @@
       "repo": "memi",
       "url": "https://github.com/sarveshsea/memi",
       "install_url": "https://raw.githubusercontent.com/sarveshsea/memi/HEAD/plugins/memi-claude/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "Memoreal",
+      "displayName": "Memoreal",
+      "description": "MCP server: deterministic long-term memory and 32 polyglot AST code-intelligence tools for Claude Code, Cursor, Codex, OpenCode and 11 other coding assistants, with compaction-safe lifecycle hooks and zero LLM write-token cost",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "kolivritech",
+      "repo": "memoreal-mcp",
+      "url": "https://github.com/kolivritech/memoreal-mcp",
+      "installation_url": "https://github.com/kolivritech/memoreal-mcp#readme"
     },
     {
       "name": "Memory OS AI",
@@ -19923,6 +20009,21 @@
       "installation_url": "https://github.com/gareth-hoyle/authority-md-plugin#readme"
     },
     {
+      "name": "AutoCat Scan",
+      "displayName": "AutoCat Scan",
+      "description": "MCP server: read-only Solana token risk scan returning price, liquidity, holder count, mint and freeze authority, LP-locked share and a RugCheck score, plus 50 decoded Solana errors; no API key, no wallet",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "ij8055563-wq",
+      "repo": "Autocat-mec",
+      "url": "https://github.com/ij8055563-wq/Autocat-mec",
+      "installation_url": "https://github.com/ij8055563-wq/Autocat-mec#readme"
+    },
+    {
       "name": "axiocairn-mcp",
       "displayName": "axiocairn-mcp",
       "description": "MCP server: portfolio risk checks for AI assistants, covering holdings concentration, SPY beta, what-if scenarios, cost and capacity estimates, and published research retrieval",
@@ -22026,6 +22127,21 @@
       "install_url": "https://raw.githubusercontent.com/prashanthgit19/homie/HEAD/.codex-plugin/plugin.json"
     },
     {
+      "name": "HookGuard",
+      "displayName": "HookGuard",
+      "description": "Claude Code plugin, Agent Skill, and sub-50ms local lifecycle guardrail with Secret DLP, loop and token-misuse detection, locked team policies, and a local SQLite SSE dashboard for 8 AI coding agents (`npx hookguard-cli init`)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "hediem",
+      "repo": "HookGuard",
+      "url": "https://github.com/hediem/HookGuard",
+      "install_url": "https://raw.githubusercontent.com/hediem/HookGuard/HEAD/.claude-plugin/plugin.json"
+    },
+    {
       "name": "Hostinger API MCP",
       "displayName": "Hostinger API MCP",
       "description": "Manage Hostinger VPS, domains, DNS, hosting, and billing through MCP tools backed by the official Hostinger API",
@@ -22764,21 +22880,6 @@
       "repo": "liliphant",
       "url": "https://github.com/walkover-mcp/liliphant",
       "installation_url": "https://github.com/walkover-mcp/liliphant#readme"
-    },
-    {
-      "name": "LINE & STONE Icon Picker",
-      "displayName": "LINE & STONE Icon Picker",
-      "description": "MCP server: searches line icons by meaning and inserts the real SVG or React/Vue component in Cursor, Claude Code, VS Code or Claude Desktop, with 100 icons free",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "platform": "mcp",
-      "ecosystems": [
-        "mcp"
-      ],
-      "owner": "lineandstone",
-      "repo": "icons-mcp",
-      "url": "https://github.com/lineandstone/icons-mcp",
-      "installation_url": "https://github.com/lineandstone/icons-mcp#readme"
     },
     {
       "name": "LinkBit",
@@ -26915,6 +27016,20 @@
       "owner": "tinqiao-oss",
       "repo": "engramory",
       "url": "https://github.com/tinqiao-oss/engramory"
+    },
+    {
+      "name": "kiwi-dsh-plugin",
+      "displayName": "kiwi-dsh-plugin",
+      "description": "Kiwi buyer plugin for DeepSeek Harness: mounts the kiwi-buyer-mcp server and ships a kiwi-buyer skill for sourcing, RFQs and negotiation on the Kiwi commerce network",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "harrylabsj",
+      "repo": "kiwi",
+      "url": "https://github.com/harrylabsj/kiwi"
     },
     {
       "name": "LocalForge",

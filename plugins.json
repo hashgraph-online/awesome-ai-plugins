@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-10",
-  "total": 1896,
+  "total": 1904,
   "platforms": [
     "codex",
     "grok",
@@ -5829,6 +5829,20 @@
       ]
     },
     {
+      "name": "MoveKit",
+      "url": "https://github.com/movekit-dev/agent-skills",
+      "owner": "movekit-dev",
+      "repo": "agent-skills",
+      "description": "Search hundreds of looping 3D exercise animations, display workout cards with audited form cues, and import self-hosted clips via a keyless hosted MCP server and cross-platform app skill.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/movekit-dev/agent-skills/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
       "name": "Nia Teams Agent Bridge",
       "url": "https://github.com/nia-teams/agent-bridge",
       "owner": "nia-teams",
@@ -8527,6 +8541,20 @@
       ]
     },
     {
+      "name": "everything-ai",
+      "url": "https://github.com/saksham10arora-dotcom/everything-ai",
+      "owner": "saksham10arora-dotcom",
+      "repo": "everything-ai",
+      "description": "Ten installable skills for Claude Code and Codex covering workflows such as AI evals, document extraction, bookkeeping, and data analysis. <!-- platform: agent-skills -->",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/saksham10arora-dotcom/everything-ai#readme",
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "everything-claude-codex (ECX)",
       "url": "https://github.com/saksham10arora-dotcom/everything-claude-codex",
       "owner": "saksham10arora-dotcom",
@@ -9367,6 +9395,20 @@
       ]
     },
     {
+      "name": "Open CSE Migration",
+      "url": "https://github.com/Specstreamai/open-cse-migration-skill",
+      "owner": "Specstreamai",
+      "repo": "open-cse-migration-skill",
+      "description": "Agent skill for Claude Code that finds every Google Custom Search JSON API call in a repository before the January 1, 2027 shutdown, prices the move, and patches each call to a drop in endpoint that returns the same JSON",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/Specstreamai/open-cse-migration-skill#readme",
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "OursMeme",
       "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
       "owner": "muranwirebaugh-cmyk",
@@ -9390,6 +9432,20 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/f-o-x11/perq-skill#readme",
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Philosopher",
+      "url": "https://github.com/frypan05/philosopher-OKF",
+      "owner": "frypan05",
+      "repo": "philosopher-OKF",
+      "description": "Agent skill that turns any topic into one self-contained HTML study page, with depth controlled by wording (\"quick\", standard, or \"in depth\"), an eight-step OKF workflow that loads only the needed files from twelve study domains, installable with `npx skills add frypan05/philosopher-OKF` in Claude Code, Cursor, Codex and OpenCode, or pasted into chat apps with browsing",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/frypan05/philosopher-OKF#readme",
       "ecosystems": [
         "agent-skills"
       ]
@@ -12233,6 +12289,16 @@
       ]
     },
     {
+      "name": "collet-skills",
+      "url": "https://github.com/TheVishalKumar369/collet-skills",
+      "owner": "TheVishalKumar369",
+      "repo": "collet-skills",
+      "description": "Collection of 100 local-first SKILL.md agent workflows covering live-DOM WCAG 2.2 accessibility, WebMCP, AppSec, DevOps, Shopify, WordPress, and mobile QA",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/TheVishalKumar369/collet-skills#readme"
+    },
+    {
       "name": "CommitLore",
       "url": "https://github.com/MongLong0214/commitlore",
       "owner": "MongLong0214",
@@ -14822,6 +14888,20 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "Memoreal",
+      "url": "https://github.com/kolivritech/memoreal-mcp",
+      "owner": "kolivritech",
+      "repo": "memoreal-mcp",
+      "description": "MCP server: deterministic long-term memory and 32 polyglot AST code-intelligence tools for Claude Code, Cursor, Codex, OpenCode and 11 other coding assistants, with compaction-safe lifecycle hooks and zero LLM write-token cost",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/kolivritech/memoreal-mcp#readme",
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -18581,6 +18661,20 @@
       ]
     },
     {
+      "name": "AutoCat Scan",
+      "url": "https://github.com/ij8055563-wq/Autocat-mec",
+      "owner": "ij8055563-wq",
+      "repo": "Autocat-mec",
+      "description": "MCP server: read-only Solana token risk scan returning price, liquidity, holder count, mint and freeze authority, LP-locked share and a RugCheck score, plus 50 decoded Solana errors; no API key, no wallet",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/ij8055563-wq/Autocat-mec#readme",
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "axiocairn-mcp",
       "url": "https://github.com/cplj/axiocairn-mcp",
       "owner": "cplj",
@@ -20537,6 +20631,20 @@
       ]
     },
     {
+      "name": "HookGuard",
+      "url": "https://github.com/hediem/HookGuard",
+      "owner": "hediem",
+      "repo": "HookGuard",
+      "description": "Claude Code plugin, Agent Skill, and sub-50ms local lifecycle guardrail with Secret DLP, loop and token-misuse detection, locked team policies, and a local SQLite SSE dashboard for 8 AI coding agents (`npx hookguard-cli init`)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/hediem/HookGuard/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Hostinger API MCP",
       "url": "https://github.com/hostinger/api-mcp-server",
       "owner": "hostinger",
@@ -21220,20 +21328,6 @@
       "source": "awesome-ai-plugins",
       "platform": "mcp",
       "installation_url": "https://github.com/walkover-mcp/liliphant#readme",
-      "ecosystems": [
-        "mcp"
-      ]
-    },
-    {
-      "name": "LINE & STONE Icon Picker",
-      "url": "https://github.com/lineandstone/icons-mcp",
-      "owner": "lineandstone",
-      "repo": "icons-mcp",
-      "description": "MCP server: searches line icons by meaning and inserts the real SVG or React/Vue component in Cursor, Claude Code, VS Code or Claude Desktop, with 100 icons free",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "platform": "mcp",
-      "installation_url": "https://github.com/lineandstone/icons-mcp#readme",
       "ecosystems": [
         "mcp"
       ]
@@ -25075,6 +25169,19 @@
       "owner": "tinqiao-oss",
       "repo": "engramory",
       "description": "Curated, file-based long-term memory for DSH agents \u2014 plain markdown notes in one store shared across hosts, with the index size cap enforced as a monotonic `ctx.tools.guard()` refusal rather than a reminder. Install: `dsh plugin --profile <name> add dsh-engramory`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "kiwi-dsh-plugin",
+      "url": "https://github.com/harrylabsj/kiwi",
+      "owner": "harrylabsj",
+      "repo": "kiwi",
+      "description": "Kiwi buyer plugin for DeepSeek Harness: mounts the kiwi-buyer-mcp server and ships a kiwi-buyer skill for sourcing, RFQs and negotiation on the Kiwi commerce network",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
