@@ -15,6 +15,14 @@ pipx run plugin-scanner lint .
 pipx run plugin-scanner verify .
 ```
 
+### Reproduce the catalog scan
+
+The catalog comment prints the exact scanner version it used. Run the same version locally:
+
+```bash
+pipx run --spec plugin-scanner==<version> plugin-scanner scan . --min-score 75
+```
+
 ## Basic Usage
 
 ### Lint a plugin directory
@@ -37,21 +45,48 @@ plugin-scanner verify /path/to/plugin --format text
 
 ## Scoring System
 
-The scanner checks 7 categories totaling 142 points. For DeepSeek Harness
-packages, the scanner evaluates the repository and package surfaces even though
-the runtime uses Cordis and `dsh.bundle` rather than a Codex manifest:
+The scanner reports a normalized score from **0 to 100**. It evaluates security,
+operational hardening, metadata, best practices, marketplace/package surfaces,
+skill security, and code quality according to the detected ecosystem. The raw
+point budget is not a fixed denominator: checks and package surfaces can vary by
+ecosystem and scan target, and the scanner normalizes the points returned by the
+checks for that scan to the 0–100 score.
 
-| Category | Points | Key Checks |
-|----------|--------|------------|
-| Manifest | 31 | Valid plugin.json, required fields, ID format |
-| Security | 36 | No secrets, no dangerous code, HTTPS, policies |
-| Operational | 20 | CI/CD pinned, Dependabot, no overly broad permissions |
-| Best Practices | 15 | README, tests, linting, license |
-| Marketplace | 15 | Proper versioning, tags, clean history |
-| Skill Security | 15 | Hooks, env vars, validation, no hardcoded paths |
-| Code Quality | 10 | No TODOs, no debug code, consistent style |
+For DeepSeek Harness packages, the scanner evaluates the repository and package
+surfaces even though the runtime uses Cordis and `dsh.bundle` rather than a
+Codex manifest.
 
-**Passing criteria:** Score ≥ 80/142, with no critical or high severity findings.
+| Category | Key Checks |
+|----------|------------|
+| Manifest / package metadata | Valid ecosystem metadata, required fields, ID and package format |
+| Security | No secrets, no dangerous code, hardened transports, policies |
+| Operational Security | CI/CD pinned, dependency hygiene, no overly broad permissions |
+| Best Practices | README, tests, linting, license |
+| Marketplace | Proper versioning, tags, clean distribution metadata |
+| Skill Security | Hooks, env vars, validation, no hardcoded paths |
+| Code Quality | No dangerous dynamic execution or shell-injection patterns |
+
+**Passing criteria:** a completed centralized scan with a normalized score ≥ 75/100. Finding severities and non-gating action failures are advisory for listing eligibility. An unavailable score blocks merge.
+
+The centralized source scan uses this pass criterion for Awesome AI Plugins listings. A listing needs a passing centralized scan before merge. Scanner CI in the source repository is optional; adding it improves the Registry trust score and removes the 10% reduction applied when maintainer scanner CI is absent.
+
+### Reading catalog PR checks
+
+For a first-time fork, GitHub may show `action_required` on a proposed PR
+workflow. An authorized repository maintainer must decide whether that
+workflow can run; until then it has **not executed** and cannot be treated
+as a pass or as a measured scanner failure. The contributor must not try
+to approve their own fork workflow through another account.
+
+The catalog's trusted centralized sweep is a separate check. Read its
+**original scan job log and sanitized findings artifact** to distinguish a
+completed numeric score below the configured minimum from a scanner execution error. A generic
+failed conclusion, absent artifact, or stale bot comment alone is not
+evidence of a measured score. Only a completed passing source scan for the
+current source revision, required catalog checks and independent review
+can advance a listing. Do not bypass a pending first-time workflow approval
+or interpret a status from an outdated bot comment alone.
+
 
 ### Grok plugin checks
 
@@ -73,13 +108,18 @@ runtime validation.
 
 DeepSeek Harness plugins should keep the installable `dsh.bundle` declaration in
 `package.json`, export a Cordis `apply(ctx)` entry point, and document a tested
-`dsh plugin add <package-or-github-spec>` flow. The scanner CI gate remains the
-same for every ecosystem: score at least 80 and fail on high or critical
-findings.
+`dsh plugin add <package-or-github-spec>` flow. Scanner CI is optional for
+every ecosystem and recommended for security. HOL still scans listed projects independently.
 
 ## CI/CD Integration
 
 ### GitHub Actions
+
+Scanner CI is the fastest path through catalog review: every push gets a score, fixes are verified before the catalog re-scans, and the listing keeps its full trust score.
+
+**One-step install:** when the catalog scan comments on your listing PR, it includes an **Add scanner workflow** link. The link opens GitHub's new-file editor in your repository with [`templates/hol-plugin-scanner.yml`](templates/hol-plugin-scanner.yml) pre-filled at `.github/workflows/hol-plugin-scanner.yml`. Review the file and commit it; nothing is written until you do. Without write access, GitHub offers to propose the file from a fork.
+
+To add it by hand, copy the template (kept pinned to the current scanner release) or this equivalent:
 
 ```yaml
 name: Plugin Security Scan
@@ -93,12 +133,15 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-      - uses: hashgraph-online/ai-plugin-scanner-action@55616c962cf86368423f7673b2ecdfdbe613d1af # v1.2.515
+      - uses: hashgraph-online/ai-plugin-scanner-action@6ed3f34b07bbd674da934c532cc7473ab6365d29 # v1.2.821
         with:
           plugin_dir: "."
-          min_score: 80
-          fail_on_severity: high
+          min_score: 75
+          fail_on_severity: none
 ```
+
+This example matches the catalog's score threshold. Source repositories may choose
+a stricter severity gate, such as `fail_on_severity: high`, for their own CI.
 
 ### Supply-chain properties
 
@@ -113,13 +156,9 @@ The recommended workflow is intentionally constrained:
 
 Review the [action source](https://github.com/hashgraph-online/ai-plugin-scanner-action) and pinned commit before enabling it. A passing result is a consistent baseline for community review, not a claim that software is risk-free.
 
-### Required for Awesome AI Plugins listing
+### Recommended for Awesome AI Plugins listing
 
-All plugins submitted to this list must:
-
-1. **Score ≥ 80/142** in the scanner
-2. **Have zero critical or high findings**
-3. **Run the scanner in CI/CD** (GitHub Actions preferred)
+Scanner CI in the source repository is optional for listing. The required centralized source scan must establish a normalized score of at least 75 before merge. Finding severities are advisory for listing eligibility and remain available for maintainer review. We recommend maintainer-owned CI so MCP servers, skills, plugins, and other agent extensions stay continuously checked. Projects that maintain scanner CI receive the full trust score; projects without it receive a 10% trust-score reduction.
 
 Add the scanner badge to your README:
 
