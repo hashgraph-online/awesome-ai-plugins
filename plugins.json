@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-10",
-  "total": 1923,
+  "last_updated": "2026-12-11",
+  "total": 1930,
   "platforms": [
     "codex",
     "grok",
@@ -4035,6 +4035,20 @@
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/avivsinai/bitbucket-cli/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
+      "name": "Blue Pencil",
+      "url": "https://github.com/danjdewhurst/blue-pencil",
+      "owner": "danjdewhurst",
+      "repo": "blue-pencil",
+      "description": "Edits prose so it reads clear, specific, and human, without inventing facts.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/danjdewhurst/blue-pencil/HEAD/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -8085,6 +8099,20 @@
       ]
     },
     {
+      "name": "AntiGravity Features (Toolkit)",
+      "url": "https://github.com/WiseYaroslav28/antigravity-features-v2",
+      "owner": "WiseYaroslav28",
+      "repo": "antigravity-features-v2",
+      "description": "MCP server: Local 4-layer conversation memory (SQLite FTS5+ BM25+, relation graph, optional offline ONNX vectors), zero-output-token BYOK gemini-decision-1 checks, 12-language UI localization, Context X-Ray, and local Wrapped PNG receipts for Google Antigravity 2.0",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/WiseYaroslav28/antigravity-features-v2#readme",
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Antigravity Theme Studio",
       "url": "https://github.com/wangzhancheng9949-ship-it/antigravity-theme-studio",
       "owner": "wangzhancheng9949-ship-it",
@@ -11753,6 +11781,20 @@
       "installation_url": "https://github.com/sinameraji/camouflage#readme"
     },
     {
+      "name": "Carpool",
+      "url": "https://github.com/nmayp/carpool",
+      "owner": "nmayp",
+      "repo": "carpool",
+      "description": "Claude Code plugin, skill and MCP server whose /carpool:helper command gives several related coding tasks to one low-effort subagent in a single launch, with a rerunnable paired SWE-bench Verified test of what delegating costs",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/nmayp/carpool/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "cc-enforcer",
       "url": "https://github.com/skymanbp/cc-enforcer",
       "owner": "skymanbp",
@@ -12228,6 +12270,34 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/leepokai/cluadex/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "cocoindex-code",
+      "url": "https://github.com/cocoindex-io/cocoindex-code",
+      "owner": "cocoindex-io",
+      "repo": "cocoindex-code",
+      "description": "AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; `ccc` CLI, agent skill, Claude Code plugin and stdio MCP server",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/cocoindex-io/cocoindex-code/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "cocomem",
+      "url": "https://github.com/cocoindex-io/cocomem",
+      "owner": "cocoindex-io",
+      "repo": "cocomem",
+      "description": "Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor session logs: SQLite FTS5 over the logs already on disk, nothing uploaded; CLI, Claude Code plugin and stdio MCP server",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/cocoindex-io/cocomem/HEAD/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -14074,13 +14144,17 @@
     },
     {
       "name": "Iron Veil",
-      "url": "https://github.com/argoness-prime/iron-veil",
+      "url": "https://github.com/argoness-prime/veristrux",
       "owner": "argoness-prime",
-      "repo": "iron-veil",
-      "description": "Claude Code plugin and Python CLI that strips hidden Unicode tags, bidi overrides, and HTML/CSS prompt-injection payloads from untrusted inputs, quarantines repository hook traps, and audits local transcripts via `xray`",
+      "repo": "veristrux",
+      "description": "MCP server: commercial Claude Code PreToolUse firewall, stdio MCP server, and Token Czar AST context guard (with zero-signup browser lab and Free Lite Windows host) that strips hidden Unicode/HTML prompt-injection payloads, quarantines repository hook traps, and audits local transcripts via `xray`",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/argoness-prime/iron-veil#readme"
+      "platform": "mcp",
+      "installation_url": "https://github.com/argoness-prime/veristrux#readme",
+      "ecosystems": [
+        "mcp"
+      ]
     },
     {
       "name": "Ironheights",
@@ -16707,6 +16781,20 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/labring/sealos-skills/HEAD/plugins/sealos/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "Seatbelt",
+      "url": "https://github.com/RAKSTU/claude-code-seatbelt",
+      "owner": "RAKSTU",
+      "repo": "claude-code-seatbelt",
+      "description": "Claude Code plugin with three PreToolUse hooks that refuse common recursive deletes, refuse edits to .git, .env and its own settings, and ask before a push; on Claude Code 2.1.295 or later a hook that cannot run blocks the call",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/RAKSTU/claude-code-seatbelt/HEAD/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -22825,6 +22913,20 @@
       "platform": "standalone",
       "ecosystems": [
         "standalone"
+      ]
+    },
+    {
+      "name": "QRdx",
+      "url": "https://github.com/qrdxinc/qrdx",
+      "owner": "qrdxinc",
+      "repo": "qrdx",
+      "description": "Agent plugin that makes styled, scannable QR codes, with a skill that runs the QRdx CLI on your machine and the hosted QRdx MCP server for scan-checked designs, barcodes, and Wi-Fi, contact and payment codes",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/qrdxinc/qrdx/HEAD/plugins/agent/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
       ]
     },
     {

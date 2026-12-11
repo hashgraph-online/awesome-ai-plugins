@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -4304,6 +4304,21 @@
       "repo": "bitbucket-cli",
       "url": "https://github.com/avivsinai/bitbucket-cli",
       "install_url": "https://raw.githubusercontent.com/avivsinai/bitbucket-cli/HEAD/.codex-plugin/plugin.json"
+    },
+    {
+      "name": "Blue Pencil",
+      "displayName": "Blue Pencil",
+      "description": "Edits prose so it reads clear, specific, and human, without inventing facts.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "danjdewhurst",
+      "repo": "blue-pencil",
+      "url": "https://github.com/danjdewhurst/blue-pencil",
+      "install_url": "https://raw.githubusercontent.com/danjdewhurst/blue-pencil/HEAD/plugin.json"
     },
     {
       "name": "Bowmark",
@@ -8631,6 +8646,21 @@
       "installation_url": "https://github.com/QingYunA/answer-me-with-html#readme"
     },
     {
+      "name": "AntiGravity Features (Toolkit)",
+      "displayName": "AntiGravity Features (Toolkit)",
+      "description": "MCP server: Local 4-layer conversation memory (SQLite FTS5+ BM25+, relation graph, optional offline ONNX vectors), zero-output-token BYOK gemini-decision-1 checks, 12-language UI localization, Context X-Ray, and local Wrapped PNG receipts for Google Antigravity 2.0",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "WiseYaroslav28",
+      "repo": "antigravity-features-v2",
+      "url": "https://github.com/WiseYaroslav28/antigravity-features-v2",
+      "installation_url": "https://github.com/WiseYaroslav28/antigravity-features-v2#readme"
+    },
+    {
       "name": "Antigravity Theme Studio",
       "displayName": "Antigravity Theme Studio",
       "description": "Cross-platform visual theme studio and Agent Skill for Google Antigravity 2.0 Desktop with native CSS token curve remapping, procedural/local wallpapers, share codes, and auto day/night scheduling",
@@ -12569,6 +12599,21 @@
       "installation_url": "https://github.com/sinameraji/camouflage#readme"
     },
     {
+      "name": "Carpool",
+      "displayName": "Carpool",
+      "description": "Claude Code plugin, skill and MCP server whose /carpool:helper command gives several related coding tasks to one low-effort subagent in a single launch, with a rerunnable paired SWE-bench Verified test of what delegating costs",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "nmayp",
+      "repo": "carpool",
+      "url": "https://github.com/nmayp/carpool",
+      "install_url": "https://raw.githubusercontent.com/nmayp/carpool/HEAD/.claude-plugin/plugin.json"
+    },
+    {
       "name": "cc-enforcer",
       "displayName": "cc-enforcer",
       "description": "Claude Code hooks that deny a tool call and block a reply that patches reactively, cites by guess or claims done early; the rules also usable as an LLM-agnostic rule pack",
@@ -13083,6 +13128,36 @@
       "repo": "cluadex",
       "url": "https://github.com/leepokai/cluadex",
       "install_url": "https://raw.githubusercontent.com/leepokai/cluadex/HEAD/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "cocoindex-code",
+      "displayName": "cocoindex-code",
+      "description": "AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; `ccc` CLI, agent skill, Claude Code plugin and stdio MCP server",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "cocoindex-io",
+      "repo": "cocoindex-code",
+      "url": "https://github.com/cocoindex-io/cocoindex-code",
+      "install_url": "https://raw.githubusercontent.com/cocoindex-io/cocoindex-code/HEAD/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "cocomem",
+      "displayName": "cocomem",
+      "description": "Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor session logs: SQLite FTS5 over the logs already on disk, nothing uploaded; CLI, Claude Code plugin and stdio MCP server",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "cocoindex-io",
+      "repo": "cocomem",
+      "url": "https://github.com/cocoindex-io/cocomem",
+      "install_url": "https://raw.githubusercontent.com/cocoindex-io/cocomem/HEAD/.claude-plugin/plugin.json"
     },
     {
       "name": "Code Gauntlet",
@@ -15069,13 +15144,17 @@
     {
       "name": "Iron Veil",
       "displayName": "Iron Veil",
-      "description": "Claude Code plugin and Python CLI that strips hidden Unicode tags, bidi overrides, and HTML/CSS prompt-injection payloads from untrusted inputs, quarantines repository hook traps, and audits local transcripts via `xray`",
+      "description": "MCP server: commercial Claude Code PreToolUse firewall, stdio MCP server, and Token Czar AST context guard (with zero-signup browser lab and Free Lite Windows host) that strips hidden Unicode/HTML prompt-injection payloads, quarantines repository hook traps, and audits local transcripts via `xray`",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
       "owner": "argoness-prime",
-      "repo": "iron-veil",
-      "url": "https://github.com/argoness-prime/iron-veil",
-      "installation_url": "https://github.com/argoness-prime/iron-veil#readme"
+      "repo": "veristrux",
+      "url": "https://github.com/argoness-prime/veristrux",
+      "installation_url": "https://github.com/argoness-prime/veristrux#readme"
     },
     {
       "name": "Ironheights",
@@ -17912,6 +17991,21 @@
       "repo": "sealos-skills",
       "url": "https://github.com/labring/sealos-skills",
       "install_url": "https://raw.githubusercontent.com/labring/sealos-skills/HEAD/plugins/sealos/.claude-plugin/plugin.json"
+    },
+    {
+      "name": "Seatbelt",
+      "displayName": "Seatbelt",
+      "description": "Claude Code plugin with three PreToolUse hooks that refuse common recursive deletes, refuse edits to .git, .env and its own settings, and ask before a push; on Claude Code 2.1.295 or later a hook that cannot run blocks the call",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "RAKSTU",
+      "repo": "claude-code-seatbelt",
+      "url": "https://github.com/RAKSTU/claude-code-seatbelt",
+      "install_url": "https://raw.githubusercontent.com/RAKSTU/claude-code-seatbelt/HEAD/.claude-plugin/plugin.json"
     },
     {
       "name": "Second Claude Code",
@@ -24490,6 +24584,21 @@
       "owner": "QAmcp",
       "repo": "qamcp-cli",
       "url": "https://github.com/QAmcp/qamcp-cli"
+    },
+    {
+      "name": "QRdx",
+      "displayName": "QRdx",
+      "description": "Agent plugin that makes styled, scannable QR codes, with a skill that runs the QRdx CLI on your machine and the hosted QRdx MCP server for scan-checked designs, barcodes, and Wi-Fi, contact and payment codes",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "qrdxinc",
+      "repo": "qrdx",
+      "url": "https://github.com/qrdxinc/qrdx",
+      "install_url": "https://raw.githubusercontent.com/qrdxinc/qrdx/HEAD/plugins/agent/.claude-plugin/plugin.json"
     },
     {
       "name": "Quota Boss",
