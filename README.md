@@ -1379,6 +1379,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) - Agent skill that searches eight Chinese platforms for the last 30 days and produces sourced research reports and hot-topic boards.
 - [Launch Fast](https://github.com/BlockchainHB/launchfast_codex_plugin) - Official Launch Fast plugin adapter for rapid SaaS deployment.
 - [LawBox](https://github.com/Samwang-afk/LawBox) - A collection of 58 Chinese legal workflow skills with unified task routing, source verification, and adversarial review protocols.
+- [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin) - Connects a Lead Scorer workspace to research companies, score prospects against product criteria, and prepare outreach drafts.
 - [lemo-mod](https://github.com/lemomo-ai/lemo-mod) - Claude Code plugin bundle: 21 styles for the terminal and desktop app, plus 16 mods (a panel, usage band, message numbers, speech, session recaps and more), with only looks on at install.
 - [LetsFG](https://github.com/LetsFG/LetsFG) - Flight and hotel search and booking for AI agents across hundreds of airlines and the major booking sites, via a remote MCP server (Claude, ChatGPT, Cursor, Windsurf), CLI, Python/JS SDKs, and an Agent Skill, with free search after a one-time card connection and real airline PNRs on flight bookings.
 - [LibreNMS MCP Server](https://github.com/mhajder/librenms-mcp) - MCP server for querying and managing LibreNMS network monitoring through AI agents.
