@@ -40,6 +40,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 README_PATH = REPO_ROOT / "README.md"
 REQUEST_TIMEOUT_SECONDS = 30
 MAX_WORKFLOW_BYTES = 512 * 1024
+MAX_GITHUB_JSON_BYTES = 4 * 1024 * 1024
+MAX_SOURCE_TREE_BYTES = 16 * 1024 * 1024
 USER_AGENT = "awesome-ai-plugins-contribution-validator"
 
 README_ENTRY_RE = re.compile(
@@ -308,11 +310,11 @@ def request_bytes(url: str, *, max_bytes: int = MAX_WORKFLOW_BYTES) -> bytes:
     return payload
 
 
-def github_json(url: str) -> object:
+def github_json(url: str, *, max_bytes: int = MAX_GITHUB_JSON_BYTES) -> object:
     """Fetch a bounded GitHub API JSON response."""
 
     try:
-        return json.loads(request_bytes(url, max_bytes=4 * 1024 * 1024).decode("utf-8"))
+        return json.loads(request_bytes(url, max_bytes=max_bytes).decode("utf-8"))
     except json.JSONDecodeError as error:
         raise ValidationError(f"GitHub returned invalid JSON for {url}") from error
 
@@ -434,7 +436,8 @@ def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -
         f"https://api.github.com/repos/{contribution.owner}/{contribution.repo}"
         f"/git/trees/{quote(default_branch, safe='')}?recursive=1"
     )
-    payload = github_json(tree_url)
+    # Recursive trees include per-entry metadata, which can exceed the generic JSON budget.
+    payload = github_json(tree_url, max_bytes=MAX_SOURCE_TREE_BYTES)
     paths = (
         {
             item.get("path")
