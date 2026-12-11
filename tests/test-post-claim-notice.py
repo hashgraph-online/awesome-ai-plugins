@@ -352,7 +352,27 @@ class NoticeEvidenceTests(unittest.TestCase):
         body = MODULE.build_comment_body("author")
         self.assertIn("[Open your plugin dashboard]", body)
         self.assertIn("already verified", body)
+        self.assertIn("one-click README trust badge PR", body)
+        self.assertIn("pipx install hol-guard", body)
         self.assertNotIn("?claim=", body)
+
+    def test_claim_notice_lists_free_claim_and_guard_trial_benefits(self):
+        body = MODULE.build_comment_body("author", ["owner/plugin"])
+        self.assertIn("- **Owner-verified badge** on the HOL Registry listing", body)
+        self.assertIn("- **One-click README trust badge PR** from the dashboard", body)
+        self.assertIn(
+            "- **Free local safety checks** with HOL Guard (`pipx install hol-guard`) "
+            "and a **30-day free HOL Guard Pro contributor trial** once you run your first local check",
+            body,
+        )
+        self.assertNotIn("track installs", body.lower())
+        self.assertNotIn("install analytics", body.lower())
+        match = re.search(r"https://hol\.org/guard/plugins\?[^)]+", body)
+        self.assertIsNotNone(match)
+        query = parse_qs(urlparse(match.group(0)).query)
+        self.assertEqual(query["claim"], ["owner/plugin"])
+        self.assertEqual(query["utm_source"], ["github"])
+        self.assertEqual(query["utm_medium"], ["pr_comment"])
 
     def test_diff_ignores_moved_listing_lines(self):
         diff = "\n".join(["+++ b/README.md",
