@@ -1687,5 +1687,94 @@ class GeneratePluginsJsonTests(unittest.TestCase):
         self.assertEqual(plugins[0]["platform"], "claude-code")
 
 
+class CommercialCandidateTests(unittest.TestCase):
+    def test_detects_commercial_and_hosted_cues(self) -> None:
+        positives = [
+            {"name": "Acme Sync", "description": "Enterprise SaaS billing connector."},
+            {"name": "Hosted MCP", "description": "Remote MCP server with OAuth 2.1 and workspace API key."},
+            {"name": "Cloud Flow", "description": "Connects agents to a cloud platform with paid tier workspaces."},
+            {"name": "External Home", "description": "Local helper.", "homepage": "https://acme.example"},
+            {"name": "External Desc", "description": "Connects to [Acme](https://acme.example/mcp) for routing."},
+        ]
+        for entry in positives:
+            with self.subTest(entry=entry):
+                self.assertTrue(MODULE.is_commercial_candidate(entry))
+
+    def test_ignores_local_oss_and_github_or_reference_links(self) -> None:
+        negatives = [
+            {"name": "Local Lint", "description": "Zero-dependency local formatter for cross-platform workflows."},
+            {
+                "name": "GitHub Docs",
+                "description": "Open-source CLI skill for API design and code review.",
+                "homepage": "https://github.com/example/local-skill",
+            },
+            {
+                "name": "GH Pages",
+                "description": "Documentation helper.",
+                "homepage": "https://example.github.io/local-skill",
+            },
+            {
+                "name": "Cite Helper",
+                "description": "Verifies specs from https://modelcontextprotocol.io and https://arxiv.org.",
+            },
+            {"name": "Localhost", "description": "Talks to http://localhost:3000 for local previews."},
+        ]
+        for entry in negatives:
+            with self.subTest(entry=entry):
+                self.assertFalse(MODULE.is_commercial_candidate(entry))
+
+    def test_normalize_and_marketplace_preserve_non_github_homepage_and_flag(self) -> None:
+        commercial = MODULE.normalize_plugin({
+            "name": "Acme Cloud",
+            "owner": "acme",
+            "repo": "acme-plugin",
+            "url": "https://github.com/acme/acme-plugin",
+            "homepage": "https://acme.example/docs",
+            "description": "Local wrapper.",
+            "platform": "codex",
+        })
+        self.assertEqual(commercial["homepage"], "https://acme.example/docs")
+        self.assertTrue(commercial["commercial_candidate"])
+
+        market_commercial = MODULE.marketplace_entry(commercial)
+        self.assertEqual(market_commercial["homepage"], "https://acme.example/docs")
+        self.assertTrue(market_commercial["commercial_candidate"])
+
+        oss = MODULE.normalize_plugin({
+            "name": "Local Lint",
+            "owner": "example",
+            "repo": "local-lint",
+            "url": "https://github.com/example/local-lint",
+            "homepage": "https://github.com/example/local-lint",
+            "description": "Local linter.",
+            "platform": "codex",
+        })
+        self.assertNotIn("homepage", oss)
+        self.assertFalse(oss["commercial_candidate"])
+
+        market_oss = MODULE.marketplace_entry(oss)
+        self.assertNotIn("homepage", market_oss)
+        self.assertFalse(market_oss["commercial_candidate"])
+
+    def test_offline_parse_populates_commercial_candidate_in_both_feeds(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            readme = Path(directory) / "README.md"
+            readme.write_text(
+                "## Community Plugins\n\n"
+                "### Development & Workflow\n\n"
+                "- [Hosted Tool](https://github.com/example/hosted-tool)"
+                " - MCP server: remote Streamable HTTP server at https://tool.example/mcp.\n"
+                "- [Local Tool](https://github.com/example/local-tool)"
+                " - Zero-dependency local formatter.\n"
+            )
+            plugins = MODULE.parse_plugins(readme)
+
+        by_name = {plugin["name"]: plugin for plugin in plugins}
+        self.assertTrue(by_name["Hosted Tool"]["commercial_candidate"])
+        self.assertFalse(by_name["Local Tool"]["commercial_candidate"])
+        self.assertTrue(MODULE.marketplace_entry(by_name["Hosted Tool"])["commercial_candidate"])
+        self.assertFalse(MODULE.marketplace_entry(by_name["Local Tool"])["commercial_candidate"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -167,7 +167,7 @@ def build_comment_body(author: str, repositories=(), pending_repositories=()) ->
 
 [Open your plugin dashboard](https://hol.org/guard/plugins)
 
-The listing shows its ✅ owner-verified badge, trust score, installs, and engagement."""
+The listing shows its ✅ owner-verified badge and trust score, and your dashboard includes the one-click README trust badge PR and free local safety checks with HOL Guard (`pipx install hol-guard`)."""
 
     claim_links = "\n".join(
         f"- [Verify ownership of `{repo}`]({claim_link(repo, PR_AGENT_MARKED)})"
@@ -189,9 +189,9 @@ The listing shows its ✅ owner-verified badge, trust score, installs, and engag
 
 As the author, you can verify ownership to unlock:
 
-- **Owner-verified badge** on your plugin's registry listing
-- **Trust score** visibility and install analytics for your plugin
-- **Dashboard access** at [hol.org/guard/plugins](https://hol.org/guard/plugins) to track installs, trust, and engagement
+- **Owner-verified badge** on the HOL Registry listing
+- **One-click README trust badge PR** from the dashboard
+- **Free local safety checks** with HOL Guard (`pipx install hol-guard`) and a **30-day free HOL Guard Pro contributor trial** once you run your first local check
 
 ### How to claim
 
