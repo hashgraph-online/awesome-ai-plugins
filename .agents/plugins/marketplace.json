@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -9442,6 +9442,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "agy-powerline",
+      "displayName": "agy-powerline",
+      "description": "Fast, configurable statusline for Google Antigravity CLI (agy) with live Gemini 5h/7d quota meters, pace markers, context usage, and interactive TUI configurator, with two Agent Skills (`agy-powerline-setup`, `agy-powerline-customize`) that install and customize it. <!-- platform: agent-skills -->",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "wassim-azi",
+      "repo": "agy-powerline",
+      "url": "https://github.com/wassim-azi/agy-powerline",
+      "installation_url": "https://github.com/wassim-azi/agy-powerline#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "AI SEO Agent",
       "displayName": "AI SEO Agent",
       "description": "13 MIT-licensed Agent Skills for technical SEO audits, live Google Search Console quick wins, real keyword volume, and AI visibility checks, bundled with a hosted OAuth 2.1 MCP server (`https://www.theseoagent.ai/mcp`)",
@@ -14086,6 +14102,22 @@
       "repo": "claude-watchdog",
       "url": "https://github.com/Temikus/claude-watchdog",
       "install_url": "https://raw.githubusercontent.com/Temikus/claude-watchdog/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Claude, Inc.",
+      "displayName": "Claude, Inc.",
+      "description": "Claude Code plugin that tracks decisions across project roles and flags which deliverables need review when requirements change",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "alebgl77",
+      "repo": "claude-inc",
+      "url": "https://github.com/alebgl77/claude-inc",
+      "install_url": "https://raw.githubusercontent.com/alebgl77/claude-inc/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -21755,21 +21787,6 @@
       "commercial_candidate": false
     },
     {
-      "name": "agy-powerline",
-      "displayName": "agy-powerline",
-      "description": "Fast, configurable statusline for Google Antigravity CLI (agy) with live Gemini 5h/7d quota meters, pace markers, context usage, and interactive TUI configurator",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "platform": "standalone",
-      "ecosystems": [
-        "standalone"
-      ],
-      "owner": "wassim-azi",
-      "repo": "agy-powerline",
-      "url": "https://github.com/wassim-azi/agy-powerline",
-      "commercial_candidate": false
-    },
-    {
       "name": "AI Command Center",
       "displayName": "AI Command Center",
       "description": "Local-first Windows, macOS and Linux command center for Claude Code, Codex, OpenCode, Aider, Gemini CLI, Ollama and 8,000+ API models, with live cost and token analytics (even for Claude Code sessions in other terminals), a side-by-side Arena, real terminals and git per project",
@@ -21799,6 +21816,22 @@
       "repo": "ai-science-tracker-plugin",
       "url": "https://github.com/marcello-pichini/ai-science-tracker-plugin",
       "installation_url": "https://github.com/marcello-pichini/ai-science-tracker-plugin#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "ai-detector",
+      "displayName": "ai-detector",
+      "description": "MCP server: flag AI-sounding copy in drafts, repos and live sites with explainable tell rules and a local open-weights classifier; also ships as a CLI and a git-push gate",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "CancelYourSaas",
+      "repo": "ai-detector",
+      "url": "https://github.com/CancelYourSaas/ai-detector",
+      "installation_url": "https://github.com/CancelYourSaas/ai-detector#readme",
       "commercial_candidate": false
     },
     {
@@ -23546,6 +23579,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Ekamula",
+      "displayName": "Ekamula",
+      "description": "MCP server: long-term memory for your AI that saves what matters as you work and recalls it in later chats, over Streamable HTTP with OAuth sign-in",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "walkover-mcp",
+      "repo": "ekamula",
+      "url": "https://github.com/walkover-mcp/ekamula",
+      "installation_url": "https://github.com/walkover-mcp/ekamula#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Embarko",
       "displayName": "Embarko",
       "description": "MCP server: a shared workspace to publish, use and improve anything built with AI, over Streamable HTTP with OAuth sign-in",
@@ -23672,6 +23721,22 @@
       "url": "https://github.com/itulo/eu-nordic-open-data-mcp",
       "installation_url": "https://github.com/itulo/eu-nordic-open-data-mcp#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "EU B2B Compliance & Factur-X MCP",
+      "displayName": "EU B2B Compliance & Factur-X MCP",
+      "description": "Claude Code plugin, Agent Skill, and zero-install Remote MCP server (26 read-only tools at `https://compliance.bltech.tech/mcp`) for EU/FR 2026 Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0, live INSEE/VIES/OpenPeppol lookups, SEPA `pain.001`/`pain.008` XML, and `camt.053`/`camt.054` bank statement reconciliation",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "usernamap",
+      "repo": "eu-b2b-compliance-mcp",
+      "url": "https://github.com/usernamap/eu-b2b-compliance-mcp",
+      "install_url": "https://raw.githubusercontent.com/usernamap/eu-b2b-compliance-mcp/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": true
     },
     {
       "name": "eu-us-opendata-mcp",
@@ -24415,6 +24480,22 @@
       "repo": "homie",
       "url": "https://github.com/prashanthgit19/homie",
       "install_url": "https://raw.githubusercontent.com/prashanthgit19/homie/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "hookcut-mcp",
+      "displayName": "hookcut-mcp",
+      "description": "MCP server: turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts, with the agent picking and scoring moments from the word-timed transcript and clips rendered on your own computer (needs uv and ffmpeg)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "CancelYourSaas",
+      "repo": "hookcut-mcp",
+      "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "installation_url": "https://github.com/CancelYourSaas/hookcut-mcp#readme",
       "commercial_candidate": false
     },
     {
@@ -29958,6 +30039,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "publishr-mcp",
+      "displayName": "publishr-mcp",
+      "description": "MCP server: write, score and publish SEO articles with on-page SEO scoring and an AI-copy check, saving drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook, with no LLM API key needed",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "CancelYourSaas",
+      "repo": "publishr-mcp",
+      "url": "https://github.com/CancelYourSaas/publishr-mcp",
+      "installation_url": "https://github.com/CancelYourSaas/publishr-mcp#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "Pulse CC",
       "displayName": "Pulse CC",
       "description": "Claude Code plugin that shows a stock and crypto watchlist above the prompt, with a `/pulse` panel to manage tickers and an optional local MCP connection to Pulse for Mac watchlists",
@@ -30296,6 +30393,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "SameDayDesk Gateway",
+      "displayName": "SameDayDesk Gateway",
+      "description": "MCP server: keyless Streamable HTTP server at https://agents.samedaydesk.com/mcp/compact with three tools, plus a keyless Markdown reader at https://agents.samedaydesk.com/md/https://example.com",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "epistemedeus",
+      "repo": "x402-url-extractor",
+      "url": "https://github.com/epistemedeus/x402-url-extractor",
+      "installation_url": "https://github.com/epistemedeus/x402-url-extractor#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "Sando",
       "displayName": "Sando",
       "description": "Plugin for Claude Code and Codex that caps oversized tool output, salvages key lines, stores full artifacts, and redacts secrets",
@@ -30547,6 +30660,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "seo-mcp",
+      "displayName": "seo-mcp",
+      "description": "MCP server: SEO and AI-search ranking tools for Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "CancelYourSaas",
+      "repo": "seo-mcp",
+      "url": "https://github.com/CancelYourSaas/seo-mcp",
+      "installation_url": "https://github.com/CancelYourSaas/seo-mcp#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Seonix",
       "displayName": "Seonix",
       "description": "Connects Claude Code, Codex and Cursor to your Seonix SEO project through the hosted Seonix MCP server with OAuth sign-in (Site Health and fix plan, Google Search Console, keyword clusters, draft scoring, eleven SEO playbooks) plus three skills that fix the site in code and ship content; writes run only after you confirm, and the server requires a paid Seonix plan",
@@ -30560,6 +30689,22 @@
       "repo": "mcp",
       "url": "https://github.com/seonix-ai/mcp",
       "install_url": "https://raw.githubusercontent.com/seonix-ai/mcp/HEAD/plugins/seonix/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Sequenzy MCP",
+      "displayName": "Sequenzy MCP",
+      "description": "MCP server: manage subscribers, build lifecycle sequences, draft campaigns and send transactional email through hosted OAuth or local stdio with `npx -y @sequenzy/mcp`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "Sequenzy",
+      "repo": "mcp",
+      "url": "https://github.com/Sequenzy/mcp",
+      "installation_url": "https://github.com/Sequenzy/mcp#readme",
       "commercial_candidate": false
     },
     {
@@ -30812,6 +30957,22 @@
       "url": "https://github.com/sliktrip/slicktrip-mcp",
       "installation_url": "https://github.com/sliktrip/slicktrip-mcp#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "slidecut-mcp",
+      "displayName": "slidecut-mcp",
+      "description": "MCP server: make TikTok and Instagram photo slideshows, with the agent writing the slides and finding photos on Unsplash (free API key, optional) and slidecut rendering one JPEG per slide, optionally an MP4",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "CancelYourSaas",
+      "repo": "slidecut-mcp",
+      "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "installation_url": "https://github.com/CancelYourSaas/slidecut-mcp#readme",
+      "commercial_candidate": true
     },
     {
       "name": "SoapBridge",
@@ -31394,6 +31555,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Trustabl Forge",
+      "displayName": "Trustabl Forge",
+      "description": "MCP server: reads a repository's dependency manifests, detects the agent SDKs it uses (Claude Agent SDK, OpenAI Agents SDK, Google ADK, LangChain, CrewAI, Pydantic AI and others), and generates a repo-specific `SKILL.md` of Trustabl's reliability rules for those SDKs, so the coding agent applies them while it writes code",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "trustabl",
+      "repo": "agent-reliability-skills",
+      "url": "https://github.com/trustabl/agent-reliability-skills",
+      "installation_url": "https://github.com/trustabl/agent-reliability-skills#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Trustabl Probe",
       "displayName": "Trustabl Probe",
       "description": "MCP server: runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell `network_policies` file from that evidence, alongside static checks for hardcoded credentials and missing timeouts",
@@ -31700,6 +31877,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Vulnerability Exposure MCP",
+      "displayName": "Vulnerability Exposure MCP",
+      "description": "MCP server: local stdio server that checks public IPs, domains, CVEs and software versions for confirmed vulnerabilities and exposure using NVD, CISA KEV, EPSS, OSV.dev and Shodan",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "MRFrazer25",
+      "repo": "Vulnerability-Exposure-MCP",
+      "url": "https://github.com/MRFrazer25/Vulnerability-Exposure-MCP",
+      "installation_url": "https://github.com/MRFrazer25/Vulnerability-Exposure-MCP#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "vwatch",
       "displayName": "vwatch",
       "description": "Claude Code plugin and MCP server that lets an agent watch local video files with timestamped frame grids, crops, transcript and loudness, plus model-free signals read from every frame to flag the flash frames, freezes and audio dropouts that one-frame-a-second sampling misses; no model calls, no API key",
@@ -31726,6 +31919,22 @@
       "url": "https://github.com/rxmna8502/vybe-intelligence-vault",
       "installation_url": "https://github.com/rxmna8502/vybe-intelligence-vault#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "VYG",
+      "displayName": "VYG",
+      "description": "Claude Code plugin (5 skills) and hosted Streamable HTTP MCP server at `https://api.vyg.app/mcp` (OAuth 2.1 + PKCE + DCR + CIMD, 34 live scopes, 55 tools / 144 actions) connecting websites and APIs to a $0/mo ClickHouse customer data warehouse, 6-model multi-touch attribution, Meta CAPI, email, SMS, durable workflows, and read-only insights from trained human-agent conversations",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "voyagemobile",
+      "repo": "vyg-mcp",
+      "url": "https://github.com/voyagemobile/vyg-mcp",
+      "install_url": "https://raw.githubusercontent.com/voyagemobile/vyg-mcp/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": true
     },
     {
       "name": "WagerX",
@@ -32000,6 +32209,22 @@
       "repo": "x-twitter-scraper",
       "url": "https://github.com/Xquik-dev/x-twitter-scraper",
       "install_url": "https://raw.githubusercontent.com/Xquik-dev/x-twitter-scraper/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "x-mcp",
+      "displayName": "x-mcp",
+      "description": "MCP server: run your X (Twitter) account from your agent, finding top posts and reply chances and drafting, scheduling and posting with your approval before anything goes out, through a small Chrome extension in your own logged-in browser with no paid X API",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "CancelYourSaas",
+      "repo": "x-mcp",
+      "url": "https://github.com/CancelYourSaas/x-mcp",
+      "installation_url": "https://github.com/CancelYourSaas/x-mcp#readme",
       "commercial_candidate": false
     },
     {
