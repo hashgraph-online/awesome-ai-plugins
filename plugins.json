@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-12",
-  "total": 2198,
+  "total": 2201,
   "platforms": [
     "codex",
     "grok",
@@ -10959,6 +10959,21 @@
       ]
     },
     {
+      "name": "punchtape",
+      "url": "https://github.com/neurophant/punchtape",
+      "owner": "neurophant",
+      "repo": "punchtape",
+      "description": "External state machine that moves the right to declare a task finished out of the agent: the human's words are recorded word for word as the law of the task, the agent submits declared checks pinned to lines of the work, and the machine runs them itself and accepts or refuses the finish by its own verdict, beside Claude Code, Codex CLI, Cursor, GitHub Copilot or any other agent that has a shell, with the skill installed by `npx skills add neurophant/punchtape`",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/neurophant/punchtape#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Qonvert Marketing Skills",
       "url": "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills",
       "owner": "Qonvert-Marketing-AI",
@@ -11403,6 +11418,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/pinjun99/systematic-review-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Taskade",
+      "url": "https://github.com/taskade/skills",
+      "owner": "taskade",
+      "repo": "skills",
+      "description": "Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your Taskade workspace",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/taskade/skills#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -22136,6 +22166,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "DomainSense",
+      "url": "https://github.com/FlicLabs/domainsense-mcp",
+      "owner": "FlicLabs",
+      "repo": "domainsense-mcp",
+      "description": "Zero-auth live IANA RDAP and Cloudflare DNS-over-HTTPS (NS, A, AAAA, MX, TXT, CAA) domain intelligence, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, Verisign DNIB market pulse, and optional Stripe Checkout concierge acquisition over Streamable HTTP MCP with Agent Skill and multi-client plugin manifests",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/domainsense-mcp/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
       "name": "dotpals",
       "url": "https://github.com/Rikinshah787/dotpals",
       "owner": "Rikinshah787",
@@ -29086,7 +29131,7 @@
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "commercial_candidate": true,
-      "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/.claude-plugin/plugin.json",
+      "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/claude/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
