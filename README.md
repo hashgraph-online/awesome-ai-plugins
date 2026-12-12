@@ -1081,6 +1081,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Zagrosi Forge](https://github.com/zagrosi-code/zagrosi-forge) - Decompose broad project briefs into researched plans and implement sectioned work with TDD, quality gates, and traceability.
 - [zhann](https://github.com/oguzhan-yildirim/zhann) - Visual multi-agent workflow canvas, 5-platform compiler (Claude Code, Codex, Cursor, Antigravity, Gemini CLI), and blind-jury MCP conductor with Permission Bubbles, score gates (plateau & regression detection), human-only checkpoints, and zero telemetry (MIT, npm `zhann@1.1.0`, 192 tests).
 - [zui](https://github.com/easysoft/zui) - Codex skills that integrate the ZUI 3 web UI framework into existing projects and generate standalone ZUI-powered pages from plain briefs.
+- [ZVM](https://github.com/tristanisham/zvm) - Claude Code and Codex plugin that teaches agents to install, select, and run Zig and ZLS toolchains with ZVM while preserving the user's global Zig version.
 
 ### Tools & Integrations
 
