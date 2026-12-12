@@ -654,10 +654,9 @@ def list_open_pull_requests(repository: str, pull_request_number: int | None) ->
 def entries_for_open_pull_request(repository: str, pull_request: OpenPullRequest) -> list[Contribution]:
     """Extract new Community Plugin entries from a PR's exact base/head refs."""
 
-    head_owner = pull_request.head_repository.split("/", maxsplit=1)[0]
     compare_ref = quote(
-        f"{pull_request.base_ref}...{head_owner}:{pull_request.head_ref}",
-        safe=".../:",
+        f"{pull_request.base_ref}...{pull_request.head_sha}",
+        safe="",
     )
     compare_url = f"https://api.github.com/repos/{repository}/compare/{compare_ref}"
     compare_payload = github_json(compare_url)
