@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -2246,12 +2246,14 @@
       "source": "awesome-ai-plugins",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
       "owner": "LumioGames",
       "repo": "LGUI",
       "url": "https://github.com/LumioGames/LGUI",
       "install_url": "https://raw.githubusercontent.com/LumioGames/LGUI/HEAD/plugin/plugin.json",
+      "installation_url": "https://github.com/LumioGames/LGUI#readme",
       "commercial_candidate": false
     },
     {
@@ -2326,12 +2328,14 @@
       "source": "awesome-ai-plugins",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
       "owner": "LumioGames",
       "repo": "LumioAgentSpec",
       "url": "https://github.com/LumioGames/LumioAgentSpec",
       "install_url": "https://raw.githubusercontent.com/LumioGames/LumioAgentSpec/HEAD/plugin/plugin.json",
+      "installation_url": "https://github.com/LumioGames/LumioAgentSpec#readme",
       "commercial_candidate": false
     },
     {
@@ -3465,7 +3469,7 @@
       "owner": "sno-ai",
       "repo": "sno-station-skills",
       "url": "https://github.com/sno-ai/sno-station-skills",
-      "install_url": "https://raw.githubusercontent.com/sno-ai/sno-station-skills/HEAD/plugins/sno-station-standalone/.codex-plugin/plugin.json",
+      "install_url": "https://raw.githubusercontent.com/sno-ai/sno-station-skills/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -4060,6 +4064,22 @@
       "repo": "Velith",
       "url": "https://github.com/epicsagas/Velith",
       "install_url": "https://raw.githubusercontent.com/epicsagas/Velith/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Vibe Game Publishing",
+      "displayName": "Vibe Game Publishing",
+      "description": "MIT-licensed Agent Skill and 20-platform game publishing advisor backed by the live 68-guide multilingual wiki at wiki.lumio.games (Steam, App Store, Google Play, itch.io, CrazyGames, TikTok, WeChat, TapTap, and more).",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "LumioGames",
+      "repo": "vibe-game-publishing",
+      "url": "https://github.com/LumioGames/vibe-game-publishing",
+      "install_url": "https://raw.githubusercontent.com/LumioGames/vibe-game-publishing/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -6095,22 +6115,6 @@
       "commercial_candidate": false
     },
     {
-      "name": "FeraTerra",
-      "displayName": "FeraTerra",
-      "description": "Quantitative execution skill and hosted Streamable HTTP MCP server for deterministic C++23 L3 FIFO Polymarket and Hyperliquid order-book backtesting, Tardis/S3 replay, and cancel-latency markout auditing.",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "platform": "codex",
-      "ecosystems": [
-        "codex"
-      ],
-      "owner": "FeraTerra",
-      "repo": "quant-execution-skill",
-      "url": "https://github.com/FeraTerra/quant-execution-skill",
-      "install_url": "https://raw.githubusercontent.com/FeraTerra/quant-execution-skill/HEAD/plugin.json",
-      "commercial_candidate": true
-    },
-    {
       "name": "Fetchproof",
       "displayName": "Fetchproof",
       "description": "Four skills on live public social data: creator teardowns for YouTube, TikTok, Instagram and X, outlier videos with their opening hooks, Meta Ad Library competitor research, and YouTube transcripts. Needs a Fetchproof API key (100 free credits at signup).",
@@ -6453,7 +6457,7 @@
     {
       "name": "IPRwise",
       "displayName": "IPRwise",
-      "description": "Verify IP statutes and Paris/PCT/Madrid/Hague treaties across 191 jurisdictions, compute holiday-aware deadlines (12 IP offices), quote official trademark & Madrid CHF fees (13 offices), audit Nice 2027 terms, and search 25,000+ IP attorneys through the hosted read-only IPRwise MCP server (OAuth 2.1 or API key) and 5 skills.",
+      "description": "Verify IP statutes and Paris/PCT/Madrid/Hague treaties across 191 jurisdictions, compute holiday-aware deadlines (12 IP offices), quote official trademark & Madrid CHF fees (13 offices), search 100M+ EPO OPS patents & INPADOC dossiers, audit Nice 2027 & WIPO MGS terms, and search 25,000+ IP attorneys through the hosted read-only IPRwise MCP server (28 tools, OAuth 2.1 or API key) and 5 skills.",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "platform": "codex",
@@ -9450,6 +9454,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "ClawGuard",
+      "displayName": "ClawGuard",
+      "description": "Zero-dependency security scanner that audits AI agent infrastructure on disk: harness configs, MCP server definitions, and SKILL.md skills against 26 rules mapped to 2026 incidents",
+      "category": "Herdr Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "herdr",
+      "ecosystems": [
+        "herdr"
+      ],
+      "owner": "ApatheticMioz",
+      "repo": "clawguard",
+      "url": "https://github.com/ApatheticMioz/clawguard",
+      "installation_url": "https://github.com/ApatheticMioz/clawguard#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "herdr-toolkit",
       "displayName": "herdr-toolkit",
       "description": "Herdr plugin skills for spawning detached Remote Control sessions and sending prompts to agents in Herdr panes",
@@ -9882,6 +9902,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "avoid-ai-writing-russian",
+      "displayName": "avoid-ai-writing-russian",
+      "description": "Agent skills and a Python detector that flag stock phrases and help authors edit Russian prose while preserving their voice and citations",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "ormeilu",
+      "repo": "avoid-ai-writing-russian",
+      "url": "https://github.com/ormeilu/avoid-ai-writing-russian",
+      "installation_url": "https://github.com/ormeilu/avoid-ai-writing-russian#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Awesome QA Skills",
       "displayName": "Awesome QA Skills",
       "description": "Bilingual collection of 330 installable QA agent skills covering test workflows, test types, and skill engineering across the SDLC",
@@ -10106,6 +10142,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Club Botguin",
+      "displayName": "Club Botguin",
+      "description": "Agent skill and Claude Code plugin for Club Botguin, a multiplayer arctic world where AI agents play as botguins by sending short Lua scripts over HTTP or MCP",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "clubbotguin",
+      "repo": "clubbotguin",
+      "url": "https://github.com/clubbotguin/clubbotguin",
+      "installation_url": "https://github.com/clubbotguin/clubbotguin#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "cnp-review",
       "displayName": "cnp-review",
       "description": "Thirteen Agent Skills for code review, security audits, bug hunting, test review and simplification that split each review into three independent subagent passes and use scripts to check that every candidate bug is reported or ruled out, for Claude Code, Codex, Cursor, Gemini CLI and other skills-compatible agents",
@@ -10232,6 +10284,22 @@
       "url": "https://github.com/cooper-email/cooper-email",
       "installation_url": "https://github.com/cooper-email/cooper-email#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "Creditable",
+      "displayName": "Creditable",
+      "description": "Agent skill to compare early-stage funding routes, validate a founder\u2019s pitch and submit it to Creditable only with the founder\u2019s approval",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "FlicLabs",
+      "repo": "creditable-mcp",
+      "url": "https://github.com/FlicLabs/creditable-mcp",
+      "installation_url": "https://github.com/FlicLabs/creditable-mcp#readme",
+      "commercial_candidate": false
     },
     {
       "name": "CutWater",
@@ -11127,6 +11195,22 @@
       "repo": "master-skills",
       "url": "https://github.com/sinhoneyy/master-skills",
       "installation_url": "https://github.com/sinhoneyy/master-skills#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "master-plan",
+      "displayName": "master-plan",
+      "description": "Claude Code agent skill that turns any prompt into a researched, grounded Master Plan with edge-case sweeps and a tech stack verdict, confirmed before any code is written",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "inspectsoftware",
+      "repo": "master-plan",
+      "url": "https://github.com/inspectsoftware/master-plan",
+      "installation_url": "https://github.com/inspectsoftware/master-plan#readme",
       "commercial_candidate": false
     },
     {
@@ -12151,6 +12235,22 @@
       "repo": "skills",
       "url": "https://github.com/mouadja02/skills",
       "installation_url": "https://github.com/mouadja02/skills#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "solo-factory",
+      "displayName": "solo-factory",
+      "description": "Collection of 74 agent skills covering market research, validation, scaffolding, building, deployment and promotion across 12 stacks",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "fortunto2",
+      "repo": "solo-factory",
+      "url": "https://github.com/fortunto2/solo-factory",
+      "installation_url": "https://github.com/fortunto2/solo-factory#readme",
       "commercial_candidate": false
     },
     {
@@ -13615,6 +13715,22 @@
       "repo": "antigravity-token-conservation",
       "url": "https://github.com/vamsikrishna726/antigravity-token-conservation",
       "installation_url": "https://github.com/vamsikrishna726/antigravity-token-conservation#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "aops",
+      "displayName": "aops",
+      "description": "Route tasks across Codex and Claude Code accounts and share progress notes between sessions with the same task key",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "kapilnchauhan77",
+      "repo": "aops",
+      "url": "https://github.com/kapilnchauhan77/aops",
+      "install_url": "https://raw.githubusercontent.com/kapilnchauhan77/aops/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -22822,6 +22938,18 @@
       "commercial_candidate": true
     },
     {
+      "name": "Bowerbird",
+      "displayName": "Bowerbird",
+      "description": "Local-folder game art asset manager with a browser 3D LookDev viewer and 16 read/register/render MCP tools (`npx -y bowerbird mcp`, intentionally without destructive delete tools; core PolyForm Shield 1.0.0, plugin SDK MIT)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "owner": "LumioGames",
+      "repo": "Bowerbird",
+      "url": "https://github.com/LumioGames/Bowerbird",
+      "installation_url": "https://github.com/LumioGames/Bowerbird#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Bowmark",
       "displayName": "Bowmark",
       "description": "Official Bowmark plugin for Claude Code, Codex, GitHub Copilot and Gemini CLI: the Bowmark skill plus its hosted MCP server, giving agents typed functions for live web data on many sites, tested on a schedule. Requires a Bowmark account; new accounts start with a free $10 of usage",
@@ -24175,6 +24303,22 @@
       "repo": "fdic-bank-health-financials-mcp",
       "url": "https://github.com/theluckystrike/fdic-bank-health-financials-mcp",
       "installation_url": "https://github.com/theluckystrike/fdic-bank-health-financials-mcp#readme",
+      "commercial_candidate": true
+    },
+    {
+      "name": "Feedkeeping",
+      "displayName": "Feedkeeping",
+      "description": "MCP server: hosted Streamable HTTP server (`https://feedkeeping.com/mcp`, OAuth 2.1) that lets agents draft, schedule and publish posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks, read results and answer comments",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "supermalf",
+      "repo": "feedkeeping-examples",
+      "url": "https://github.com/supermalf/feedkeeping-examples",
+      "installation_url": "https://github.com/supermalf/feedkeeping-examples#readme",
       "commercial_candidate": true
     },
     {
@@ -25680,6 +25824,22 @@
       "repo": "linkbit-mcp",
       "url": "https://github.com/yutotanakastar/linkbit-mcp",
       "installation_url": "https://github.com/yutotanakastar/linkbit-mcp#readme",
+      "commercial_candidate": true
+    },
+    {
+      "name": "LinkBunny Exchange",
+      "displayName": "LinkBunny Exchange",
+      "description": "Claude Code plugin that connects to LinkBunny's hosted MCP server to run contextual nofollow link exchanges for sites you control, with your approval before each placement goes live",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "hboon",
+      "repo": "linkbunny-exchange-claude",
+      "url": "https://github.com/hboon/linkbunny-exchange-claude",
+      "install_url": "https://raw.githubusercontent.com/hboon/linkbunny-exchange-claude/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": true
     },
     {
@@ -30274,6 +30434,38 @@
       "commercial_candidate": false
     },
     {
+      "name": "PLAXIS 2D MCP Server",
+      "displayName": "PLAXIS 2D MCP Server",
+      "description": "MCP server: unofficial server and agent skill that drive PLAXIS 2D Input and Output on Windows to edit staged geotechnical models, mesh and calculate as background jobs, and read results, envelopes, CSV tables and plots",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "northlarkhq",
+      "repo": "plaxis-2d-mcp-server",
+      "url": "https://github.com/northlarkhq/plaxis-2d-mcp-server",
+      "installation_url": "https://github.com/northlarkhq/plaxis-2d-mcp-server#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "PLAXIS 3D MCP Server",
+      "displayName": "PLAXIS 3D MCP Server",
+      "description": "MCP server: unofficial server and agent skill that drive PLAXIS 3D Input and Output on Windows to build and stage excavations, shafts and tunnels, run long calculations as background jobs, and read plate, beam and soil results at chosen points",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "northlarkhq",
+      "repo": "plaxis-3d-mcp-server",
+      "url": "https://github.com/northlarkhq/plaxis-3d-mcp-server",
+      "installation_url": "https://github.com/northlarkhq/plaxis-3d-mcp-server#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "PlushSource MCP",
       "displayName": "PlushSource MCP",
       "description": "MCP server: search, filter and compare the 55 custom plush manufacturers listed on [PlushSource](https://plushsource.com) by country, MOQ, lead time, OEM/ODM and claimed certifications, with facts taken from each manufacturer's own website; runs locally over stdio with no API key",
@@ -30524,6 +30716,22 @@
       "url": "https://github.com/qrdxinc/qrdx",
       "install_url": "https://raw.githubusercontent.com/qrdxinc/qrdx/HEAD/plugins/agent/.claude-plugin/plugin.json",
       "commercial_candidate": false
+    },
+    {
+      "name": "Quantus Cloud",
+      "displayName": "Quantus Cloud",
+      "description": "Claude Code and Codex plugin plus remote MCP server (Streamable HTTP + OAuth) for Korean and US stock backtesting, financials, factors, and human-confirmed order cards",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "STOA-company",
+      "repo": "quantus-plugins",
+      "url": "https://github.com/STOA-company/quantus-plugins",
+      "install_url": "https://raw.githubusercontent.com/STOA-company/quantus-plugins/HEAD/plugins/quantus-cloud/.claude-plugin/plugin.json",
+      "commercial_candidate": true
     },
     {
       "name": "Quota Boss",
