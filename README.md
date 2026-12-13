@@ -137,6 +137,7 @@ Native plugins for the Herdr agent multiplexer. Herdr plugins declare their acti
 
 - [agentglass-herdr](https://github.com/BjoernSchotte/agentglass-herdr) - Herdr plugin that opens AgentGlass as a popup, jumps from any agent pane to its session, and adds opt-in cost and alert tokens to the Herdr sidebar.
 - [CiteTruth](https://github.com/augustfu-droid/cite-truth) - MCP server: Zero-dependency AI-hallucinated citation & BibTeX verifier cross-checking DOIs, titles, authors, and years against Crossref, OpenAlex, and arXiv.
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - Zero-dependency security scanner that audits AI agent infrastructure on disk: harness configs, MCP server definitions, and SKILL.md skills against 26 rules mapped to 2026 incidents.
 - [herdr-toolkit](https://github.com/shimo4228/herdr-toolkit) - Herdr plugin skills for spawning detached Remote Control sessions and sending prompts to agents in Herdr panes.
 - [herdrpowers](https://github.com/transparent-pegasus/herdrpowers) - Herdr workflow pack for a multi-phase TDD cycle with delegated implementation, testing, and review panes.
 - [Pet Party for Herdr](https://github.com/kelsierbot/pet-party-for-herdr) - Terminal-only Herdr TUI plugin with animated pixel pets for local and SSH agents, live tab names, an activity log, model slots, and a setup wizard.
