@@ -362,7 +362,7 @@ class NoticeEvidenceTests(unittest.TestCase):
         self.assertIn("- **One-click README trust badge PR** from the dashboard", body)
         self.assertIn(
             "- **Free local safety checks** with HOL Guard (`pipx install hol-guard`) "
-            "and a **30-day free HOL Guard Pro contributor trial** once you run your first local check",
+            "and a **7-day free HOL Guard Pro contributor trial** once you run your first local check",
             body,
         )
         self.assertNotIn("track installs", body.lower())
