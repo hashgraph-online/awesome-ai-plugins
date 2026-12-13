@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-13",
-  "total": 2228,
+  "total": 2230,
   "platforms": [
     "codex",
     "grok",
@@ -2110,6 +2110,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/jturntdev/krypton/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Lemryn",
+      "url": "https://github.com/erangeles/lemryn-action",
+      "owner": "erangeles",
+      "repo": "lemryn-action",
+      "description": "Review Lean 4 proofs against a pinned theorem and trace hidden proof holes before running Lean.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/erangeles/lemryn-action/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -6414,6 +6429,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "LinkBunny Exchange",
+      "url": "https://github.com/hboon/linkbunny-exchange-codex",
+      "owner": "hboon",
+      "repo": "linkbunny-exchange-codex",
+      "description": "Connects Codex to LinkBunny's hosted MCP server to run contextual nofollow link exchanges for sites you control, with your approval before each placement goes live.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/hboon/linkbunny-exchange-codex/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
+    },
+    {
       "name": "LinkedIn Skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "owner": "sergebulaev",
@@ -7347,6 +7377,23 @@
         "codex"
       ],
       "commercial_candidate": false
+    },
+    {
+      "name": "Rankmaxxing",
+      "url": "https://github.com/justrank/seo-geo-rankmaxxing",
+      "owner": "justrank",
+      "repo": "seo-geo-rankmaxxing",
+      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/justrank/seo-geo-rankmaxxing/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/justrank/seo-geo-rankmaxxing#readme"
     },
     {
       "name": "Read Image",
@@ -11248,21 +11295,6 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/questionpunk/research-skills#readme",
       "commercial_candidate": true,
-      "ecosystems": [
-        "agent-skills"
-      ]
-    },
-    {
-      "name": "Rankmaxxing",
-      "url": "https://github.com/justrank/seo-geo-rankmaxxing",
-      "owner": "justrank",
-      "repo": "seo-geo-rankmaxxing",
-      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines",
-      "category": "Agent Skills",
-      "source": "awesome-ai-plugins",
-      "platform": "agent-skills",
-      "installation_url": "https://github.com/justrank/seo-geo-rankmaxxing#readme",
-      "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
       ]
