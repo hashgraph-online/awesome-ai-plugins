@@ -191,7 +191,7 @@ As the author, you can verify ownership to unlock:
 
 - **Owner-verified badge** on the HOL Registry listing
 - **One-click README trust badge PR** from the dashboard
-- **Free local safety checks** with HOL Guard (`pipx install hol-guard`) and a **30-day free HOL Guard Pro contributor trial** once you run your first local check
+- **Free local safety checks** with HOL Guard (`pipx install hol-guard`) and a **7-day free HOL Guard Pro contributor trial** once you run your first local check
 
 ### How to claim
 
