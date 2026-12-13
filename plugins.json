@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-13",
-  "total": 2220,
+  "total": 2228,
   "platforms": [
     "codex",
     "grok",
@@ -1657,6 +1657,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/Breadstick-Crumbs/fanout/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Feega",
+      "url": "https://github.com/andreabuttarelli/feega",
+      "owner": "andreabuttarelli",
+      "repo": "feega",
+      "description": "Set up a web project for visual editing, start the Feega editor and write markup it can edit back into source.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/andreabuttarelli/feega/HEAD/plugins/feega/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -4910,6 +4925,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "ClawGuard",
+      "url": "https://github.com/ApatheticMioz/clawguard",
+      "owner": "ApatheticMioz",
+      "repo": "clawguard",
+      "description": "Zero-dependency security scanner that audits AI agent infrastructure on disk (harness configs, MCP server definitions, and skills) against 26 rules, with SARIF output and a GitHub Action.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/ApatheticMioz/clawguard/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "herdr"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "Clera",
       "url": "https://github.com/getclera/mcp",
       "owner": "getclera",
@@ -5247,6 +5278,23 @@
         "codex"
       ],
       "commercial_candidate": false
+    },
+    {
+      "name": "Creditable",
+      "url": "https://github.com/FlicLabs/creditable-mcp",
+      "owner": "FlicLabs",
+      "repo": "creditable-mcp",
+      "description": "Check published investor deck formats, compare startup credit routes, and validate a founder-approved application before sending.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/creditable-mcp/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/FlicLabs/creditable-mcp#readme"
     },
     {
       "name": "DamnPDFs",
@@ -8893,21 +8941,6 @@
       ]
     },
     {
-      "name": "ClawGuard",
-      "url": "https://github.com/ApatheticMioz/clawguard",
-      "owner": "ApatheticMioz",
-      "repo": "clawguard",
-      "description": "Zero-dependency security scanner that audits AI agent infrastructure on disk: harness configs, MCP server definitions, and SKILL.md skills against 26 rules mapped to 2026 incidents",
-      "category": "Herdr Plugins",
-      "source": "awesome-ai-plugins",
-      "platform": "herdr",
-      "installation_url": "https://github.com/ApatheticMioz/clawguard#readme",
-      "commercial_candidate": false,
-      "ecosystems": [
-        "herdr"
-      ]
-    },
-    {
       "name": "herdr-toolkit",
       "url": "https://github.com/shimo4228/herdr-toolkit",
       "owner": "shimo4228",
@@ -9433,6 +9466,21 @@
       ]
     },
     {
+      "name": "Business Agent Skills",
+      "url": "https://github.com/incredible-one/business-agent-skills",
+      "owner": "incredible-one",
+      "repo": "business-agent-skills",
+      "description": "50 MIT-licensed Agent Skills (`SKILL.md`) for inbox triage, finance, sales, ops, HR, content, and founder workflows, with real operational edge-case checks and human approval gates before external sends or payments. <!-- platform: agent-skills -->",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/incredible-one/business-agent-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Buyer Eval",
       "url": "https://github.com/salespeak-ai/buyer-eval-skill",
       "owner": "salespeak-ai",
@@ -9668,21 +9716,6 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/cooper-email/cooper-email#readme",
       "commercial_candidate": true,
-      "ecosystems": [
-        "agent-skills"
-      ]
-    },
-    {
-      "name": "Creditable",
-      "url": "https://github.com/FlicLabs/creditable-mcp",
-      "owner": "FlicLabs",
-      "repo": "creditable-mcp",
-      "description": "Agent skill to compare early-stage funding routes, validate a founder\u2019s pitch and submit it to Creditable only with the founder\u2019s approval",
-      "category": "Agent Skills",
-      "source": "awesome-ai-plugins",
-      "platform": "agent-skills",
-      "installation_url": "https://github.com/FlicLabs/creditable-mcp#readme",
-      "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
       ]
@@ -10438,6 +10471,21 @@
       ]
     },
     {
+      "name": "mac-tune",
+      "url": "https://github.com/rodrigomcps/mac-tune",
+      "owner": "rodrigomcps",
+      "repo": "mac-tune",
+      "description": "Read-only macOS forensics for battery sleep drain, DarkWake storms, and System Data leaks, with verified before/after benchmarks and reversible fixes, for Claude Code, Codex, Cursor and Windsurf",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/rodrigomcps/mac-tune#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "mailpassed",
       "url": "https://github.com/Donrulezz/mailpassed-email-skills",
       "owner": "Donrulezz",
@@ -10702,6 +10750,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/owoevan-dev/music-skill#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "MyLastWill",
+      "url": "https://github.com/FlicLabs/mylastwill-mcp",
+      "owner": "FlicLabs",
+      "repo": "mylastwill-mcp",
+      "description": "Free 501(c)(3) nonprofit Agent Skill and zero-auth Streamable HTTP MCP server (15 tools) for U.S. will and codicil drafting, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate audits, and pre-tax IRA charitable tax-alpha modeling",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/FlicLabs/mylastwill-mcp#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -11173,6 +11236,21 @@
       ]
     },
     {
+      "name": "Rankmaxxing",
+      "url": "https://github.com/justrank/seo-geo-rankmaxxing",
+      "owner": "justrank",
+      "repo": "seo-geo-rankmaxxing",
+      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/justrank/seo-geo-rankmaxxing#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Ratatui Skill",
       "url": "https://github.com/programmersd21/ratatui-skill",
       "owner": "programmersd21",
@@ -11437,6 +11515,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/sightradar-hq/sightradar-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "site2mcp",
+      "url": "https://github.com/HasnainMuavia1/site2mcp",
+      "owner": "HasnainMuavia1",
+      "repo": "site2mcp",
+      "description": "Agent Skill for Claude Code, Codex, Cursor, GitHub Copilot and Gemini CLI that turns a website or web app into a secure MCP server, mapping the codebase first and then building and testing each tool from an on-disk ledger, with OAuth, the signed-in user's own permissions, approval before any change, and audit logs",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/HasnainMuavia1/site2mcp#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -20588,6 +20681,21 @@
       ]
     },
     {
+      "name": "Afar",
+      "url": "https://github.com/nk-batman21/afar",
+      "owner": "nk-batman21",
+      "repo": "afar",
+      "description": "Claude Code plugin to watch and approve sessions from a phone or browser over an end-to-end encrypted link, let Claude use the Chrome you are signed in to, and keep your own work and personal accounts apart",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/nk-batman21/afar/HEAD/plugin/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "affine-mcp-server",
       "url": "https://github.com/DAWNCR0W/affine-mcp-server",
       "owner": "DAWNCR0W",
@@ -23620,6 +23728,17 @@
       "ecosystems": [
         "claude-code"
       ]
+    },
+    {
+      "name": "imzala: Mali M\u00fc\u015favir & Vergi",
+      "url": "https://github.com/asimokat/imzala-musavir-eklenti",
+      "owner": "asimokat",
+      "repo": "imzala-musavir-eklenti",
+      "description": "Multi-agent plugin (Antigravity, Gemini CLI, Codex, Copilot CLI, Cursor, Kiro, Cline) for Turkish CPAs (SMMM/YMM) and auditors on the hosted imzala.net tax MCP server (`https://mcp.imzala.net/musavir/mcp`, OAuth 2.1 or API key): 18,000+ G\u0130B tax rulings and Dan\u0131\u015ftay tax case law updated daily, verbatim tax-statute retrieval, citation and quote verification, invoice and VAT withholding checks, 191-391 / 120-320 reconciliation, ledger (mizan) anomaly detection, tax-calendar cash-flow forecasts, 3 skills (with offline UYAP `.udf` export), and 2 subagents",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/asimokat/imzala-musavir-eklenti#readme",
+      "commercial_candidate": true
     },
     {
       "name": "inflow-cli",
@@ -27572,8 +27691,12 @@
       "description": "Wireshark for MCP, a transparent proxy that shows the real traffic between your AI client and MCP servers, fails CI on it and exports it as OpenTelemetry spans",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/kerlenton/mcpsnoop#readme",
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/kerlenton/mcpsnoop/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "mcptoon",
