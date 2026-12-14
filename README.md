@@ -975,7 +975,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 
 ### Tools & Integrations
 
-- [GenMagic](https://genmagic.co/mcp) - Hosted MCP server and agent skill (`npx skills add https://genmagic.co/`) for pay-as-you-go AI video (Veo 3.1, Seedance 2.5, Wan 3.0), image (Nano Banana, GPT Image, FLUX), music (Google Lyria 3) and speech generation from one non-expiring balance with no subscription.
+- [GenMagic](https://github.com/genmagic-co/genmagic-plugin) - Hosted MCP server and agent skill (`npx skills add https://genmagic.co/`) for pay-as-you-go AI video (Veo 3.1, Seedance 2.5, Wan 3.0), image (Nano Banana, GPT Image, FLUX), music (Google Lyria 3) and speech generation from one non-expiring balance with no subscription.
 - [10ML Perfume Finder](https://github.com/10ml-com/perfume-finder-mcp) - MCP server: the 10ML Fragrance Index for AI assistants, with perfume notes, accords, families, similar scents and expert guides; free, no API key.
 - [5dive](https://github.com/5dive-ai/5dive) - Self-hosted AI team: Claude Code, Codex and other CLI agents run as services on your own Linux server, share tasks and check each other's work. <!-- platform: standalone -->
 - [A1 Gallery](https://github.com/a1-gallery/a1-mcp) - Search a hand-picked gallery of real live websites by style, font, colour and section, and read the type sizes, spacing and palette measured off each page, through A1's hosted MCP server with free-account OAuth sign-in.
