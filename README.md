@@ -975,7 +975,6 @@ Individually installable Agent Skills collections, rather than one client-specif
 
 ### Tools & Integrations
 
-- [GenMagic](https://github.com/genmagic-co/genmagic-plugin) - Hosted MCP server and agent skill (`npx skills add https://genmagic.co/`) for pay-as-you-go AI video (Veo 3.1, Seedance 2.5, Wan 3.0), image (Nano Banana, GPT Image, FLUX), music (Google Lyria 3) and speech generation from one non-expiring balance with no subscription.
 - [10ML Perfume Finder](https://github.com/10ml-com/perfume-finder-mcp) - MCP server: the 10ML Fragrance Index for AI assistants, with perfume notes, accords, families, similar scents and expert guides; free, no API key.
 - [5dive](https://github.com/5dive-ai/5dive) - Self-hosted AI team: Claude Code, Codex and other CLI agents run as services on your own Linux server, share tasks and check each other's work. <!-- platform: standalone -->
 - [A1 Gallery](https://github.com/a1-gallery/a1-mcp) - Search a hand-picked gallery of real live websites by style, font, colour and section, and read the type sizes, spacing and palette measured off each page, through A1's hosted MCP server with free-account OAuth sign-in.
@@ -1162,6 +1161,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Game Boy MCP Player](https://github.com/Dst0rtr/pokemon-ai-player) - MCP server that lets AI agents play any Game Boy game through PyBoy, with a Pokémon Red/Blue/Yellow profile that reads game state from memory and built-in benchmark metrics.
 - [GDS Agent](https://github.com/neo4j-contrib/gds-agent) - Graph data scientist as an MCP server and skill: project Neo4j graphs and run GDS algorithms for centrality, community, path finding, similarity, embeddings, and ML pipelines.
 - [Genexus18MCP](https://github.com/lennix1337/Genexus18MCP) - MCP server that lets AI agents read, edit, analyze, and refactor objects in GeneXus Knowledge Bases through supported GeneXus SDKs and compatibility drivers.
+- [GenMagic](https://github.com/founden-bot/genmagic-plugin) - Hosted MCP server and agent skill (`npx skills add https://genmagic.co/`) for pay-as-you-go AI video (Veo 3.1, Seedance 2.0, Wan 3.0), image (Nano Banana 2.1, GPT Image, FLUX), music (Google Lyria 3) and speech generation from one non-expiring balance with no subscription.
 - [GH Project](https://github.com/zfifteen/gh-project-plugin) - Create GitHub repositories from Codex with inferred defaults, native menus, explicit confirmation, and deterministic local cloning.
 - [Ghostfolio MCP Server](https://github.com/mhajder/ghostfolio-mcp) - MCP server for analyzing and managing Ghostfolio investment portfolios through AI agents.
 - [GiftChecker MCP](https://github.com/lightsmite/giftchecker-mcp) - Public read-only Streamable HTTP MCP server for Telegram collectible gift valuations, trait floors, sales history, and market analytics.
