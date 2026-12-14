@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-14",
-  "total": 2259,
+  "total": 2261,
   "platforms": [
     "codex",
     "grok",
@@ -8019,6 +8019,21 @@
       "commercial_candidate": true
     },
     {
+      "name": "Slashbooks",
+      "url": "https://github.com/giltotherescue/slashbooks",
+      "owner": "giltotherescue",
+      "repo": "slashbooks",
+      "description": "Bookkeeping engine your agent runs: local books, deterministic math, QuickBooks export import, and accountant-ready exports.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/giltotherescue/slashbooks/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "Slatebox",
       "url": "https://github.com/Slatebox/slatebox-plugin",
       "owner": "Slatebox",
@@ -9181,6 +9196,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/dmae97/Adaptorch-MCP#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Agent Nexus",
+      "url": "https://github.com/Strategiumfinancepartner/AgentNexus",
+      "owner": "Strategiumfinancepartner",
+      "repo": "AgentNexus",
+      "description": "Discovery and live verification skill for Claude Code, Cursor, Codex and OpenCode agents to locate remote MCP servers, verify schema contracts, and check endpoint health",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/Strategiumfinancepartner/AgentNexus#readme",
       "commercial_candidate": true,
       "ecosystems": [
         "agent-skills"
@@ -30031,10 +30061,10 @@
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
-      "install_url": "https://raw.githubusercontent.com/giltotherescue/slashbooks/HEAD/.codex-plugin/plugin.json",
-      "platform": "codex",
+      "install_url": "https://raw.githubusercontent.com/giltotherescue/slashbooks/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
       "ecosystems": [
-        "codex"
+        "claude-code"
       ]
     },
     {
