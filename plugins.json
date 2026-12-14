@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-14",
-  "total": 2257,
+  "total": 2259,
   "platforms": [
     "codex",
     "grok",
@@ -7394,6 +7394,38 @@
       "commercial_candidate": false
     },
     {
+      "name": "Rank By AI",
+      "url": "https://github.com/meestierolff/rankbyai-skills",
+      "owner": "meestierolff",
+      "repo": "rankbyai-skills",
+      "description": "The Rank By AI MCP connector (hosted, OAuth) with five skills that measure AI answers for a local business, work the sources they cite, write pages and report counts each month.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/meestierolff/rankbyai-skills/HEAD/plugins/rankbyai/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Rank By AI skills",
+      "url": "https://github.com/meestierolff/rankbyai-skills",
+      "owner": "meestierolff",
+      "repo": "rankbyai-skills",
+      "description": "Four free skills for a local business and AI answers, with no account and no key: source counts for a trade in a place, a site check, buyer questions and page drafts.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/meestierolff/rankbyai-skills/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/meestierolff/rankbyai-skills#readme"
+    },
+    {
       "name": "Rankmaxxing",
       "url": "https://github.com/justrank/seo-geo-rankmaxxing",
       "owner": "justrank",
@@ -11390,21 +11422,6 @@
       ]
     },
     {
-      "name": "Rank By AI skills",
-      "url": "https://github.com/meestierolff/rankbyai-skills",
-      "owner": "meestierolff",
-      "repo": "rankbyai-skills",
-      "description": "Four free Agent Skills for a local business and AI answers, with no account and no key: source counts for a trade in a place, a site check, buyer questions and page drafts",
-      "category": "Agent Skills",
-      "source": "awesome-ai-plugins",
-      "platform": "agent-skills",
-      "installation_url": "https://github.com/meestierolff/rankbyai-skills#readme",
-      "commercial_candidate": false,
-      "ecosystems": [
-        "agent-skills"
-      ]
-    },
-    {
       "name": "Ratatui Skill",
       "url": "https://github.com/programmersd21/ratatui-skill",
       "owner": "programmersd21",
@@ -11774,6 +11791,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/mouadja02/skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Slideshow",
+      "url": "https://github.com/eduardo-de-bastiani/slideshow-skill",
+      "owner": "eduardo-de-bastiani",
+      "repo": "slideshow-skill",
+      "description": "Agent skill for building standalone, anti-slop HTML slide decks with bespoke layouts, native clicker support, and zero framework bloat",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/eduardo-de-bastiani/slideshow-skill#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -30298,6 +30330,21 @@
       ]
     },
     {
+      "name": "Tanqory MCP",
+      "url": "https://github.com/tanqory/mcp-connectors",
+      "owner": "tanqory",
+      "repo": "mcp-connectors",
+      "description": "Connect to one Tanqory store to manage products and orders, or use Tanqory Partners to review themes and development stores",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/tanqory/mcp-connectors#readme",
+      "commercial_candidate": false,
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Tapetide",
       "url": "https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp",
       "owner": "Tapetide-hq",
@@ -32137,6 +32184,20 @@
       ]
     },
     {
+      "name": "dsh-synthidx",
+      "url": "https://github.com/synthidx/dsh-synthidx",
+      "owner": "synthidx",
+      "repo": "dsh-synthidx",
+      "description": "DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-ui-usage-billing",
       "url": "https://github.com/kenz1117/dsh-ui-usage-billing",
       "owner": "kenz1117",
@@ -32897,35 +32958,6 @@
       "commercial_candidate": false,
       "ecosystems": [
         "opencode"
-      ]
-    },
-    {
-      "name": "Tanqory MCP",
-      "url": "https://github.com/tanqory/mcp-connectors",
-      "owner": "tanqory",
-      "repo": "mcp-connectors",
-      "description": "Connect to one Tanqory store to manage products and orders, or use Tanqory Partners to review themes and development stores",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/tanqory/mcp-connectors#readme",
-      "commercial_candidate": false,
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ]
-    },
-    {
-      "name": "dsh-synthidx",
-      "url": "https://github.com/synthidx/dsh-synthidx",
-      "owner": "synthidx",
-      "repo": "dsh-synthidx",
-      "description": "DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP",
-      "category": "DeepSeek Harness Plugins",
-      "source": "awesome-ai-plugins",
-      "platform": "deepseek-harness",
-      "commercial_candidate": false,
-      "ecosystems": [
-        "deepseek-harness"
       ]
     }
   ]
