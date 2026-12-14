@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -10901,6 +10901,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Holosol Skills",
+      "displayName": "Holosol Skills",
+      "description": "Four Agent Skills (`holosol-superrpc`, `ftl-composer-x402`, `holosol-pulse-sse`, `torosol-arena-ev`) plus Dify, n8n, and OpenClaw MCP configs for Solana and 13 EVM chains over zero-key Streamable HTTP MCP and x402 v2",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "staccDOTsol",
+      "repo": "holosol-skills",
+      "url": "https://github.com/staccDOTsol/holosol-skills",
+      "installation_url": "https://github.com/staccDOTsol/holosol-skills#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "HoneyVid",
       "displayName": "HoneyVid",
       "description": "Agent skills for Claude Code, Codex and other SKILL.md agents that make AI videos and images with HoneyVid through its remote MCP server or `npx honeyvid` CLI: trending video templates, Kling, Veo and Seedance generation, credit quotes and spend caps",
@@ -12067,6 +12083,22 @@
       "url": "https://github.com/keenthemes/reui",
       "installation_url": "https://github.com/keenthemes/reui#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "Revyl",
+      "displayName": "Revyl",
+      "description": "Agent Skills and a hosted MCP server that let a coding agent run and check an app on cloud iOS simulators, Android emulators, browsers and macOS computers, with screenshots as evidence",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "RevylAI",
+      "repo": "revyl-cli",
+      "url": "https://github.com/RevylAI/revyl-cli",
+      "installation_url": "https://github.com/RevylAI/revyl-cli#readme",
+      "commercial_candidate": true
     },
     {
       "name": "Routine Cleanup",
@@ -18901,6 +18933,22 @@
       "repo": "open-plan-annotator",
       "url": "https://github.com/ndom91/open-plan-annotator",
       "install_url": "https://raw.githubusercontent.com/ndom91/open-plan-annotator/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "openbrowser-ai",
+      "displayName": "openbrowser-ai",
+      "description": "MCP server and multi-runtime plugin bundle that lets coding agents write Python against a persistent browser session, with reusable skills for scraping paginated data, filling forms, and end-to-end testing",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "billy-enrizky",
+      "repo": "openbrowser-ai",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "install_url": "https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/HEAD/plugin/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -32816,6 +32864,18 @@
       "commercial_candidate": false
     },
     {
+      "name": "Webin Studio x402 Intelligence MCP Gateway",
+      "displayName": "Webin Studio x402 Intelligence MCP Gateway",
+      "description": "Hosted Streamable HTTP MCP gateway for dependency risk lookups, AI guardrails, web extraction, and market data, with free previews and optional x402 per-call payments",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "owner": "webinstudio-plugins",
+      "repo": "webin-x402-mcp-gateway",
+      "url": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway",
+      "installation_url": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "wechat-use",
       "displayName": "wechat-use",
       "description": "Turns WeChat on macOS into a local API for agents and bots, with history and full-text search, contacts and groups, background sending without a UI flash, real-time listening, an HTTP bridge and a Wechaty gateway, plus experimental Windows x64 support",
@@ -33343,6 +33403,22 @@
       "repo": "CloudBase-AI-Toolkit",
       "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit",
       "install_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-AI-Toolkit/HEAD/kimi.plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Evidence Review",
+      "displayName": "Evidence Review",
+      "description": "Check how missing evaluation cases affect the reported pass rate using a read-only MCP tool in Kimi Code",
+      "category": "Kimi Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "kimi",
+      "ecosystems": [
+        "kimi"
+      ],
+      "owner": "hermes-labs-ai",
+      "repo": ".github",
+      "url": "https://github.com/hermes-labs-ai/.github",
+      "install_url": "https://raw.githubusercontent.com/hermes-labs-ai/.github/HEAD/kimi.plugin.json",
       "commercial_candidate": false
     },
     {

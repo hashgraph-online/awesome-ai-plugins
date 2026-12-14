@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-13",
-  "total": 2230,
+  "last_updated": "2026-12-14",
+  "total": 2235,
   "platforms": [
     "codex",
     "grok",
@@ -10250,6 +10250,21 @@
       ]
     },
     {
+      "name": "Holosol Skills",
+      "url": "https://github.com/staccDOTsol/holosol-skills",
+      "owner": "staccDOTsol",
+      "repo": "holosol-skills",
+      "description": "Four Agent Skills (`holosol-superrpc`, `ftl-composer-x402`, `holosol-pulse-sse`, `torosol-arena-ev`) plus Dify, n8n, and OpenClaw MCP configs for Solana and 13 EVM chains over zero-key Streamable HTTP MCP and x402 v2",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/staccDOTsol/holosol-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "HoneyVid",
       "url": "https://github.com/HoneyVid/skills",
       "owner": "HoneyVid",
@@ -11340,6 +11355,21 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/keenthemes/reui#readme",
       "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Revyl",
+      "url": "https://github.com/RevylAI/revyl-cli",
+      "owner": "RevylAI",
+      "repo": "revyl-cli",
+      "description": "Agent Skills and a hosted MCP server that let a coding agent run and check an app on cloud iOS simulators, Android emulators, browsers and macOS computers, with screenshots as evidence",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/RevylAI/revyl-cli#readme",
+      "commercial_candidate": true,
       "ecosystems": [
         "agent-skills"
       ]
@@ -17723,6 +17753,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/ndom91/open-plan-annotator/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "openbrowser-ai",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "owner": "billy-enrizky",
+      "repo": "openbrowser-ai",
+      "description": "MCP server and multi-runtime plugin bundle that lets coding agents write Python against a persistent browser session, with reusable skills for scraping paginated data, filling forms, and end-to-end testing",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/HEAD/plugin/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -30734,6 +30779,17 @@
       ]
     },
     {
+      "name": "Webin Studio x402 Intelligence MCP Gateway",
+      "url": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway",
+      "owner": "webinstudio-plugins",
+      "repo": "webin-x402-mcp-gateway",
+      "description": "Hosted Streamable HTTP MCP gateway for dependency risk lookups, AI guardrails, web extraction, and market data, with free previews and optional x402 per-call payments",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "wechat-use",
       "url": "https://github.com/leeguooooo/wechat-use",
       "owner": "leeguooooo",
@@ -31224,6 +31280,21 @@
       "source": "awesome-ai-plugins",
       "platform": "kimi",
       "install_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-AI-Toolkit/HEAD/kimi.plugin.json",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "kimi"
+      ]
+    },
+    {
+      "name": "Evidence Review",
+      "url": "https://github.com/hermes-labs-ai/.github",
+      "owner": "hermes-labs-ai",
+      "repo": ".github",
+      "description": "Check how missing evaluation cases affect the reported pass rate using a read-only MCP tool in Kimi Code",
+      "category": "Kimi Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "kimi",
+      "install_url": "https://raw.githubusercontent.com/hermes-labs-ai/.github/HEAD/kimi.plugin.json",
       "commercial_candidate": false,
       "ecosystems": [
         "kimi"
