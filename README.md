@@ -911,6 +911,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [pi-codex-web-search](https://github.com/devinat1/pi-codex-web-search) - A Pi extension that searches the web through the authenticated Codex CLI.
 - [pi-compact-tree](https://github.com/GhabiX/pi-compact-tree) - Pi coding agent TUI extension that folds tool calls into one-line summaries and thinking into titles with a borderless input and companion themes.
 - [pi-spinejit](https://github.com/GhabiX/spine-plugin) - Pi coding agent extension for persistent subtask-tree context compilation (@spinejit/pi-spinejit), folding completed subtasks into submitted memories while preserving prefix cache hits.
+- [pi-subagentura](https://github.com/lmn451/pi-subagentura) - Pi extension adding reusable multi-agent workflows and attachable child Pi sessions for supervised delegation.
 - [pi-timeout-policy](https://github.com/GhabiX/pi-timeout-policy) - Pi coding agent extension enforcing a unified 60s default and 2h cap foreground timeout policy across bash, grep, and find.
 - [piia-engram](https://github.com/Patdolitse/piia-engram) - Local-first personal AI identity and memory layer that shares user-owned preferences, lessons, decisions, playbooks, and project context across MCP-compatible coding tools.
 - [Pika](https://github.com/ayushjainr/pikamux) - Enables Codex, Claude Code, and OpenCode agents to discover peers with relevant experience and consult them through private side conversations while their original work continues.
