@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-15",
-  "total": 2272,
+  "total": 2285,
   "platforms": [
     "codex",
     "grok",
@@ -1004,6 +1004,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/songyb111-gachon/codex-auto-resume-windows/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Codex Claude Orchestrator",
+      "url": "https://github.com/coredo-eu/codex-claude-orchestrator",
+      "owner": "coredo-eu",
+      "repo": "codex-claude-orchestrator",
+      "description": "Delegates one bounded local coding task from Codex to a persistent Claude Code worker, then returns the changes and evidence to Codex for verification, with one edit owner per worktree.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/coredo-eu/codex-claude-orchestrator/HEAD/plugins/codex-claude-orchestrator/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -9339,6 +9354,21 @@
       ]
     },
     {
+      "name": "AgentDeck",
+      "url": "https://github.com/mantou132/AgentDeck",
+      "owner": "mantou132",
+      "repo": "AgentDeck",
+      "description": "Open-source, end-to-end encrypted iOS and Android mobile client and Agent Skills collection (charts, maps, interactive widgets, previews, screen mirror, calendar events, and scheduled tasks) for Claude Code, Codex, DeepSeek Harness, and ACP agents",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/mantou132/AgentDeck#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Agentrail Skills",
       "url": "https://github.com/agentrail-co/agentrail-skills",
       "owner": "agentrail-co",
@@ -9954,6 +9984,21 @@
       ]
     },
     {
+      "name": "daily-100-fund",
+      "url": "https://github.com/cp3hxc/daily-100-fund",
+      "owner": "cp3hxc",
+      "repo": "daily-100-fund",
+      "description": "Zero-dependency Python 3.9+ Agent Skill (`SKILL.md`) and CLI for rule-based mutual fund DCA backtesting, 60-day MA / valuation radar, and a static 8-card dashboard; runs out of the box in dry-run mode with no API key required and requires explicit opt-in for any live broker adapter",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/cp3hxc/daily-100-fund#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "DataLens Scrape",
       "url": "https://github.com/weird94/datalens-scrape-skill",
       "owner": "weird94",
@@ -10504,6 +10549,21 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/georgesmomo/idea-to-motion#readme",
       "commercial_candidate": true,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "igotchu",
+      "url": "https://github.com/abhijeeth12/igotchu",
+      "owner": "abhijeeth12",
+      "repo": "igotchu",
+      "description": "MIT-licensed production-readiness auditor and evidence-gated Agent Skill for Claude Code, Cursor, Codex, Devin, and Windsurf",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/abhijeeth12/igotchu#readme",
+      "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
       ]
@@ -13676,11 +13736,7 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/connabyss/bite#readme",
-      "commercial_candidate": false,
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ]
+      "commercial_candidate": false
     },
     {
       "name": "Blazium Games Skills",
@@ -14390,6 +14446,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "CloneParity",
+      "url": "https://github.com/DamsLeMaso/CloneParity",
+      "owner": "DamsLeMaso",
+      "repo": "CloneParity",
+      "description": "MCP server: reruns tests in fresh checkouts and names the uncommitted files and env vars they need",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/DamsLeMaso/CloneParity#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -16814,12 +16885,8 @@
       "description": "Claude Code plugin, agent skill and npm CLI that give coding agents placeholder API keys swapped for real ones in a local proxy, find and remove keys already leaked into agent files, and install Claude Code hooks that block literal keys in tool calls",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "commercial_candidate": false,
-      "install_url": "https://raw.githubusercontent.com/yashgupta-11/keyless-agent/HEAD/plugins/keyless-agent/.claude-plugin/plugin.json",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ]
+      "installation_url": "https://github.com/yashgupta-11/keyless-agent#readme",
+      "commercial_candidate": false
     },
     {
       "name": "kgai",
@@ -21754,6 +21821,21 @@
       ]
     },
     {
+      "name": "Autotouch AI",
+      "url": "https://github.com/Autotouch-AI/autotouch-mcp",
+      "owner": "Autotouch-AI",
+      "repo": "autotouch-mcp",
+      "description": "MCP server: connect Claude Code, Cursor, Codex, and other MCP clients to Autotouch AI over Streamable HTTP with OAuth 2.1 to search B2B leads, look up companies, and manage outbound sales engagement",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/Autotouch-AI/autotouch-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "axiocairn-mcp",
       "url": "https://github.com/cplj/axiocairn-mcp",
       "owner": "cplj",
@@ -22260,6 +22342,21 @@
       ]
     },
     {
+      "name": "CentralBrain",
+      "url": "https://github.com/mahtab712270/CentralBrain",
+      "owner": "mahtab712270",
+      "repo": "CentralBrain",
+      "description": "MCP server: self-hosted company brain for people and coding agents, with human-reviewed memories, cited answers or an explicit \"I don't know\", Postgres/pgvector hybrid search, and local embeddings",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/mahtab712270/CentralBrain#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "CerebrixOS MCP servers",
       "url": "https://github.com/cerebrixos-org/brand-mcp-servers",
       "owner": "cerebrixos-org",
@@ -22671,6 +22768,21 @@
       "platform": "mcp",
       "installation_url": "https://github.com/controlplane-com/ai-plugin#readme",
       "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "CoopRank Game Server Benchmarks",
+      "url": "https://github.com/YANW-RGB/game-server-ram-benchmarks",
+      "owner": "YANW-RGB",
+      "repo": "game-server-ram-benchmarks",
+      "description": "MCP server: remote, read-only Streamable HTTP server (`https://cooprank.com/api/mcp`, no auth) providing Docker-tested RAM sizing formulas, verified TCP/UDP firewall ports, live pricing, and 133 setup guides for 72 multiplayer co-op game servers",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/YANW-RGB/game-server-ram-benchmarks#readme",
+      "commercial_candidate": true,
       "ecosystems": [
         "mcp"
       ]
@@ -23185,6 +23297,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "Enhanciar",
+      "url": "https://github.com/enhanciar/enhanciar-mcp",
+      "owner": "enhanciar",
+      "repo": "enhanciar-mcp",
+      "description": "MCP server: ask your team's Slack, Gmail, Google Drive, Notion, Jira, Linear, GitHub and Zendesk over hosted Streamable HTTP and get answers with a link to each source, plus draft replies and tickets that wait for a person to approve; paid service, API key required",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/enhanciar/enhanciar-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -28626,6 +28753,21 @@
       ]
     },
     {
+      "name": "OneFeedAPI",
+      "url": "https://github.com/onefeedapi/onefeedapi-mcp",
+      "owner": "onefeedapi",
+      "repo": "onefeedapi-mcp",
+      "description": "MCP server: browse pricing without a key and search public posts and comments on Xiaohongshu, Douyin, WeChat and X with a metered API key",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/onefeedapi/onefeedapi-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "OP3 MCP",
       "url": "https://github.com/conorbronsdon/op3-mcp",
       "owner": "conorbronsdon",
@@ -30145,6 +30287,21 @@
       ]
     },
     {
+      "name": "SignalGrid",
+      "url": "https://github.com/ErikBahena/signalgrid-mcp",
+      "owner": "ErikBahena",
+      "repo": "signalgrid-mcp",
+      "description": "MCP server: keyless Streamable HTTP server for 360\u00b0 B2B account dossiers, live DNS TXT/SPF/MX internal SaaS & AI stack detection (130+ vendors), 7-ATS hiring signals across 938+ boards, LLM Markdown/AEO audits, and bulk email deliverability",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/ErikBahena/signalgrid-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "site-spec",
       "url": "https://github.com/ariaxhan/site-spec",
       "owner": "ariaxhan",
@@ -30827,6 +30984,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "Tripsy",
+      "url": "https://github.com/tripsyapp/cli",
+      "owner": "tripsyapp",
+      "repo": "cli",
+      "description": "MCP server: manage Tripsy itineraries, lodging, transportation, activities, expenses, and documents through typed tools, with a companion CLI",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/tripsyapp/cli#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -32182,6 +32354,20 @@
       "owner": "qianxi-00",
       "repo": "dsh-paper-workbench",
       "description": "Zero-dependency DSH paper workbench: millisecond PDF bilingual reader, 1\u2013100 concurrent translation, 120k adaptive explainer, rule+AI auto-classification, global dark theme, custom prompts, multi-source academic search (arXiv/OpenAlex/Crossref/PubMed/CNKI), bilingual PDF & Obsidian sync. Install with `dsh plugin --profile web add dsh-paper-workbench`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-plugin-agentdeck",
+      "url": "https://github.com/mantou132/dsh-plugin-agentdeck",
+      "owner": "mantou132",
+      "repo": "dsh-plugin-agentdeck",
+      "description": "Zero-config mobile remote control plugin for DeepSeek Harness that auto-installs ACP and `agentdeckd` with autostart and shows a pairing QR code and keep-awake controls in Settings; install with `dsh plugin --profile web add dsh-plugin-agentdeck`",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
