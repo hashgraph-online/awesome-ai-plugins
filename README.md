@@ -911,6 +911,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [OpenSea Skills](https://github.com/ProjectOpenSea/opensea-skill) - Five Agent Skills for OpenSea data, Seaport trading, ERC20 swaps, wallet signing, and ERC-8257 tool development.
 - [opus-ollama](https://github.com/rsreeju/opus-ollama) - Claude Code skill where Opus plans and a tool-less Ollama model (local or cloud) writes the code through a path-allowlisted script.
 - [Orbi](https://github.com/orbi-build/orbi) - Plugin and agent skills for Claude Code, Codex, Cursor, GitHub Copilot and Pi that draft GitHub Issues with testable acceptance criteria and, in repositories that run the open-source Orbi agent, hand them off to be implemented, tested, reviewed by a separate AI session and merged.
+- [OrchestKit](https://github.com/yonatangross/orchestkit) - Claude Code plugin with 35 skills, 30 agents and hooks that add quality gates: tests before commits, review and verify workflows, and security guards on shell commands.
 - [Orchestrate Task Force](https://github.com/alexpsz/orchestrate-task-force) - Task orchestration skill for Codex Desktop, Claude Code, and Google Antigravity, with visible task ownership, scoped parallel work, and integrated review.
 - [orchflows](https://github.com/DanMcInerney/orchflows) - Use 2 simple skills to build complex, composable workflows for task-specific jobs.
 - [Orka](https://github.com/ugorur/orka) - Orchestrates headless coding-agent CLIs (Codex, Grok, Claude Code, Cursor, Gemini, OpenCode, Copilot) as a team in isolated git worktrees, with cross-model review, QA and a scored run ledger.
@@ -2351,15 +2352,4 @@ The badge checks your repo for HOL Guard adoption (config files, CI workflows, d
 
 ## Plugin Quality
 
-If you received a scanner report on your repo, check the [Scanner Guide](SCANNER_GUIDE.md) for setup instructions, common fixes, and CI setup.
-
-## Contributing
-
-Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
-
-To add a plugin:
-
-1. Fork this repo and add a line per plugin (or one whole-marketplace entry; see [CONTRIBUTING.md](CONTRIBUTING.md#claude-code-submissions)) to the appropriate section in `README.md` (alphabetical order)
-2. Submit a PR with the plugin repo URL. Scanner CI in the source repository is optional for listing and recommended for security.
-
-**You do not need to copy plugin files into this repo.** A generator fetches your bundle from your source repo and regenerates catalog files automatically.
+If you received a scanne
