@@ -1756,6 +1756,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - MCP server: record and replay coding-agent runs, exposing recorded traces for offline inspection.
 - [OrgX](https://github.com/useorgx/orgx-codex-plugin) - MCP access and initiative-aware skills for organizational workflows.
 - [orionbelt-analytics](https://github.com/ralforion/orionbelt-analytics) - MCP server: analyzes database schemas, generates RDF/OWL ontologies with SQL mappings, and validates Text-to-SQL with fan-trap detection.
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first TypeScript CLI, MCP server, and skill pack for coding agents to compose, edit, generate, and assemble video from editable `plan.json` timelines.
 - [OutlierKit](https://github.com/adchat/outlierkit-mcp) - MCP server: YouTube research for AI assistants, with read-only tools for outlier videos, channels, transcripts, comments and keyword volumes.
 - [Overleaf LaTeX](https://github.com/MarcoDotIO/overleaf-latex) - Local MCP/Codex plugin for creating and editing Overleaf projects.
 - [Oxidized MCP Server](https://github.com/mhajder/oxidized-mcp) - MCP server for searching, comparing and backing up network device configurations stored in Oxidized.
