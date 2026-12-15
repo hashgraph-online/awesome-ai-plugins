@@ -1132,6 +1132,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 
 ### Tools & Integrations
 
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - MCP server: Fast open-source Rust MCP server and Chrome extension giving AI agents background control of your real signed-in Chrome browser, native desktop apps, persistent PTYs, and filesystem without stealing your mouse.
 - [10ML Perfume Finder](https://github.com/10ml-com/perfume-finder-mcp) - MCP server: the 10ML Fragrance Index for AI assistants, with perfume notes, accords, families, similar scents and expert guides; free, no API key.
 - [3D Printer Bridge](https://github.com/dreamsandschemes/claude-printer-bridge) - Claude Code plugin and Claude Desktop extension that checks on and safely controls 3D printers on your local network (Klipper/Moonraker, OctoPrint, PrusaLink, Duet, Bambu Lab LAN, stock Creality K1), with camera snapshots and confirmation before anything heats or moves.
 - [5dive](https://github.com/5dive-ai/5dive) - Self-hosted AI team: Claude Code, Codex and other CLI agents run as services on your own Linux server, share tasks and check each other's work. <!-- platform: standalone -->
