@@ -533,22 +533,6 @@
       "commercial_candidate": false
     },
     {
-      "name": "assay",
-      "displayName": "assay",
-      "description": "Opens a web page you changed, drives every control on it, and reports what it did and what happened in one line, clean or broken.",
-      "category": "Development & Workflow",
-      "source": "awesome-ai-plugins",
-      "platform": "codex",
-      "ecosystems": [
-        "codex"
-      ],
-      "owner": "awss1i",
-      "repo": "assay",
-      "url": "https://github.com/awss1i/assay",
-      "install_url": "https://raw.githubusercontent.com/awss1i/assay/HEAD/plugins/assay/.codex-plugin/plugin.json",
-      "commercial_candidate": false
-    },
-    {
       "name": "AtomLane",
       "displayName": "AtomLane",
       "description": "Parallelizes only work proven safe by compiling resource-aware atomic plans for builds, tests, Make/Compose workflows, and long-running jobs with live progress and measured savings.",
@@ -2334,6 +2318,22 @@
       "repo": "llm-transpile",
       "url": "https://github.com/epicsagas/llm-transpile",
       "install_url": "https://raw.githubusercontent.com/epicsagas/llm-transpile/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Look First",
+      "displayName": "Look First",
+      "description": "Working habits as a skill that shows a short brief before costly work, never invents facts and tags which claims were checked.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "Moaz-Khur",
+      "repo": "look-first",
+      "url": "https://github.com/Moaz-Khur/look-first",
+      "install_url": "https://raw.githubusercontent.com/Moaz-Khur/look-first/HEAD/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -10153,6 +10153,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Archify",
+      "displayName": "Archify",
+      "description": "Open-source Agent Skills (`archify` and `archify-pr`, [archify.si](https://archify.si)) for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, and Devin that turn ideas, plans, Mermaid drafts, or repositories into browser-checked offline interactive HTML diagrams (10 types), four-style one-page explainers, local zero-token static Architecture Diagnosis, and PR change diagrams",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "tt-a1i",
+      "repo": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "installation_url": "https://github.com/tt-a1i/archify#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "ART Prompt Framework",
       "displayName": "ART Prompt Framework",
       "description": "Agent skill that turns rough requests into structured, context-rich prompts using the Act As, Request, and Terms framework",
@@ -10695,6 +10711,22 @@
       "url": "https://github.com/heydeacon/skills",
       "installation_url": "https://github.com/heydeacon/skills#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "DealPortrait Sales Skills",
+      "displayName": "DealPortrait Sales Skills",
+      "description": "Four MIT Agent Skills (`b2b-sales-proposal`, `agency-retainer-pitch`, `audit-to-offer`, `saas-roi-business-case`) that generate grounded B2B sales proposals, ROI models, and scope options standalone or publish live interactive Buyer Rooms via DealPortrait MCP",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "dealportrait",
+      "repo": "skills",
+      "url": "https://github.com/dealportrait/skills",
+      "installation_url": "https://github.com/dealportrait/skills#readme",
+      "commercial_candidate": true
     },
     {
       "name": "Design Master",
@@ -11462,6 +11494,22 @@
       "repo": "lagune",
       "url": "https://github.com/wellwelwel/lagune",
       "installation_url": "https://github.com/wellwelwel/lagune#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "LaRuche",
+      "displayName": "LaRuche",
+      "description": "Self-hosted Rust AI agent with local model support, cognitive memory, computer and browser control, skills, and MCP client and server",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "infinition",
+      "repo": "LaRuche",
+      "url": "https://github.com/infinition/LaRuche",
+      "installation_url": "https://github.com/infinition/LaRuche#readme",
       "commercial_candidate": false
     },
     {
@@ -14302,14 +14350,10 @@
       "description": "Deterministic QA skill and plugin that drives a generated web page in a real browser and reports what broke, across fifteen coding harnesses",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ],
       "owner": "awss1i",
       "repo": "assay",
       "url": "https://github.com/awss1i/assay",
-      "install_url": "https://raw.githubusercontent.com/awss1i/assay/HEAD/plugins/assay/.claude-plugin/plugin.json",
+      "installation_url": "https://github.com/awss1i/assay#readme",
       "commercial_candidate": false
     },
     {
@@ -18981,6 +19025,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "ModJolt",
+      "displayName": "ModJolt",
+      "description": "Claude Code plugin that keeps a change to your own copy of an open-source app as a version-pinned mod, proven by checks that fail without the change and pass with it",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "modjolt",
+      "repo": "modjolt",
+      "url": "https://github.com/modjolt/modjolt",
+      "install_url": "https://raw.githubusercontent.com/modjolt/modjolt/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "ModStage",
       "displayName": "ModStage",
       "description": "Claude Code plugin that runs Codex, Grok, Muse, Antigravity, Kimi, Qwen Code and OpenCode as watched subagents in your session, with a shared per-folder board of file leases whose fence numbers are checked at the write for Codex and ACP agents",
@@ -20452,6 +20512,18 @@
       "repo": "rel-ai-mcp",
       "url": "https://github.com/Kyne0328/rel-ai-mcp",
       "installation_url": "https://github.com/Kyne0328/rel-ai-mcp#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Relay",
+      "displayName": "Relay",
+      "description": "Open-source workflow for coding agents that plans a feature once, then runs one task per session in its own worktree behind a test gate, each ending in a reviewable PR, for Claude Code, Codex, Gemini CLI, Cursor, Copilot and Antigravity",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "myk-d",
+      "repo": "relay",
+      "url": "https://github.com/myk-d/relay",
+      "installation_url": "https://github.com/myk-d/relay#readme",
       "commercial_candidate": false
     },
     {
@@ -24271,6 +24343,22 @@
       "repo": "Compartment",
       "url": "https://github.com/MaxFreedomPollard/Compartment",
       "installation_url": "https://github.com/MaxFreedomPollard/Compartment#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "computer-use-mini",
+      "displayName": "computer-use-mini",
+      "description": "MCP server: Fast open-source Rust MCP server and Chrome extension giving AI agents background control of your real signed-in Chrome browser, native desktop apps, persistent PTYs, and filesystem without stealing your mouse",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "joenayer",
+      "repo": "computer-use-mini",
+      "url": "https://github.com/joenayer/computer-use-mini",
+      "installation_url": "https://github.com/joenayer/computer-use-mini#readme",
       "commercial_candidate": false
     },
     {
@@ -30965,6 +31053,18 @@
       "commercial_candidate": false
     },
     {
+      "name": "OrkasVideoStudio",
+      "displayName": "OrkasVideoStudio",
+      "description": "Local-first TypeScript CLI, MCP server, and skill pack for coding agents to compose, edit, generate, and assemble video from editable `plan.json` timelines",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "owner": "Orkas-AI",
+      "repo": "Orkas-VideoStudio",
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "installation_url": "https://github.com/Orkas-AI/Orkas-VideoStudio#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "OutlierKit",
       "displayName": "OutlierKit",
       "description": "MCP server: YouTube research for AI assistants, with read-only tools for outlier videos, channels, transcripts, comments and keyword volumes",
@@ -34070,6 +34170,21 @@
       "commercial_candidate": true
     },
     {
+      "name": "PinchTab",
+      "displayName": "PinchTab",
+      "description": "Token-efficient browser control for Grok Build: a small Go binary drives Chrome over an HTTP API, exposed as a CLI skill plus MCP tools for navigate, snapshot, click, fill, and headed profiles",
+      "category": "Grok Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "grok",
+      "ecosystems": [
+        "grok"
+      ],
+      "owner": "pinchtab",
+      "repo": "pinchtab",
+      "url": "https://github.com/pinchtab/pinchtab",
+      "commercial_candidate": false
+    },
+    {
       "name": "ppl",
       "displayName": "ppl",
       "description": "Connects Grok to ppl, a personal CRM for humans with AI agents, through its hosted MCP server at https://withppl.com/mcp (OAuth) for contacts, notes, reminders and relationship memory; free beta at https://withppl.com/register",
@@ -34345,6 +34460,21 @@
       "owner": "LarryE135",
       "repo": "dsh-flash-presets",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-graph",
+      "displayName": "dsh-graph",
+      "description": "Organizes agent work into a goal kanban with lifecycle stages, acceptance criteria, context cards, a supervisor/worker execution model and HTTP-authenticated web board; install with `dsh plugin --profile <name> add dsh-graph`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "miuzel",
+      "repo": "dsh-graph",
+      "url": "https://github.com/miuzel/dsh-graph",
       "commercial_candidate": false
     },
     {
@@ -34705,6 +34835,21 @@
       "owner": "SSHOOTING",
       "repo": "dsh-plugin-token-budget",
       "url": "https://github.com/SSHOOTING/dsh-plugin-token-budget",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-plugins",
+      "displayName": "dsh-plugins",
+      "description": "A collection of independently installable DeepSeek Harness plugins covering git commits, session management, delegation, web search, and interface customization",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "klarkxy",
+      "repo": "dsh-plugins",
+      "url": "https://github.com/klarkxy/dsh-plugins",
       "commercial_candidate": false
     },
     {
