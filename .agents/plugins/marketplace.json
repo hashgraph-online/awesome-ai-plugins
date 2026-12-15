@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -2868,6 +2868,22 @@
       "repo": "ordewell-codex-plugin",
       "url": "https://github.com/ordewell/ordewell-codex-plugin",
       "install_url": "https://raw.githubusercontent.com/ordewell/ordewell-codex-plugin/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Pennies for your prompt",
+      "displayName": "Pennies for your prompt",
+      "description": "Shows what each Codex response cost at API prices, right under it.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "elMestre",
+      "repo": "pennies-for-your-prompt",
+      "url": "https://github.com/elMestre/pennies-for-your-prompt",
+      "install_url": "https://raw.githubusercontent.com/elMestre/pennies-for-your-prompt/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -9977,6 +9993,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Amazon Media",
+      "displayName": "Amazon Media",
+      "description": "Agent Skill for collecting available Amazon product images, variant images, and listing videos through AMZ Downloader MCP or a Python REST fallback with account credits",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "ecom-crawl",
+      "repo": "amzdownloader-agent-skills",
+      "url": "https://github.com/ecom-crawl/amzdownloader-agent-skills",
+      "installation_url": "https://github.com/ecom-crawl/amzdownloader-agent-skills#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "answer-me-with-html",
       "displayName": "answer-me-with-html",
       "description": "Agent skill for Claude Code, Codex, Cursor and OpenCode that answers complex questions as a single offline HTML page and can narrate them as explainer videos",
@@ -10103,6 +10135,22 @@
       "url": "https://github.com/YourAKShaw/art-prompt-framework",
       "installation_url": "https://github.com/YourAKShaw/art-prompt-framework#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "Atlas Cloud Skills",
+      "displayName": "Atlas Cloud Skills",
+      "description": "Agent Skills for Claude Code, Codex and Gemini CLI that generate images, videos and audio (Seedance, Kling, Wan, Seedream, Flux) and call OpenAI-compatible LLMs through one Atlas Cloud API key",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "AtlasCloudAI",
+      "repo": "atlas-cloud-skills",
+      "url": "https://github.com/AtlasCloudAI/atlas-cloud-skills",
+      "installation_url": "https://github.com/AtlasCloudAI/atlas-cloud-skills#readme",
+      "commercial_candidate": true
     },
     {
       "name": "Auto Poster AI",
@@ -12969,6 +13017,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "VulnPath-AI",
+      "displayName": "VulnPath-AI",
+      "description": "Offline Python scanner skill for AI/agent app code risks (secrets, shell patterns, path escape, and related issues). <!-- platform: agent-skills -->",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "zenithVeil",
+      "repo": "vulnpath-ai",
+      "url": "https://github.com/zenithVeil/vulnpath-ai",
+      "installation_url": "https://github.com/zenithVeil/vulnpath-ai#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "whatishipped",
       "displayName": "whatishipped",
       "description": "A Claude Code skill that recreates a mobile app's UI as it ships: every screen, state, component and journey of an iOS or Android app, drawn from its code and checked against the app's own screenshots",
@@ -13698,6 +13762,22 @@
       "repo": "ai-craftsman-superpowers",
       "url": "https://github.com/BULDEE/ai-craftsman-superpowers",
       "install_url": "https://raw.githubusercontent.com/BULDEE/ai-craftsman-superpowers/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "ai-debug-pins",
+      "displayName": "ai-debug-pins",
+      "description": "Click a spot on your dev page and type a note: Claude Code gets a picture with a ring where you clicked, your words, and the code they point at, with no browser extension or screen recording",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "TiagoJeronimo",
+      "repo": "ai-debug-pins",
+      "url": "https://github.com/TiagoJeronimo/ai-debug-pins",
+      "install_url": "https://raw.githubusercontent.com/TiagoJeronimo/ai-debug-pins/HEAD/plugin/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -17101,6 +17181,18 @@
       "commercial_candidate": false
     },
     {
+      "name": "herdr-insights",
+      "displayName": "herdr-insights",
+      "description": "Herdr dashboard mod that reads local coding-agent sessions to show token usage trends, model rankings, and a daily activity heatmap",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "GaganSD",
+      "repo": "coding-agent-toolkit",
+      "url": "https://github.com/GaganSD/coding-agent-toolkit",
+      "installation_url": "https://github.com/GaganSD/coding-agent-toolkit#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "herdr-nagne-custom",
       "displayName": "herdr-nagne-custom",
       "description": "herdr layout, mods and worker templates for supervising Claude Code, Codex, Grok and OpenRouter workers, with a live worker column, usage bars, read-only workers where each CLI enforces its own limit, and linking computers over Tailscale without ssh",
@@ -18246,6 +18338,22 @@
       "repo": "loom",
       "url": "https://github.com/ClickHouse/loom",
       "install_url": "https://raw.githubusercontent.com/ClickHouse/loom/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "loopscope",
+      "displayName": "loopscope",
+      "description": "Claude Code mod that adds a live pane beside the chat showing which tool Claude is calling, what each turn costs, what fills the context, which files changed and who decided each permission, and notifies you when it is stuck in a loop",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "kiycoh",
+      "repo": "loopscope",
+      "url": "https://github.com/kiycoh/loopscope",
+      "install_url": "https://raw.githubusercontent.com/kiycoh/loopscope/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -24214,6 +24322,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "CutVoke",
+      "displayName": "CutVoke",
+      "description": "MCP server: local-first desktop video editor (Windows, macOS, Linux) where Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects on the same multi-track timeline you finish by hand",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "frankShan001",
+      "repo": "CutVoke",
+      "url": "https://github.com/frankShan001/CutVoke",
+      "installation_url": "https://github.com/frankShan001/CutVoke#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Darkmoon",
       "displayName": "Darkmoon",
       "description": "Claude Code plugin and MCP server that drives a self-hosted Darkmoon Pro instance (autonomous AI pentest engine, GPL-3.0) to start a run against an authorized target, poll status, list campaigns and read findings; requires Darkmoon Pro and run_pentest is not read-only",
@@ -29725,6 +29849,34 @@
       "commercial_candidate": false
     },
     {
+      "name": "Mario Radar",
+      "displayName": "Mario Radar",
+      "description": "Claude Code plugin and MCP server that report the breaches and serious flaws affecting the services and packages a project depends on, so the agent can check and fix them",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "SimplibotAI",
+      "repo": "mario-plugin",
+      "url": "https://github.com/SimplibotAI/mario-plugin",
+      "install_url": "https://raw.githubusercontent.com/SimplibotAI/mario-plugin/HEAD/mario/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "markdy-com",
+      "displayName": "markdy-com",
+      "description": "MCP server that lets AI agents generate, validate, and auto-repair animated MarkdyScript architecture diagrams",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "owner": "HoangYell",
+      "repo": "markdy-com",
+      "url": "https://github.com/HoangYell/markdy-com",
+      "installation_url": "https://github.com/HoangYell/markdy-com#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Maskbolt",
       "displayName": "Maskbolt",
       "description": "Claude Code plugin for Maskbolt, Segment Anything (SAM) on the CPU as a local MCP server and skill that cuts objects out of images as transparent PNGs, finds and counts every object, and exports masks and SVG or JSON outlines, with no Python, no GPU and nothing uploaded (needs the maskbolt binary)",
@@ -32716,6 +32868,22 @@
       "url": "https://github.com/jarm-dev/travellog-mcp",
       "installation_url": "https://github.com/jarm-dev/travellog-mcp#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "TreatmentsWise MCP Server",
+      "displayName": "TreatmentsWise MCP Server",
+      "description": "MCP server: remote, read-only Streamable HTTP access to independent US telehealth provider reviews, pricing and cancellation terms",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "madrank8",
+      "repo": "treatmentswise-mcp",
+      "url": "https://github.com/madrank8/treatmentswise-mcp",
+      "installation_url": "https://github.com/madrank8/treatmentswise-mcp#readme",
+      "commercial_candidate": true
     },
     {
       "name": "Tresca",
