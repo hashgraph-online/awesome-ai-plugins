@@ -403,7 +403,6 @@ Individually installable Agent Skills collections, rather than one client-specif
 ### Development & Workflow
 
 <!-- pinned -->
-- [CloneParity](https://github.com/DamsLeMaso/CloneParity) - MCP server: reruns tests in fresh checkouts and names the uncommitted files and env vars they need.
 - [geml](https://github.com/geml-spec/geml) - An agent-native markup language featuring deterministic block-level editing and built-in validation to ensure documents never drift or break during AI operations.
 - [2718lab DevKit](https://github.com/2718labs/2718lab-devkit) - Codex-first local MCP server and skill bundle for deterministic project intelligence, durable workflow orchestration, and reusable engineering tools.
 - [A Team](https://github.com/RBraga01/a-team) - Universal multi-agent infrastructure with 25 specialist agents, 16 enforced workflow skills, and a lead orchestrator for Claude Code, Codex CLI, Cursor, and OpenCode.
@@ -569,6 +568,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Clean Room](https://github.com/whit3rabbit/clean-room-skill) - Spec-first clean-room workflow for authorized source analysis, behavioral specs, role separation, and verification without replacement code.
 - [Click](https://github.com/grapefruit0205/click) - Record revision-aware evidence for normal Codex work and optionally bind higher-risk execution to one human-readable approval contract.
 - [Cloakroom](https://github.com/shanjeevrajendran/cloakroom-plugin) - Claude Code plugin that masks secrets and personal data on your machine before the model sees them, and puts the real values back in the files Claude writes.
+- [CloneParity](https://github.com/DamsLeMaso/CloneParity) - MCP server: reruns tests in fresh checkouts and names the uncommitted files and env vars they need.
 - [Cloud Alter Ego](https://github.com/SebastiaanBoon/cloud-alter-ego) - MCP server: Remote connector that gives every AI chat your rules, profile and journals as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps.
 - [Cloudish](https://github.com/cloudishai/skills) - Deploy a Dockerfile, source folder, or container image to Cloudish from Claude Code or Codex and report the live URL, with persistent volumes and an agent-created, credit-capped API key.
 - [Cluadex](https://github.com/leepokai/cluadex) - Lightweight take on LCU for Claude Code only: a macOS plugin that lets Claude use Codex's computer-use runtime from the installed ChatGPT app, with a Liquid Glass approval panel that asks before the agent touches each app.
