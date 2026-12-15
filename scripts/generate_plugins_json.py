@@ -276,6 +276,96 @@ def sort_plugins(plugins: list[dict]) -> list[dict]:
     ]
 
 
+GITHUB_HOST_SUFFIXES = (
+    ".github.com",
+    ".githubusercontent.com",
+    ".github.io",
+)
+LOCAL_HOSTS = {"localhost", "127.0.0.1", "::1"}
+NON_COMMERCIAL_REFERENCE_HOSTS = (
+    "npmjs.com",
+    "pypi.org",
+    "crates.io",
+    "docs.rs",
+    "arxiv.org",
+    "wikipedia.org",
+    "ietf.org",
+    "w3.org",
+    "schema.org",
+    "json-schema.org",
+    "opensource.org",
+    "spdx.org",
+    "modelcontextprotocol.io",
+)
+DESCRIPTION_URL_RE = re.compile(r"https?://[^\s<>()\"'`\]]+", re.IGNORECASE)
+COMMERCIAL_CUE_RE = re.compile(
+    r"\b(?:"
+    r"saas|commercial|enterprise|freemium|pricing|billing|invoicing|subscription|"
+    r"license\s+key|api\s+key|oauth\s*2(?:\.\d+)?|"
+    r"(?:hosted|remote|managed|cloud)\s+(?:mcp|server|streamable\s+http|sse|platform|service|api|analytics|backend|workspace|console|dashboard)|"
+    r"streamable\s+http\s+server|remote\s+streamable\s+http|"
+    r"(?:paid|pro|team|business)\s+(?:plan|tier|workspace|account|subscription)|"
+    r"(?:workspace|tenant|organization)\s+(?:api\s+key|policies|policy)|"
+    r"crm|erp|ad\s+platform|advertising\s+platform|payment\s+gateway"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def _host_matches_domain(host: str, domain: str) -> bool:
+    return host == domain or host.endswith(f".{domain}")
+
+
+def normalize_non_github_homepage(raw: object) -> str | None:
+    """Return a clean http(s) URL when `raw` points outside GitHub, else None."""
+    if not isinstance(raw, str):
+        return None
+    candidate = raw.strip().rstrip(".,;:!?")
+    if not candidate:
+        return None
+    parsed = urllib.parse.urlsplit(candidate)
+    if parsed.scheme.lower() not in {"http", "https"}:
+        return None
+    host = (parsed.hostname or "").strip(".").lower()
+    if not host or host in LOCAL_HOSTS or host == "github.com":
+        return None
+    if any(host.endswith(suffix) for suffix in GITHUB_HOST_SUFFIXES):
+        return None
+    return candidate
+
+
+def is_commercial_candidate(entry: dict) -> bool:
+    """Deterministically classify whether a plugin entry looks commercial/hosted.
+
+    Uses only offline metadata already present in the README or catalog record:
+    an external non-GitHub homepage URL, an external non-reference product URL
+    in the description, or commercial/SaaS/hosted-MCP/API/platform/enterprise
+    cues in the name, description, or category.
+    """
+    if not isinstance(entry, dict):
+        return False
+
+    if normalize_non_github_homepage(entry.get("homepage")):
+        return True
+
+    description = entry.get("description")
+    if isinstance(description, str) and description:
+        for match in DESCRIPTION_URL_RE.findall(description):
+            external = normalize_non_github_homepage(match)
+            if not external:
+                continue
+            host = (urllib.parse.urlsplit(external).hostname or "").strip(".").lower()
+            if not any(_host_matches_domain(host, ref) for ref in NON_COMMERCIAL_REFERENCE_HOSTS):
+                return True
+
+    text = " ".join(
+        str(entry.get(field, "")).strip()
+        for field in ("name", "description", "category")
+        if entry.get(field)
+    )
+    return bool(text and COMMERCIAL_CUE_RE.search(text))
+
+
 def normalize_plugin(plugin: dict) -> dict:
     """Normalize upstream records for the multi-ecosystem registry feed."""
     entry = dict(plugin)
@@ -296,6 +386,14 @@ def normalize_plugin(plugin: dict) -> dict:
             entry["ecosystems"] = [entry["platform"]]
         else:
             entry.pop("ecosystems", None)
+
+    homepage = normalize_non_github_homepage(entry.get("homepage"))
+    if homepage:
+        entry["homepage"] = homepage
+    else:
+        entry.pop("homepage", None)
+
+    entry["commercial_candidate"] = is_commercial_candidate(entry)
 
     if normalize_repo_key(entry) == PINNED_PLUGIN_REPO:
         entry["featured"] = True
@@ -378,6 +476,16 @@ def marketplace_entry(plugin: dict) -> dict:
         value = str(plugin.get(key, "")).strip()
         if value:
             entry[key] = value
+
+    homepage = normalize_non_github_homepage(plugin.get("homepage"))
+    if homepage:
+        entry["homepage"] = homepage
+
+    entry["commercial_candidate"] = (
+        plugin["commercial_candidate"]
+        if isinstance(plugin.get("commercial_candidate"), bool)
+        else is_commercial_candidate(plugin)
+    )
 
     if plugin.get("featured") is True:
         entry["featured"] = True
@@ -487,6 +595,7 @@ def parse_plugins(readme_path: Path) -> list[dict]:
             pass
         else:
             plugin["installation_url"] = f"https://github.com/{owner}/{repo}#readme"
+        plugin["commercial_candidate"] = is_commercial_candidate(plugin)
         plugins.append(plugin)
 
     return sort_plugins(plugins)
