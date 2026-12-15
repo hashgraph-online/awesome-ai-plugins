@@ -2352,4 +2352,15 @@ The badge checks your repo for HOL Guard adoption (config files, CI workflows, d
 
 ## Plugin Quality
 
-If you received a scanne
+If you received a scanner report on your repo, check the [Scanner Guide](SCANNER_GUIDE.md) for setup instructions, common fixes, and CI setup.
+
+## Contributing
+
+Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
+
+To add a plugin:
+
+1. Fork this repo and add a line per plugin (or one whole-marketplace entry; see [CONTRIBUTING.md](CONTRIBUTING.md#claude-code-submissions)) to the appropriate section in `README.md` (alphabetical order)
+2. Submit a PR with the plugin repo URL. Scanner CI in the source repository is optional for listing and recommended for security.
+
+**You do not need to copy plugin files into this repo.** A generator fetches your bundle from your source repo and regenerates catalog files automatically.
