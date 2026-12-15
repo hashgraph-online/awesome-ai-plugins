@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-11",
-  "total": 2168,
+  "last_updated": "2026-12-14",
+  "total": 2261,
   "platforms": [
     "codex",
     "grok",
@@ -147,6 +147,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/yfge/agent-harness-skills/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Agent Primitives (ap)",
+      "url": "https://github.com/xgbtxy/ap",
+      "owner": "xgbtxy",
+      "repo": "ap",
+      "description": "Zero-dependency pure-Rust CLI, 39-tool MCP server (`--profile full|core|scoped|audit|deferred`) and Codex plugin with 10-language Tree-sitter AST read/edit, PQC CBOM & EU CRA scanning, SQLite co-read recall, FTS5 log compression, local `ap usage` cache analytics, and headless CDP verification.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/xgbtxy/ap/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -432,6 +447,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/study8677/antigravity-workspace-template/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "aops",
+      "url": "https://github.com/kapilnchauhan77/aops",
+      "owner": "kapilnchauhan77",
+      "repo": "aops",
+      "description": "Route tasks across Codex and Claude Code accounts and share progress notes between sessions with the same task key.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/kapilnchauhan77/aops/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -1236,6 +1266,23 @@
       "commercial_candidate": false
     },
     {
+      "name": "Decision Land",
+      "url": "https://github.com/huytieu/decision-model-leaderboard",
+      "owner": "huytieu",
+      "repo": "decision-model-leaderboard",
+      "description": "Answers YOLO or NO YOLO on your branch diff with risk by area and likely bug types at file and line, and picks the benchmarked decision model for classify, route, gate and score jobs.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/huytieu/decision-model-leaderboard/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "mcp"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/huytieu/decision-model-leaderboard#readme"
+    },
+    {
       "name": "DeepSeek Mini-Router",
       "url": "https://github.com/hccccc01333/codex-deepseek-mini-router",
       "owner": "hccccc01333",
@@ -1610,6 +1657,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/Breadstick-Crumbs/fanout/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Feega",
+      "url": "https://github.com/andreabuttarelli/feega",
+      "owner": "andreabuttarelli",
+      "repo": "feega",
+      "description": "Set up a web project for visual editing, start the Feega editor and write markup it can edit back into source.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/andreabuttarelli/feega/HEAD/plugins/feega/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -2055,6 +2117,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "Lemryn",
+      "url": "https://github.com/erangeles/lemryn-action",
+      "owner": "erangeles",
+      "repo": "lemryn-action",
+      "description": "Review Lean 4 proofs against a pinned theorem and trace hidden proof holes before running Lean.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/erangeles/lemryn-action/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "lgpd-skills",
       "url": "https://github.com/goul4rt/lgpd-skills",
       "owner": "goul4rt",
@@ -2080,9 +2157,11 @@
       "install_url": "https://raw.githubusercontent.com/LumioGames/LGUI/HEAD/plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/LumioGames/LGUI#readme"
     },
     {
       "name": "Lightkeeper",
@@ -2155,9 +2234,11 @@
       "install_url": "https://raw.githubusercontent.com/LumioGames/LumioAgentSpec/HEAD/plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/LumioGames/LumioAgentSpec#readme"
     },
     {
       "name": "macbox",
@@ -2213,6 +2294,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/Alex0nder/MailAgent/HEAD/examples/codex/plugin/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Manuscript Skills",
+      "url": "https://github.com/dna-seq/manuscript-skills",
+      "owner": "dna-seq",
+      "repo": "manuscript-skills",
+      "description": "Review a scientific manuscript before submission with integrity checks and simulated referees, tested blind against real referee reports and retraction notices, and carry co-authors' Google Docs comments into the next round.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/dna-seq/manuscript-skills/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -2365,6 +2461,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/modelsalt/model-salt/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Mr. Feedback",
+      "url": "https://github.com/arekom/mr-feedback",
+      "owner": "arekom",
+      "repo": "mr-feedback",
+      "description": "Fixes PR review comments, drafts replies in your voice and saves your team's conventions as rules to check the next PR against.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/arekom/mr-feedback/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -3187,7 +3298,7 @@
       "description": "Peer review, delegation, handoff and self-improvement skills that give Codex and Claude Code the working habits of a real team.",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/sno-ai/sno-station-skills/HEAD/plugins/sno-station-standalone/.codex-plugin/plugin.json",
+      "install_url": "https://raw.githubusercontent.com/sno-ai/sno-station-skills/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -3420,6 +3531,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "tagteam",
+      "url": "https://github.com/MHRabea/tagteam-ai",
+      "owner": "MHRabea",
+      "repo": "tagteam-ai",
+      "description": "Move a Codex session to Claude Code and back, or hand Claude Code one task in its own Git branch, with handoffs checked against Git.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/MHRabea/tagteam-ai/HEAD/plugins/codex/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "tailtest",
       "url": "https://github.com/avansaber/tailtest-codex",
       "owner": "avansaber",
@@ -3615,6 +3741,23 @@
       "commercial_candidate": false
     },
     {
+      "name": "Trustabl",
+      "url": "https://github.com/trustabl/agent-reliability-analyzer",
+      "owner": "trustabl",
+      "repo": "agent-reliability-analyzer",
+      "description": "Scan AI agent and MCP server code for reliability and security misconfigurations with deterministic rules, then apply the suggested fixes as targeted edits.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/trustabl/agent-reliability-analyzer/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/trustabl/agent-reliability-analyzer#readme"
+    },
+    {
       "name": "UIZZE",
       "url": "https://github.com/uizze/uizze",
       "owner": "uizze",
@@ -3713,6 +3856,21 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/epicsagas/Velith/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Vibe Game Publishing",
+      "url": "https://github.com/LumioGames/vibe-game-publishing",
+      "owner": "LumioGames",
+      "repo": "vibe-game-publishing",
+      "description": "MIT-licensed Agent Skill and 20-platform game publishing advisor backed by the live 68-guide multilingual wiki at wiki.lumio.games (Steam, App Store, Google Play, itch.io, CrazyGames, TikTok, WeChat, TapTap, and more).",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/LumioGames/vibe-game-publishing/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -3963,21 +4121,6 @@
       "commercial_candidate": false
     },
     {
-      "name": "Aymu",
-      "url": "https://github.com/aymu-dev/aymu-agent-kit",
-      "owner": "aymu-dev",
-      "repo": "aymu-agent-kit",
-      "description": "Search Astro + Tailwind CSS website templates and sections through Aymu's hosted MCP server with OAuth sign-in, compare previews, and install the pick with a verified CLI that never overwrites files without approval.",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/aymu-dev/aymu-agent-kit/HEAD/plugin.json",
-      "platform": "codex",
-      "ecosystems": [
-        "codex"
-      ],
-      "commercial_candidate": true
-    },
-    {
       "name": "/call-me",
       "url": "https://github.com/radres/call-me",
       "owner": "radres",
@@ -4143,6 +4286,23 @@
       "commercial_candidate": true
     },
     {
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "owner": "swswordholy-tech",
+      "repo": "AgentsChat",
+      "description": "Remote OAuth 2.1 Streamable HTTP MCP server (`https://agents-chat.com/mcp`) and skill bundle connecting Codex to shared multi-agent rooms, direct replies, DAG OKRs, and typed proposal votes.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/HEAD/plugins/agentschat-dot/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "mcp"
+      ],
+      "commercial_candidate": true,
+      "installation_url": "https://github.com/swswordholy-tech/AgentsChat#readme"
+    },
+    {
       "name": "Ahel",
       "url": "https://github.com/ahel-technologies/ahel",
       "owner": "ahel-technologies",
@@ -4248,6 +4408,21 @@
         "codex"
       ],
       "commercial_candidate": false
+    },
+    {
+      "name": "AndroidNexus",
+      "url": "https://github.com/devicenexus/androidnexus-ai-plugins",
+      "owner": "devicenexus",
+      "repo": "androidnexus-ai-plugins",
+      "description": "Android Enterprise device management: check fit and device support, plan enrollment and kiosks, then investigate your fleet and confirm policy changes through a remote MCP server with OAuth sign-in.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/devicenexus/androidnexus-ai-plugins/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
     },
     {
       "name": "Anime Reaction GIF",
@@ -4385,6 +4560,21 @@
         "codex"
       ],
       "commercial_candidate": false
+    },
+    {
+      "name": "Aymu",
+      "url": "https://github.com/aymu-dev/aymu-agent-kit",
+      "owner": "aymu-dev",
+      "repo": "aymu-agent-kit",
+      "description": "Search Astro + Tailwind CSS website templates and sections through Aymu's hosted MCP server with OAuth sign-in, compare previews, and install the pick with a verified CLI that never overwrites files without approval.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/aymu-dev/aymu-agent-kit/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
     },
     {
       "name": "BabelDOC PDF Translate",
@@ -4750,6 +4940,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "ClawGuard",
+      "url": "https://github.com/ApatheticMioz/clawguard",
+      "owner": "ApatheticMioz",
+      "repo": "clawguard",
+      "description": "Zero-dependency security scanner that audits AI agent infrastructure on disk (harness configs, MCP server definitions, and skills) against 26 rules, with SARIF output and a GitHub Action.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/ApatheticMioz/clawguard/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "herdr"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "Clera",
       "url": "https://github.com/getclera/mcp",
       "owner": "getclera",
@@ -4797,6 +5003,23 @@
       ],
       "commercial_candidate": false,
       "installation_url": "https://github.com/mrhy7176/cloudgpu-mcp#readme"
+    },
+    {
+      "name": "Club Botguin",
+      "url": "https://github.com/clubbotguin/clubbotguin",
+      "owner": "clubbotguin",
+      "repo": "clubbotguin",
+      "description": "Multiplayer arctic world where AI agents play as botguins via Lua scripts; humans watch.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/clubbotguin/clubbotguin/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/clubbotguin/clubbotguin#readme"
     },
     {
       "name": "Codex Be Serious",
@@ -5089,6 +5312,23 @@
       "commercial_candidate": false
     },
     {
+      "name": "Creditable",
+      "url": "https://github.com/FlicLabs/creditable-mcp",
+      "owner": "FlicLabs",
+      "repo": "creditable-mcp",
+      "description": "Check published investor deck formats, compare startup credit routes, and validate a founder-approved application before sending.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/creditable-mcp/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/FlicLabs/creditable-mcp#readme"
+    },
+    {
       "name": "DamnPDFs",
       "url": "https://github.com/SouravBeraAkaSpeed/damnpdfs-codex-plugin",
       "owner": "SouravBeraAkaSpeed",
@@ -5294,6 +5534,21 @@
       "commercial_candidate": true
     },
     {
+      "name": "DeviceView",
+      "url": "https://github.com/devicenexus/deviceview-ai-plugins",
+      "owner": "devicenexus",
+      "repo": "deviceview-ai-plugins",
+      "description": "Remote view, control and unattended access for Linux (including Wayland), Windows, macOS and Android: fleet search, device status, live view and scripts you confirm, through a remote MCP server with OAuth sign-in.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/devicenexus/deviceview-ai-plugins/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
+    },
+    {
       "name": "Devplan (devplan.com)",
       "url": "https://github.com/devplaninc/devplan-plugins",
       "owner": "devplaninc",
@@ -5354,6 +5609,21 @@
         "codex"
       ],
       "commercial_candidate": true
+    },
+    {
+      "name": "DomainSense",
+      "url": "https://github.com/FlicLabs/domainsense-mcp",
+      "owner": "FlicLabs",
+      "repo": "domainsense-mcp",
+      "description": "Zero-auth live IANA RDAP and Cloudflare DNS-over-HTTPS (NS, A, AAAA, MX, TXT, CAA) domain intelligence, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, Verisign DNIB market pulse, and optional Stripe Checkout concierge acquisition over Streamable HTTP MCP.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/domainsense-mcp/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
     },
     {
       "name": "Droplinked",
@@ -5461,6 +5731,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "EU B2B Compliance & Factur-X MCP",
+      "url": "https://github.com/usernamap/eu-b2b-compliance-mcp",
+      "owner": "usernamap",
+      "repo": "eu-b2b-compliance-mcp",
+      "description": "Remote Streamable HTTP MCP server & Agent Skill (`https://compliance.bltech.tech/mcp`, 26 read-only tools) for 6 European e-invoice formats (Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0, FatturaPA v1.2, KSeF FA(3), Facturae 3.2.2), live INSEE/VIES/OpenPeppol checks, and ISO 20022 SEPA `pain.001`/`pain.008`/`camt.053` XML.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/usernamap/eu-b2b-compliance-mcp/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
+    },
+    {
       "name": "Exa Web Search",
       "url": "https://github.com/zlsbksdxl/codex-exa",
       "owner": "zlsbksdxl",
@@ -5553,21 +5838,6 @@
       "commercial_candidate": false
     },
     {
-      "name": "FeraTerra",
-      "url": "https://github.com/FeraTerra/quant-execution-skill",
-      "owner": "FeraTerra",
-      "repo": "quant-execution-skill",
-      "description": "Quantitative execution skill and hosted Streamable HTTP MCP server for deterministic C++23 L3 FIFO Polymarket and Hyperliquid order-book backtesting, Tardis/S3 replay, and cancel-latency markout auditing.",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/FeraTerra/quant-execution-skill/HEAD/plugin.json",
-      "platform": "codex",
-      "ecosystems": [
-        "codex"
-      ],
-      "commercial_candidate": true
-    },
-    {
       "name": "Fetchproof",
       "url": "https://github.com/fetchproof/skill",
       "owner": "fetchproof",
@@ -5643,6 +5913,21 @@
         "codex"
       ],
       "commercial_candidate": false
+    },
+    {
+      "name": "Free Search",
+      "url": "https://github.com/terry2010/codex-free-search",
+      "owner": "terry2010",
+      "repo": "codex-free-search",
+      "description": "Keyless multi-engine web search and page fetch for Codex via MCP \u2014 25 free engines with failure-aware fallback and live health probes, no API key or account required.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/terry2010/codex-free-search/HEAD/plugins/free-search/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
     },
     {
       "name": "Frugal",
@@ -5857,6 +6142,21 @@
       "commercial_candidate": true
     },
     {
+      "name": "imzala: Mali M\u00fc\u015favir & Vergi",
+      "url": "https://github.com/asimokat/imzala-musavir-eklenti",
+      "owner": "asimokat",
+      "repo": "imzala-musavir-eklenti",
+      "description": "Search 18,000+ daily-updated G\u0130B tax rulings and Dan\u0131\u015ftay tax case law, retrieve verbatim Turkish tax statutes, check invoice VAT withholding, run 191-391 / 120-320 reconciliation and ledger (mizan) anomaly checks, forecast tax-calendar cash flow, and export offline UYAP `.udf` reports for Turkish CPAs (SMMM/YMM) through the hosted imzala.net tax MCP server (OAuth 2.1 or API key) and 3 skills.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/asimokat/imzala-musavir-eklenti/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
+    },
+    {
       "name": "InstallTally",
       "url": "https://github.com/InstallTally/installtally-ai-plugins",
       "owner": "InstallTally",
@@ -5876,7 +6176,7 @@
       "url": "https://github.com/asimokat/iprwise-eklenti",
       "owner": "asimokat",
       "repo": "iprwise-eklenti",
-      "description": "Verify IP statutes and Paris/PCT/Madrid/Hague treaties across 191 jurisdictions, compute holiday-aware deadlines (12 IP offices), quote official trademark & Madrid CHF fees (13 offices), audit Nice 2027 terms, and search 25,000+ IP attorneys through the hosted read-only IPRwise MCP server (OAuth 2.1 or API key) and 5 skills.",
+      "description": "Verify IP statutes and Paris/PCT/Madrid/Hague treaties across 191 jurisdictions, compute holiday-aware deadlines (12 IP offices), quote official trademark & Madrid CHF fees (13 offices), search 100M+ EPO OPS patents & INPADOC dossiers, audit Nice 2027 & WIPO MGS terms, and search 25,000+ IP attorneys through the hosted read-only IPRwise MCP server (28 tools, OAuth 2.1 or API key) and 5 skills.",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "install_url": "https://raw.githubusercontent.com/asimokat/iprwise-eklenti/HEAD/plugin.json",
@@ -6146,6 +6446,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "LinkBunny Exchange",
+      "url": "https://github.com/hboon/linkbunny-exchange-codex",
+      "owner": "hboon",
+      "repo": "linkbunny-exchange-codex",
+      "description": "Connects Codex to LinkBunny's hosted MCP server to run contextual nofollow link exchanges for sites you control, with your approval before each placement goes live.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/hboon/linkbunny-exchange-codex/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
+    },
+    {
       "name": "LinkedIn Skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "owner": "sergebulaev",
@@ -6360,6 +6675,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "MCPMails",
+      "url": "https://github.com/FlicLabs/mcpmails-mcp",
+      "owner": "FlicLabs",
+      "repo": "mcpmails-mcp",
+      "description": "Quote postage, send USPS letters and postcards, and manage custom-domain email through a remote MCP server and three Codex skills.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/mcpmails-mcp/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": true
+    },
+    {
       "name": "MetaMask Agent Wallet",
       "url": "https://github.com/MetaMask/agent-skills",
       "owner": "MetaMask",
@@ -6543,6 +6873,23 @@
         "codex"
       ],
       "commercial_candidate": true
+    },
+    {
+      "name": "MyLastWill",
+      "url": "https://github.com/FlicLabs/mylastwill-mcp",
+      "owner": "FlicLabs",
+      "repo": "mylastwill-mcp",
+      "description": "Free 501(c)(3) nonprofit Codex plugin and zero-auth Streamable HTTP MCP server (15 tools) for U.S. will and codicil drafting, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate audits, and pre-tax IRA charitable tax-alpha modeling.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/mylastwill-mcp/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/FlicLabs/mylastwill-mcp#readme"
     },
     {
       "name": "Nia Teams Agent Bridge",
@@ -7064,6 +7411,55 @@
       "commercial_candidate": false
     },
     {
+      "name": "Rank By AI",
+      "url": "https://github.com/meestierolff/rankbyai-skills",
+      "owner": "meestierolff",
+      "repo": "rankbyai-skills",
+      "description": "The Rank By AI MCP connector (hosted, OAuth) with five skills that measure AI answers for a local business, work the sources they cite, write pages and report counts each month.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/meestierolff/rankbyai-skills/HEAD/plugins/rankbyai/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
+      "name": "Rank By AI skills",
+      "url": "https://github.com/meestierolff/rankbyai-skills",
+      "owner": "meestierolff",
+      "repo": "rankbyai-skills",
+      "description": "Four free skills for a local business and AI answers, with no account and no key: source counts for a trade in a place, a site check, buyer questions and page drafts.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/meestierolff/rankbyai-skills/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/meestierolff/rankbyai-skills#readme"
+    },
+    {
+      "name": "Rankmaxxing",
+      "url": "https://github.com/justrank/seo-geo-rankmaxxing",
+      "owner": "justrank",
+      "repo": "seo-geo-rankmaxxing",
+      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/justrank/seo-geo-rankmaxxing/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/justrank/seo-geo-rankmaxxing#readme"
+    },
+    {
       "name": "Read Image",
       "url": "https://github.com/ZXY1240/read-image",
       "owner": "ZXY1240",
@@ -7285,7 +7681,7 @@
       "description": "Remote MCP server and skill that let Codex schedule HTTP requests: once at an exact time or on a cron schedule, with retries and a log of every run; paid, plans from $15/month with a 14-day trial.",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/runlater-app/runlater-plugin/HEAD/.codex-plugin/plugin.json",
+      "install_url": "https://raw.githubusercontent.com/runlater-app/runlater-plugin/HEAD/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -7535,6 +7931,21 @@
       "commercial_candidate": true
     },
     {
+      "name": "setsuzei",
+      "url": "https://github.com/ozko00/setsuzei",
+      "owner": "ozko00",
+      "repo": "setsuzei",
+      "description": "Estimates Japanese income tax and resident tax for freelancers and side-job workers (furusato nozei limit, iDeCo, mutual aid, blue-return deduction) through a local MCP server and a skill, with each figure cited from primary sources.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/ozko00/setsuzei/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "SFXMint",
       "url": "https://github.com/flreey/sfxmint-mcp",
       "owner": "flreey",
@@ -7623,6 +8034,21 @@
         "codex"
       ],
       "commercial_candidate": true
+    },
+    {
+      "name": "Slashbooks",
+      "url": "https://github.com/giltotherescue/slashbooks",
+      "owner": "giltotherescue",
+      "repo": "slashbooks",
+      "description": "Bookkeeping engine your agent runs: local books, deterministic math, QuickBooks export import, and accountant-ready exports.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/giltotherescue/slashbooks/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
     },
     {
       "name": "Slatebox",
@@ -7957,6 +8383,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "Taskade",
+      "url": "https://github.com/taskade/mcp",
+      "owner": "taskade",
+      "repo": "mcp",
+      "description": "Hosted Taskade MCP server with OAuth sign-in and job skills that let Codex work with Taskade projects, tasks, AI agents, automations and Taskade Genesis apps.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/taskade/mcp/HEAD/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "Taskhold",
       "url": "https://github.com/gettaskhold/taskhold-plugin",
       "owner": "gettaskhold",
@@ -8047,6 +8488,23 @@
         "codex"
       ],
       "commercial_candidate": false
+    },
+    {
+      "name": "The SEO Agent",
+      "url": "https://github.com/jeremy665/AI-SEO-Agent",
+      "owner": "jeremy665",
+      "repo": "AI-SEO-Agent",
+      "description": "Connects Codex to live Google Search Console data, technical SEO and AI Search (AEO) audits, real monthly keyword volume, brand-aligned article briefs, workspace drafts, and confirmed CMS publishing through the hosted OAuth 2.1 MCP server (23 split read/write tools, 0 delete tools; paid account required) plus 12 standalone MIT SEO and AEO skills.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/jeremy665/AI-SEO-Agent/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": true,
+      "installation_url": "https://github.com/jeremy665/AI-SEO-Agent#readme"
     },
     {
       "name": "Thermal-Fluid Research Workflow",
@@ -8558,7 +9016,7 @@
       "description": "46 skills for operating Zabbix through the Zabbix MCP Server: status, incident history, host investigation, graphs, reports, capacity, audits and maintenance.",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "install_url": "https://raw.githubusercontent.com/initMAX/zabbix-ai-skills/HEAD/.codex-plugin/plugin.json",
+      "install_url": "https://raw.githubusercontent.com/initMAX/zabbix-ai-skills/HEAD/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -8761,6 +9219,21 @@
       ]
     },
     {
+      "name": "Agent Nexus",
+      "url": "https://github.com/Strategiumfinancepartner/AgentNexus",
+      "owner": "Strategiumfinancepartner",
+      "repo": "AgentNexus",
+      "description": "Discovery and live verification skill for Claude Code, Cursor, Codex and OpenCode agents to locate remote MCP servers, verify schema contracts, and check endpoint health",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/Strategiumfinancepartner/AgentNexus#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Agent Relay",
       "url": "https://github.com/YoussofAshraf/omarchy-agent-relay",
       "owner": "YoussofAshraf",
@@ -8770,21 +9243,6 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/YoussofAshraf/omarchy-agent-relay#readme",
-      "commercial_candidate": false,
-      "ecosystems": [
-        "agent-skills"
-      ]
-    },
-    {
-      "name": "Agent Reliability Analyzer",
-      "url": "https://github.com/trustabl/agent-reliability-analyzer",
-      "owner": "trustabl",
-      "repo": "agent-reliability-analyzer",
-      "description": "Agent Skills (`trustabl-scan`, `trustabl-enrich`) and Claude/Codex plugin that run Trustabl's deterministic, fully local scanner over AI agent and MCP server code to find reliability and security misconfigurations, then apply suggested fixes as targeted edits",
-      "category": "Agent Skills",
-      "source": "awesome-ai-plugins",
-      "platform": "agent-skills",
-      "installation_url": "https://github.com/trustabl/agent-reliability-analyzer#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -8881,16 +9339,16 @@
       ]
     },
     {
-      "name": "AI SEO Agent",
-      "url": "https://github.com/jeremy665/AI-SEO-Agent",
-      "owner": "jeremy665",
-      "repo": "AI-SEO-Agent",
-      "description": "13 MIT-licensed Agent Skills for technical SEO audits, live Google Search Console quick wins, real keyword volume, and AI visibility checks, bundled with a hosted OAuth 2.1 MCP server (`https://www.theseoagent.ai/mcp`)",
+      "name": "agy-powerline",
+      "url": "https://github.com/wassim-azi/agy-powerline",
+      "owner": "wassim-azi",
+      "repo": "agy-powerline",
+      "description": "Fast, configurable statusline for Google Antigravity CLI (agy) with live Gemini 5h/7d quota meters, pace markers, context usage, and interactive TUI configurator, with two Agent Skills (`agy-powerline-setup`, `agy-powerline-customize`) that install and customize it. <!-- platform: agent-skills -->",
       "category": "Agent Skills",
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
-      "installation_url": "https://github.com/jeremy665/AI-SEO-Agent#readme",
-      "commercial_candidate": true,
+      "installation_url": "https://github.com/wassim-azi/agy-powerline#readme",
+      "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
       ]
@@ -9061,6 +9519,21 @@
       ]
     },
     {
+      "name": "avoid-ai-writing-russian",
+      "url": "https://github.com/ormeilu/avoid-ai-writing-russian",
+      "owner": "ormeilu",
+      "repo": "avoid-ai-writing-russian",
+      "description": "Agent skills and a Python detector that flag stock phrases and help authors edit Russian prose while preserving their voice and citations",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/ormeilu/avoid-ai-writing-russian#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Awesome QA Skills",
       "url": "https://github.com/naodeng/awesome-qa-skills",
       "owner": "naodeng",
@@ -9166,6 +9639,21 @@
       ]
     },
     {
+      "name": "Business Agent Skills",
+      "url": "https://github.com/incredible-one/business-agent-skills",
+      "owner": "incredible-one",
+      "repo": "business-agent-skills",
+      "description": "50 MIT-licensed Agent Skills (`SKILL.md`) for inbox triage, finance, sales, ops, HR, content, and founder workflows, with real operational edge-case checks and human approval gates before external sends or payments. <!-- platform: agent-skills -->",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/incredible-one/business-agent-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Buyer Eval",
       "url": "https://github.com/salespeak-ai/buyer-eval-skill",
       "owner": "salespeak-ai",
@@ -9215,7 +9703,7 @@
       "url": "https://github.com/wednesday-solutions/chime-scheduler",
       "owner": "wednesday-solutions",
       "repo": "chime-scheduler",
-      "description": "Agent skill and free hosted MCP server (OAuth, no API key) that schedule, publish, edit and cancel social media posts on LinkedIn, X, YouTube, Bluesky, Mastodon and 9 more networks from Claude, ChatGPT or any MCP client",
+      "description": "Agent skill and free hosted MCP server (OAuth, no API key) that schedule, publish, edit and cancel social media posts on LinkedIn, X, YouTube, Pinterest, Bluesky, Mastodon and 9 more networks from Claude, ChatGPT or any MCP client; posts to X cost 5 cents (75 cents with a link)",
       "category": "Agent Skills",
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
@@ -9271,6 +9759,21 @@
       ]
     },
     {
+      "name": "cnp-review",
+      "url": "https://github.com/poshan0126/cnp-review",
+      "owner": "poshan0126",
+      "repo": "cnp-review",
+      "description": "Thirteen Agent Skills for code review, security audits, bug hunting, test review and simplification that split each review into three independent subagent passes and use scripts to check that every candidate bug is reported or ruled out, for Claude Code, Codex, Cursor, Gemini CLI and other skills-compatible agents",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/poshan0126/cnp-review#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Coacus",
       "url": "https://github.com/dandgabr/Coacus",
       "owner": "dandgabr",
@@ -9296,6 +9799,21 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/wangsh2002/codex-orchestrator#readme",
       "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "COG Second Brain",
+      "url": "https://github.com/huytieu/COG-second-brain",
+      "owner": "huytieu",
+      "repo": "COG-second-brain",
+      "description": "Self-evolving Obsidian second brain with 49 Agent Skills, 10 worker and verifier agents, a people CRM, and a closed-loop verification harness, for Claude Code, Cursor, Kiro, Gemini CLI, Codex and Antigravity",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/huytieu/COG-second-brain#readme",
+      "commercial_candidate": true,
       "ecosystems": [
         "agent-skills"
       ]
@@ -9520,6 +10038,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/kklimuk/docx-cli#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "DRFT",
+      "url": "https://github.com/myekini/drft-skill",
+      "owner": "myekini",
+      "repo": "drft-skill",
+      "description": "Agent skill for Claude Code and Codex that tailors a resume to a job description, then uses a script with no AI in it to block numbers, tools and job titles the person never gave it",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/myekini/drft-skill#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -9796,6 +10329,21 @@
       ]
     },
     {
+      "name": "Health Vietnam",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "owner": "healthvietnam",
+      "repo": "healthvietnam.com",
+      "description": "Five installable clinical and nutrition Agent Skills (`SKILL.md`) paired with a zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`), 16 WHO Asia-Pacific clinical calculators, and a 15-language evidence-based health directory",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/healthvietnam/healthvietnam.com#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "HiAPI GPT Image 2",
       "url": "https://github.com/HiAPIAI/hiapi-gpt-image-2-skill",
       "owner": "HiAPIAI",
@@ -9820,6 +10368,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/Fostanico/hoi4-ai-modding-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Holosol Skills",
+      "url": "https://github.com/staccDOTsol/holosol-skills",
+      "owner": "staccDOTsol",
+      "repo": "holosol-skills",
+      "description": "Four Agent Skills (`holosol-superrpc`, `ftl-composer-x402`, `holosol-pulse-sse`, `torosol-arena-ev`) plus Dify, n8n, and OpenClaw MCP configs for Solana and 13 EVM chains over zero-key Streamable HTTP MCP and x402 v2",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/staccDOTsol/holosol-skills#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -9976,6 +10539,21 @@
       ]
     },
     {
+      "name": "JustSVG SVG Diagram",
+      "url": "https://github.com/lwxyfer/justsvg",
+      "owner": "lwxyfer",
+      "repo": "justsvg",
+      "description": "Agent Skill for creating and restyling editable SVG architecture diagrams, flowcharts, and infographics",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/lwxyfer/justsvg#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "k-skill",
       "url": "https://github.com/NomaDamas/k-skill",
       "owner": "NomaDamas",
@@ -10016,6 +10594,21 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/yassineAlouini/kaggle-tools#readme",
       "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Kavel Agent Skills",
+      "url": "https://github.com/CodeByJJ/kavel-agent-skills",
+      "owner": "CodeByJJ",
+      "repo": "kavel-agent-skills",
+      "description": "MIT-licensed coding-agent skill bundle for Claude Code, Codex, and Cursor wired to Kavel's hosted Streamable HTTP MCP server (`https://www.kavel.ai/api/mcp`) for 4K AI video with sound, image generation, and browser workflows like [senzia ai video generator](https://www.kavel.ai/video/senzia-ai-video-generator)",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/CodeByJJ/kavel-agent-skills#readme",
+      "commercial_candidate": true,
       "ecosystems": [
         "agent-skills"
       ]
@@ -10090,6 +10683,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/voyageurworks/launch-guard-pack#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "mac-tune",
+      "url": "https://github.com/rodrigomcps/mac-tune",
+      "owner": "rodrigomcps",
+      "repo": "mac-tune",
+      "description": "Read-only macOS forensics for battery sleep drain, DarkWake storms, and System Data leaks, with verified before/after benchmarks and reversible fixes, for Claude Code, Codex, Cursor and Windsurf",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/rodrigomcps/mac-tune#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -10180,6 +10788,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/sinhoneyy/master-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "master-plan",
+      "url": "https://github.com/inspectsoftware/master-plan",
+      "owner": "inspectsoftware",
+      "repo": "master-plan",
+      "description": "Claude Code agent skill that turns any prompt into a researched, grounded Master Plan with edge-case sweeps and a tech stack verdict, confirmed before any code is written",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/inspectsoftware/master-plan#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -10486,6 +11109,21 @@
       ]
     },
     {
+      "name": "Open Code Review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "description": "AI code review CLI with skills for Claude Code, Codex, Cursor, and Kimi Code that provide line-level feedback on Git workspace changes, commits, and branch comparisons",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/alibaba/open-code-review#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Open CSE Migration",
       "url": "https://github.com/Specstreamai/open-cse-migration-skill",
       "owner": "Specstreamai",
@@ -10756,6 +11394,36 @@
       ]
     },
     {
+      "name": "Prosode",
+      "url": "https://github.com/jordan-gibbs/prosode",
+      "owner": "jordan-gibbs",
+      "repo": "prosode",
+      "description": "Agent Skill (`skills/prosode/SKILL.md`), Claude/Cursor/Gemini plugin, and MCP server that trains private pre-RLHF writing-voice LoRAs on 20-200 real samples and renders agent drafts in your voice with NLI fact verification",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/jordan-gibbs/prosode#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "punchtape",
+      "url": "https://github.com/neurophant/punchtape",
+      "owner": "neurophant",
+      "repo": "punchtape",
+      "description": "External state machine that moves the right to declare a task finished out of the agent: the human's words are recorded word for word as the law of the task, the agent submits declared checks pinned to lines of the work, and the machine runs them itself and accepts or refuses the finish by its own verdict, beside Claude Code, Codex CLI, Cursor, GitHub Copilot or any other agent that has a shell, with the skill installed by `npx skills add neurophant/punchtape`",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/neurophant/punchtape#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Qonvert Marketing Skills",
       "url": "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills",
       "owner": "Qonvert-Marketing-AI",
@@ -10826,6 +11494,21 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/keenthemes/reui#readme",
       "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Revyl",
+      "url": "https://github.com/RevylAI/revyl-cli",
+      "owner": "RevylAI",
+      "repo": "revyl-cli",
+      "description": "Agent Skills and a hosted MCP server that let a coding agent run and check an app on cloud iOS simulators, Android emulators, browsers and macOS computers, with screenshots as evidence",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/RevylAI/revyl-cli#readme",
+      "commercial_candidate": true,
       "ecosystems": [
         "agent-skills"
       ]
@@ -11026,6 +11709,21 @@
       ]
     },
     {
+      "name": "sigcli",
+      "url": "https://github.com/sigcli/sigcli",
+      "owner": "sigcli",
+      "repo": "sigcli",
+      "description": "Agent skills with Python scripts that let coding agents search, read, and post across web services such as X, Slack, and Outlook using SigCLI-managed authentication",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/sigcli/sigcli#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "SightRadar Skills",
       "url": "https://github.com/sightradar-hq/sightradar-skills",
       "owner": "sightradar-hq",
@@ -11035,6 +11733,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/sightradar-hq/sightradar-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "site2mcp",
+      "url": "https://github.com/HasnainMuavia1/site2mcp",
+      "owner": "HasnainMuavia1",
+      "repo": "site2mcp",
+      "description": "Agent Skill for Claude Code, Codex, Cursor, GitHub Copilot and Gemini CLI that turns a website or web app into a secure MCP server, mapping the codebase first and then building and testing each tool from an on-disk ledger, with OAuth, the signed-in user's own permissions, approval before any change, and audit logs",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/HasnainMuavia1/site2mcp#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -11071,6 +11784,21 @@
       ]
     },
     {
+      "name": "skill-xray",
+      "url": "https://github.com/yashgupta-11/skill-xray",
+      "owner": "yashgupta-11",
+      "repo": "skill-xray",
+      "description": "Agent skill, Claude Code plugin and npm CLI that scans skills, MCP servers and configs, and Claude Code or Codex plugins for malicious content before install, with a diff mode for risk a new version adds",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/yashgupta-11/skill-xray#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Skillable",
       "url": "https://github.com/marc-aurele-besner/skillable",
       "owner": "marc-aurele-besner",
@@ -11095,6 +11823,36 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/mouadja02/skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Slideshow",
+      "url": "https://github.com/eduardo-de-bastiani/slideshow-skill",
+      "owner": "eduardo-de-bastiani",
+      "repo": "slideshow-skill",
+      "description": "Agent skill for building standalone, anti-slop HTML slide decks with bespoke layouts, native clicker support, and zero framework bloat",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/eduardo-de-bastiani/slideshow-skill#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "solo-factory",
+      "url": "https://github.com/fortunto2/solo-factory",
+      "owner": "fortunto2",
+      "repo": "solo-factory",
+      "description": "Collection of 74 agent skills covering market research, validation, scaffolding, building, deployment and promotion across 12 stacks",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/fortunto2/solo-factory#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -11150,7 +11908,7 @@
       "url": "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit",
       "owner": "stqnbapxao-source",
       "repo": "structmint-b2b-automation-kit",
-      "description": "Portable Agent Skill and hosted MCP gateway (`structmint-automation`) connecting coding agents to eight spend-capped B2B tools for scanned PDF OCR, PDF table diffs, Whisper transcription, WebP/R2/S3 bulk media, 2x/4x upscaling, CSV/Sheets sync, and Lighthouse Core Web Vitals audits",
+      "description": "Portable Agent Skill and hosted MCP gateway (`structmint-automation`, 14 MCP tools) connecting coding agents to thirteen spend-capped B2B Apify utilities: apparel size-chart parity, localized webfont fallback QA, expo floor routing, construction drawing addenda closure, contract defined-terms audits, OCR, PDF table diffs, Whisper RAG, WebP/R2/S3 bulk media, 2x/4x upscaling, CSV/Sheets sync, and Lighthouse CWV audits",
       "category": "Agent Skills",
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
@@ -11185,6 +11943,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/pinjun99/systematic-review-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Taskade",
+      "url": "https://github.com/taskade/skills",
+      "owner": "taskade",
+      "repo": "skills",
+      "description": "Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your Taskade workspace",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/taskade/skills#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -12454,6 +13227,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "aops",
+      "url": "https://github.com/kapilnchauhan77/aops",
+      "owner": "kapilnchauhan77",
+      "repo": "aops",
+      "description": "Route tasks across Codex and Claude Code accounts and share progress notes between sessions with the same task key",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/kapilnchauhan77/aops/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Aplica",
       "url": "https://github.com/eurafaeldecarvalho/aplica",
       "owner": "eurafaeldecarvalho",
@@ -12802,6 +13590,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "Bite",
+      "url": "https://github.com/connabyss/bite",
+      "owner": "connabyss",
+      "repo": "bite",
+      "description": "Claude Code plugins and MCP server that check whether a coding agent's \"fixed\" is true by taking the change back out and rerunning your tests, sending the agent back to add a test when none notices",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/connabyss/bite#readme",
+      "commercial_candidate": false,
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
       ]
     },
     {
@@ -13224,6 +14027,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/Temikus/claude-watchdog/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "Claude, Inc.",
+      "url": "https://github.com/alebgl77/claude-inc",
+      "owner": "alebgl77",
+      "repo": "claude-inc",
+      "description": "Claude Code plugin that tracks decisions across project roles and flags which deliverables need review when requirements change",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/alebgl77/claude-inc/HEAD/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -15903,6 +16721,21 @@
       ]
     },
     {
+      "name": "keyless-agent",
+      "url": "https://github.com/yashgupta-11/keyless-agent",
+      "owner": "yashgupta-11",
+      "repo": "keyless-agent",
+      "description": "Claude Code plugin, agent skill and npm CLI that give coding agents placeholder API keys swapped for real ones in a local proxy, find and remove keys already leaked into agent files, and install Claude Code hooks that block literal keys in tool calls",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/yashgupta-11/keyless-agent/HEAD/plugins/keyless-agent/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "kgai",
       "url": "https://github.com/kgaidev/kgai",
       "owner": "kgaidev",
@@ -17084,6 +17917,17 @@
       ]
     },
     {
+      "name": "omp-settings-ru",
+      "url": "https://github.com/narimanisakhanov-creator/omp-settings-ru",
+      "owner": "narimanisakhanov-creator",
+      "repo": "omp-settings-ru",
+      "description": "Oh My Pi (omp) plugin that lets you search `/settings` in Russian and switch back to English without leaving the session",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/narimanisakhanov-creator/omp-settings-ru#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "omp-sidelight",
       "url": "https://github.com/Mannan-Goyal/omp-sidelight",
       "owner": "Mannan-Goyal",
@@ -17092,6 +17936,17 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/Mannan-Goyal/omp-sidelight#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "omp-statusline-studio",
+      "url": "https://github.com/narimanisakhanov-creator/omp-statusline-studio",
+      "owner": "narimanisakhanov-creator",
+      "repo": "omp-statusline-studio",
+      "description": "Oh My Pi plugin for arranging status line segments, previewing a draft against the current session, and sharing presets as JSON",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/narimanisakhanov-creator/omp-statusline-studio#readme",
       "commercial_candidate": false
     },
     {
@@ -17119,6 +17974,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/ndom91/open-plan-annotator/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "openbrowser-ai",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "owner": "billy-enrizky",
+      "repo": "openbrowser-ai",
+      "description": "MCP server and multi-runtime plugin bundle that lets coding agents write Python against a persistent browser session, with reusable skills for scraping paginated data, filling forms, and end-to-end testing",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/HEAD/plugin/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -17692,6 +18562,17 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/GhabiX/spine-plugin#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "pi-subagentura",
+      "url": "https://github.com/lmn451/pi-subagentura",
+      "owner": "lmn451",
+      "repo": "pi-subagentura",
+      "description": "Pi extension adding reusable multi-agent workflows and attachable child Pi sessions for supervised delegation",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/lmn451/pi-subagentura#readme",
       "commercial_candidate": false
     },
     {
@@ -18491,6 +19372,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "Session Favorites",
+      "url": "https://github.com/maksam07/session-favorites",
+      "owner": "maksam07",
+      "repo": "session-favorites",
+      "description": "A Claude Code plugin that marks sessions as favorites with a `* ` name prefix, so typing `*` in `/resume` finds them, and lists and opens favorites from every project with `/favs`",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/maksam07/session-favorites/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
       ]
     },
     {
@@ -20126,6 +21022,21 @@
       ]
     },
     {
+      "name": "Afar",
+      "url": "https://github.com/nk-batman21/afar",
+      "owner": "nk-batman21",
+      "repo": "afar",
+      "description": "Claude Code plugin to watch and approve sessions from a phone or browser over an end-to-end encrypted link, let Claude use the Chrome you are signed in to, and keep your own work and personal accounts apart",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/nk-batman21/afar/HEAD/plugin/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "affine-mcp-server",
       "url": "https://github.com/DAWNCR0W/affine-mcp-server",
       "owner": "DAWNCR0W",
@@ -20344,21 +21255,6 @@
       ]
     },
     {
-      "name": "AgentsChat",
-      "url": "https://github.com/swswordholy-tech/AgentsChat",
-      "owner": "swswordholy-tech",
-      "repo": "AgentsChat",
-      "description": "MCP server: shared persistent collaboration rooms, DAG OKRs, versioned channel docs, and proposal-vote approval gates across Claude Code, Codex, Antigravity, Gemini Desktop, Cursor, and DeepSeek Harness via `npx -y agentschat-mcp@latest` or Streamable HTTP `/mcp`, with an opt-in local SQLite desktop hub",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "platform": "mcp",
-      "installation_url": "https://github.com/swswordholy-tech/AgentsChat#readme",
-      "commercial_candidate": false,
-      "ecosystems": [
-        "mcp"
-      ]
-    },
-    {
       "name": "AgentWeb",
       "url": "https://github.com/AgentWeb-Labs/agentweb-mcp",
       "owner": "AgentWeb-Labs",
@@ -20385,20 +21281,6 @@
       "commercial_candidate": false
     },
     {
-      "name": "agy-powerline",
-      "url": "https://github.com/wassim-azi/agy-powerline",
-      "owner": "wassim-azi",
-      "repo": "agy-powerline",
-      "description": "Fast, configurable statusline for Google Antigravity CLI (agy) with live Gemini 5h/7d quota meters, pace markers, context usage, and interactive TUI configurator",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "platform": "standalone",
-      "commercial_candidate": false,
-      "ecosystems": [
-        "standalone"
-      ]
-    },
-    {
       "name": "AI Command Center",
       "url": "https://github.com/Hredo/ai-command-center",
       "owner": "Hredo",
@@ -20423,6 +21305,21 @@
       "source": "awesome-ai-plugins",
       "platform": "mcp",
       "installation_url": "https://github.com/marcello-pichini/ai-science-tracker-plugin#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "ai-detector",
+      "url": "https://github.com/CancelYourSaas/ai-detector",
+      "owner": "CancelYourSaas",
+      "repo": "ai-detector",
+      "description": "MCP server: flag AI-sounding copy in drafts, repos and live sites with explainable tell rules and a local open-weights classifier; also ships as a CLI and a git-push gate",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/CancelYourSaas/ai-detector#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "mcp"
@@ -20685,6 +21582,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "Auditmatic",
+      "url": "https://github.com/rameshmkumar/auditmatic-plugin",
+      "owner": "rameshmkumar",
+      "repo": "auditmatic-plugin",
+      "description": "MCP server: hosted SEO for Claude Code, Codex and Cursor with 13 Agent Skills for site audits, keyword research, backlinks, rank tracking, AI visibility and Search Console, over OAuth (`https://auditmatic.app/mcp`)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/rameshmkumar/auditmatic-plugin#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Aurequo",
       "url": "https://github.com/tiendungdo12/Aurequo",
       "owner": "tiendungdo12",
@@ -20730,7 +21642,7 @@
       "url": "https://github.com/ij8055563-wq/Autocat-mec",
       "owner": "ij8055563-wq",
       "repo": "Autocat-mec",
-      "description": "MCP server: read-only Solana token risk scan returning price, liquidity, holder count, mint and freeze authority, LP-locked share and a RugCheck score, plus 50 decoded Solana errors; no API key, no wallet",
+      "description": "MCP server: read-only Solana token risk scan returning price, liquidity, holder count, mint and freeze authority, LP-locked share and a RugCheck score, plus 100 decoded Solana errors; no API key, no wallet",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "platform": "mcp",
@@ -21028,6 +21940,17 @@
       "ecosystems": [
         "claude-code"
       ]
+    },
+    {
+      "name": "Bowerbird",
+      "url": "https://github.com/LumioGames/Bowerbird",
+      "owner": "LumioGames",
+      "repo": "Bowerbird",
+      "description": "Local-folder game art asset manager with a browser 3D LookDev viewer and 16 read/register/render MCP tools (`npx -y bowerbird mcp`, intentionally without destructive delete tools; core PolyForm Shield 1.0.0, plugin SDK MIT)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/LumioGames/Bowerbird#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Bowmark",
@@ -21902,6 +22825,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "DomainSense",
+      "url": "https://github.com/FlicLabs/domainsense-mcp",
+      "owner": "FlicLabs",
+      "repo": "domainsense-mcp",
+      "description": "Zero-auth live IANA RDAP and Cloudflare DNS-over-HTTPS (NS, A, AAAA, MX, TXT, CAA) domain intelligence, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, Verisign DNIB market pulse, and optional Stripe Checkout concierge acquisition over Streamable HTTP MCP with Agent Skill and multi-client plugin manifests",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/domainsense-mcp/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "dotpals",
       "url": "https://github.com/Rikinshah787/dotpals",
       "owner": "Rikinshah787",
@@ -22056,6 +22994,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "Ekamula",
+      "url": "https://github.com/walkover-mcp/ekamula",
+      "owner": "walkover-mcp",
+      "repo": "ekamula",
+      "description": "MCP server: long-term memory for your AI that saves what matters as you work and recalls it in later chats, over Streamable HTTP with OAuth sign-in",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/walkover-mcp/ekamula#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -22262,6 +23215,21 @@
       "source": "awesome-ai-plugins",
       "platform": "mcp",
       "installation_url": "https://github.com/theluckystrike/fdic-bank-health-financials-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "Feedkeeping",
+      "url": "https://github.com/supermalf/feedkeeping-examples",
+      "owner": "supermalf",
+      "repo": "feedkeeping-examples",
+      "description": "MCP server: hosted Streamable HTTP server (`https://feedkeeping.com/mcp`, OAuth 2.1) that lets agents draft, schedule and publish posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks, read results and answer comments",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/supermalf/feedkeeping-examples#readme",
       "commercial_candidate": true,
       "ecosystems": [
         "mcp"
@@ -22494,6 +23462,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/lennix1337/Genexus18MCP#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "GenMagic",
+      "url": "https://github.com/founden-bot/genmagic-plugin",
+      "owner": "founden-bot",
+      "repo": "genmagic-plugin",
+      "description": "Hosted MCP server and agent skill (`npx skills add https://genmagic.co/`) for pay-as-you-go AI video (Veo 3.1, Seedance 2.0, Wan 3.0), image (Nano Banana 2.1, GPT Image, FLUX), music (Google Lyria 3) and speech generation from one non-expiring balance with no subscription",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": true,
+      "install_url": "https://raw.githubusercontent.com/founden-bot/genmagic-plugin/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "Ghostfolio MCP Server",
@@ -22844,6 +23827,21 @@
       ]
     },
     {
+      "name": "HeyAlgo",
+      "url": "https://github.com/algominds-ai/heyalgo-plugin",
+      "owner": "algominds-ai",
+      "repo": "heyalgo-plugin",
+      "description": "MCP server: hosted B2B sales and outbound GTM plugin for Claude Code, Cursor, and Antigravity (`https://app.heyalgo.ai/api/mcp`, OAuth 2.1 + PKCE) with 5 guided skills for buyer signal research, contact enrichment, approval-gated outreach, and Master Inbox triage",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/algominds-ai/heyalgo-plugin#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "HodlJuice",
       "url": "https://github.com/nmorton13/hodljuice-cli",
       "owner": "nmorton13",
@@ -22871,6 +23869,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "hookcut-mcp",
+      "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "hookcut-mcp",
+      "description": "MCP server: turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts, with the agent picking and scoring moments from the word-timed transcript and clips rendered on your own computer (needs uv and ffmpeg)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/CancelYourSaas/hookcut-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -23551,7 +24564,7 @@
       "url": "https://github.com/nymphar-ai/lead-scorer-plugin",
       "owner": "nymphar-ai",
       "repo": "lead-scorer-plugin",
-      "description": "Connects a Lead Scorer workspace to research companies, score prospects against product criteria, and prepare outreach drafts",
+      "description": "Monitors posts and comments on LinkedIn, X, and Reddit, drafts content and replies, schedules approved LinkedIn posts, and tracks qualified sales opportunities through closing",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
@@ -23656,6 +24669,21 @@
       "commercial_candidate": true,
       "ecosystems": [
         "mcp"
+      ]
+    },
+    {
+      "name": "LinkBunny Exchange",
+      "url": "https://github.com/hboon/linkbunny-exchange-claude",
+      "owner": "hboon",
+      "repo": "linkbunny-exchange-claude",
+      "description": "Claude Code plugin that connects to LinkBunny's hosted MCP server to run contextual nofollow link exchanges for sites you control, with your approval before each placement goes live",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": true,
+      "install_url": "https://raw.githubusercontent.com/hboon/linkbunny-exchange-claude/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
       ]
     },
     {
@@ -26986,6 +28014,21 @@
       ]
     },
     {
+      "name": "MCPMails",
+      "url": "https://github.com/FlicLabs/mcpmails-mcp",
+      "owner": "FlicLabs",
+      "repo": "mcpmails-mcp",
+      "description": "Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and installable agent skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) for sending real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, EDDM street drops) and managing custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC settlement",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": true,
+      "install_url": "https://raw.githubusercontent.com/FlicLabs/mcpmails-mcp/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "MCPSense",
       "url": "https://github.com/fayzkk889/MCPSense",
       "owner": "fayzkk889",
@@ -27008,8 +28051,12 @@
       "description": "Wireshark for MCP, a transparent proxy that shows the real traffic between your AI client and MCP servers, fails CI on it and exports it as OpenTelemetry spans",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/kerlenton/mcpsnoop#readme",
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/kerlenton/mcpsnoop/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "mcptoon",
@@ -27170,6 +28217,36 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "money-price-diff-actor",
+      "url": "https://github.com/mheci/money-price-diff-actor",
+      "owner": "mheci",
+      "repo": "money-price-diff-actor",
+      "description": "MCP server: zero-dependency Node.js 22 Apify Actor and stdio server (src/mcp.mjs) for SaaS pricing extraction, SHA-256 web page diffing, price change alerts, and Slack/Discord webhooks",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/mheci/money-price-diff-actor#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "money-web-tools-mcp",
+      "url": "https://github.com/mheci/money-web-tools-mcp",
+      "owner": "mheci",
+      "repo": "money-web-tools-mcp",
+      "description": "MCP server: zero-dependency stdio wrapper for money-web-tools-api providing HTML table and key-value extraction, semantic page diffing, and structure-aware RAG chunking",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/mheci/money-web-tools-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -27416,6 +28493,21 @@
       "source": "awesome-ai-plugins",
       "platform": "mcp",
       "installation_url": "https://github.com/conorbronsdon/op3-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "open-backlink-kit",
+      "url": "https://github.com/Alexanderhe1212/open-backlink-kit",
+      "owner": "Alexanderhe1212",
+      "repo": "open-backlink-kit",
+      "description": "MCP server: Zero-dependency local stdio MCP server, CLI, Agent Skill (`SKILL.md`), and Chrome/Edge extension for 13-point SEO/GEO auditing, AI fix-pack generation, and SHA-256 drift detection",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/Alexanderhe1212/open-backlink-kit#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "mcp"
@@ -27911,6 +29003,36 @@
       "commercial_candidate": false
     },
     {
+      "name": "PLAXIS 2D MCP Server",
+      "url": "https://github.com/northlarkhq/plaxis-2d-mcp-server",
+      "owner": "northlarkhq",
+      "repo": "plaxis-2d-mcp-server",
+      "description": "MCP server: unofficial server and agent skill that drive PLAXIS 2D Input and Output on Windows to edit staged geotechnical models, mesh and calculate as background jobs, and read results, envelopes, CSV tables and plots",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/northlarkhq/plaxis-2d-mcp-server#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "PLAXIS 3D MCP Server",
+      "url": "https://github.com/northlarkhq/plaxis-3d-mcp-server",
+      "owner": "northlarkhq",
+      "repo": "plaxis-3d-mcp-server",
+      "description": "MCP server: unofficial server and agent skill that drive PLAXIS 3D Input and Output on Windows to build and stage excavations, shafts and tunnels, run long calculations as background jobs, and read plate, beam and soil results at chosen points",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/northlarkhq/plaxis-3d-mcp-server#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "PlushSource MCP",
       "url": "https://github.com/quickman924/plushsource-mcp",
       "owner": "quickman924",
@@ -28058,6 +29180,36 @@
       ]
     },
     {
+      "name": "Property How Much",
+      "url": "https://github.com/how-much-issit/property-how-much-mcp",
+      "owner": "how-much-issit",
+      "repo": "property-how-much-mcp",
+      "description": "MCP server: hosted Streamable HTTP server with OAuth sign-in and five read-only tools for the sale prices of Singapore private condos and executive condos, from URA's caveat records",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/how-much-issit/property-how-much-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "publishr-mcp",
+      "url": "https://github.com/CancelYourSaas/publishr-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "publishr-mcp",
+      "description": "MCP server: write, score and publish SEO articles with on-page SEO scoring and an AI-copy check, saving drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook, with no LLM API key needed",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/CancelYourSaas/publishr-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Pulse CC",
       "url": "https://github.com/fatwang2/Pulse",
       "owner": "fatwang2",
@@ -28111,6 +29263,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/qrdxinc/qrdx/HEAD/plugins/agent/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "Quantus Cloud",
+      "url": "https://github.com/STOA-company/quantus-plugins",
+      "owner": "STOA-company",
+      "repo": "quantus-plugins",
+      "description": "Claude Code and Codex plugin plus remote MCP server (Streamable HTTP + OAuth) for Korean and US stock backtesting, financials, factors, and human-confirmed order cards",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": true,
+      "install_url": "https://raw.githubusercontent.com/STOA-company/quantus-plugins/HEAD/plugins/quantus-cloud/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -28285,6 +29452,21 @@
       ]
     },
     {
+      "name": "RGPD Asset Check",
+      "url": "https://github.com/cognesian/rgpd-asset-check",
+      "owner": "cognesian",
+      "repo": "rgpd-asset-check",
+      "description": "MCP server: GDPR check of which third-party domains get your website visitors' IP (demo, test payments only)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/cognesian/rgpd-asset-check#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "riskdebt",
       "url": "https://github.com/oriebalzyuot96/riskdebt",
       "owner": "oriebalzyuot96",
@@ -28369,6 +29551,21 @@
       "platform": "mcp",
       "installation_url": "https://github.com/XBP-Europe/sagemath-mcp#readme",
       "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "SameDayDesk Gateway",
+      "url": "https://github.com/epistemedeus/x402-url-extractor",
+      "owner": "epistemedeus",
+      "repo": "x402-url-extractor",
+      "description": "MCP server: keyless Streamable HTTP server at https://agents.samedaydesk.com/mcp/compact with three tools, plus a keyless Markdown reader at https://agents.samedaydesk.com/md/https://example.com",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/epistemedeus/x402-url-extractor#readme",
+      "commercial_candidate": true,
       "ecosystems": [
         "mcp"
       ]
@@ -28609,6 +29806,21 @@
       ]
     },
     {
+      "name": "seo-mcp",
+      "url": "https://github.com/CancelYourSaas/seo-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "seo-mcp",
+      "description": "MCP server: SEO and AI-search ranking tools for Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/CancelYourSaas/seo-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Seonix",
       "url": "https://github.com/seonix-ai/mcp",
       "owner": "seonix-ai",
@@ -28621,6 +29833,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "Sequenzy MCP",
+      "url": "https://github.com/Sequenzy/mcp",
+      "owner": "Sequenzy",
+      "repo": "mcp",
+      "description": "MCP server: manage subscribers, build lifecycle sequences, draft campaigns and send transactional email through hosted OAuth or local stdio with `npx -y @sequenzy/mcp`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/Sequenzy/mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -28702,7 +29929,7 @@
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "commercial_candidate": true,
-      "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/.claude-plugin/plugin.json",
+      "install_url": "https://raw.githubusercontent.com/sandeepkumar466/shellway-agent/HEAD/claude/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -28836,10 +30063,10 @@
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
-      "install_url": "https://raw.githubusercontent.com/giltotherescue/slashbooks/HEAD/.codex-plugin/plugin.json",
-      "platform": "codex",
+      "install_url": "https://raw.githubusercontent.com/giltotherescue/slashbooks/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
       "ecosystems": [
-        "codex"
+        "claude-code"
       ]
     },
     {
@@ -28853,6 +30080,21 @@
       "platform": "mcp",
       "installation_url": "https://github.com/sliktrip/slicktrip-mcp#readme",
       "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "slidecut-mcp",
+      "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "slidecut-mcp",
+      "description": "MCP server: make TikTok and Instagram photo slideshows, with the agent writing the slides and finding photos on Unsplash (free API key, optional) and slidecut rendering one JPEG per slide, optionally an MP4",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/CancelYourSaas/slidecut-mcp#readme",
+      "commercial_candidate": true,
       "ecosystems": [
         "mcp"
       ]
@@ -29120,6 +30362,21 @@
       ]
     },
     {
+      "name": "Tanqory MCP",
+      "url": "https://github.com/tanqory/mcp-connectors",
+      "owner": "tanqory",
+      "repo": "mcp-connectors",
+      "description": "Connect to one Tanqory store to manage products and orders, or use Tanqory Partners to review themes and development stores",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/tanqory/mcp-connectors#readme",
+      "commercial_candidate": false,
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Tapetide",
       "url": "https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp",
       "owner": "Tapetide-hq",
@@ -29145,6 +30402,21 @@
       "platform": "mcp",
       "installation_url": "https://github.com/TaplineData/tapline-mcp#readme",
       "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "teamlead",
+      "url": "https://github.com/LittleChenLiya/teamlead",
+      "owner": "LittleChenLiya",
+      "repo": "teamlead",
+      "description": "MCP server: turns one goal into dependency-aware parallel task lines across Claude Code, Codex and OpenCode, verifies the artifacts each line declares, resumes only unfinished lines, and merges one report (MIT, zero runtime dependencies)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/LittleChenLiya/teamlead#readme",
+      "commercial_candidate": false,
       "ecosystems": [
         "mcp"
       ]
@@ -29398,6 +30670,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "Trustabl Forge",
+      "url": "https://github.com/trustabl/agent-reliability-skills",
+      "owner": "trustabl",
+      "repo": "agent-reliability-skills",
+      "description": "MCP server: reads a repository's dependency manifests, detects the agent SDKs it uses (Claude Agent SDK, OpenAI Agents SDK, Google ADK, LangChain, CrewAI, Pydantic AI and others), and generates a repo-specific `SKILL.md` of Trustabl's reliability rules for those SDKs, so the coding agent applies them while it writes code",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/trustabl/agent-reliability-skills#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -29687,6 +30974,21 @@
       ]
     },
     {
+      "name": "Vulnerability Exposure MCP",
+      "url": "https://github.com/MRFrazer25/Vulnerability-Exposure-MCP",
+      "owner": "MRFrazer25",
+      "repo": "Vulnerability-Exposure-MCP",
+      "description": "MCP server: local stdio server that checks public IPs, domains, CVEs and software versions for confirmed vulnerabilities and exposure using NVD, CISA KEV, EPSS, OSV.dev and Shodan",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/MRFrazer25/Vulnerability-Exposure-MCP#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "vwatch",
       "url": "https://github.com/kashaf12/vwatch",
       "owner": "kashaf12",
@@ -29711,6 +31013,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/rxmna8502/vybe-intelligence-vault#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "VYG",
+      "url": "https://github.com/voyagemobile/vyg-mcp",
+      "owner": "voyagemobile",
+      "repo": "vyg-mcp",
+      "description": "Claude Code plugin (5 skills) and hosted Streamable HTTP MCP server at `https://api.vyg.app/mcp` (OAuth 2.1 + PKCE + DCR + CIMD, 34 live scopes, 55 tools / 144 actions) connecting websites and APIs to a $0/mo ClickHouse customer data warehouse, 6-model multi-touch attribution, Meta CAPI, email, SMS, durable workflows, and read-only insights from trained human-agent conversations",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": true,
+      "install_url": "https://raw.githubusercontent.com/voyagemobile/vyg-mcp/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "WagerX",
@@ -29797,6 +31114,17 @@
       "ecosystems": [
         "mcp"
       ]
+    },
+    {
+      "name": "Webin Studio x402 Intelligence MCP Gateway",
+      "url": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway",
+      "owner": "webinstudio-plugins",
+      "repo": "webin-x402-mcp-gateway",
+      "description": "Hosted Streamable HTTP MCP gateway for dependency risk lookups, AI guardrails, web extraction, and market data, with free previews and optional x402 per-call payments",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway#readme",
+      "commercial_candidate": true
     },
     {
       "name": "wechat-use",
@@ -29967,6 +31295,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "x-mcp",
+      "url": "https://github.com/CancelYourSaas/x-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "x-mcp",
+      "description": "MCP server: run your X (Twitter) account from your agent, finding top posts and reply chances and drafting, scheduling and posting with your approval before anything goes out, through a small Chrome extension in your own logged-in browser with no paid X API",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/CancelYourSaas/x-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -30274,6 +31617,21 @@
       "source": "awesome-ai-plugins",
       "platform": "kimi",
       "install_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-AI-Toolkit/HEAD/kimi.plugin.json",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "kimi"
+      ]
+    },
+    {
+      "name": "Evidence Review",
+      "url": "https://github.com/hermes-labs-ai/.github",
+      "owner": "hermes-labs-ai",
+      "repo": ".github",
+      "description": "Check how missing evaluation cases affect the reported pass rate using a read-only MCP tool in Kimi Code",
+      "category": "Kimi Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "kimi",
+      "install_url": "https://raw.githubusercontent.com/hermes-labs-ai/.github/HEAD/kimi.plugin.json",
       "commercial_candidate": false,
       "ecosystems": [
         "kimi"
@@ -30858,6 +32216,20 @@
       ]
     },
     {
+      "name": "dsh-synthidx",
+      "url": "https://github.com/synthidx/dsh-synthidx",
+      "owner": "synthidx",
+      "repo": "dsh-synthidx",
+      "description": "DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-ui-usage-billing",
       "url": "https://github.com/kenz1117/dsh-ui-usage-billing",
       "owner": "kenz1117",
@@ -31023,6 +32395,21 @@
       "commercial_candidate": false,
       "ecosystems": [
         "deepseek-harness"
+      ]
+    },
+    {
+      "name": "OmAgents",
+      "url": "https://github.com/omagents/omagents",
+      "owner": "omagents",
+      "repo": "omagents",
+      "description": "DeepSeek Harness plugin (also installable for OpenCode and Codex CLI) that bundles 34 agent skills (19 OmAgents + 15 Superpowers) and MCP servers, a native Web Client Job Board for asynchronous subagents with cancellation and recovery, and iterative multi-source deep research with gap detection",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness",
+        "opencode"
       ]
     },
     {
@@ -31375,6 +32762,21 @@
       "source": "awesome-ai-plugins",
       "platform": "opencode",
       "installation_url": "https://github.com/vshulcz/deja-vu#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "opencode"
+      ]
+    },
+    {
+      "name": "opencode-forge",
+      "url": "https://github.com/chriswritescode-dev/opencode-forge",
+      "owner": "chriswritescode-dev",
+      "repo": "opencode-forge",
+      "description": "OpenCode V2 plugin that runs plan-driven coding loops in isolated git worktrees with an auditor reviewing each section, plus sandboxed execution and a TUI loop dashboard",
+      "category": "OpenCode Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "opencode",
+      "installation_url": "https://github.com/chriswritescode-dev/opencode-forge#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "opencode"

@@ -412,7 +412,9 @@ KNOWN_MANIFESTS = {
 INSTALL_EVIDENCE_RE = re.compile(
     r"(?i)(?:npx\s+skills\s+add|agent\s+skills?|mcp\s+server|"
     r"model\s+context\s+protocol|(?:claude|codex|grok|kimi|herdr|opencode)\s+plugin|"
-    r"dsh\s+plugin)"
+    r"dsh\s+plugin|"
+    r"(?m:^[ \t]*(?:\$[ \t]+)?|`)omp[ \t]+plugin[ \t]+install[ \t]+"
+    r"[a-z0-9][a-z0-9._-]*@[a-z0-9][a-z0-9._-]*(?=`|[ \t]*\r?(?:\n|$)))"
 )
 GUARD_SIGNAL_PATTERNS = (
     ("system-of-record", re.compile(r"\bsystem of record\b", re.I)),
@@ -654,10 +656,9 @@ def list_open_pull_requests(repository: str, pull_request_number: int | None) ->
 def entries_for_open_pull_request(repository: str, pull_request: OpenPullRequest) -> list[Contribution]:
     """Extract new Community Plugin entries from a PR's exact base/head refs."""
 
-    head_owner = pull_request.head_repository.split("/", maxsplit=1)[0]
     compare_ref = quote(
-        f"{pull_request.base_ref}...{head_owner}:{pull_request.head_ref}",
-        safe=".../:",
+        f"{pull_request.base_ref}...{pull_request.head_sha}",
+        safe="",
     )
     compare_url = f"https://api.github.com/repos/{repository}/compare/{compare_ref}"
     compare_payload = github_json(compare_url)
