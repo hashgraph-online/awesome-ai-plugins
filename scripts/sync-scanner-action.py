@@ -17,7 +17,6 @@ API_ROOT = f"https://api.github.com/repos/{ACTION_REPOSITORY}"
 USER_AGENT = "awesome-ai-plugins-action-sync"
 REQUEST_TIMEOUT_SECONDS = 30
 PINNED_FILES = (
-    REPO_ROOT / "CONTRIBUTING.md",
     REPO_ROOT / "SCANNER_GUIDE.md",
     REPO_ROOT / ".github/workflows/validate-contribution.yml",
     REPO_ROOT / ".github/workflows/sweep-open-prs.yml",
@@ -61,19 +60,12 @@ def fetch_latest_release() -> tuple[str, str]:
 
 
 def update_files(version: str, commit: str, *, check: bool) -> list[Path]:
-    matches: list[tuple[Path, re.Match[str]]] = []
     contents: dict[Path, str] = {}
     for path in PINNED_FILES:
         content = path.read_text(encoding="utf-8")
+        if not ACTION_PATTERN.search(content):
+            raise RuntimeError(f"No pinned scanner action use in {path.name}")
         contents[path] = content
-        matches.extend((path, match) for match in ACTION_PATTERN.finditer(content))
-
-    if not matches:
-        raise RuntimeError("No pinned scanner action uses were found")
-
-    current_commits = {match.group(2) for _, match in matches}
-    if len(current_commits) != 1:
-        raise RuntimeError("Existing scanner action pins are inconsistent")
 
     replacement = rf"\g<1>{commit} # {version}"
     changed: list[Path] = []
@@ -100,7 +92,11 @@ def main() -> int:
         return 1
 
     if changed:
-        print("DRIFT" if args.check else f"Updated scanner action to {version} ({commit})")
+        if args.check:
+            print(f"Pins differ from scanner action {version} ({commit}).")
+            print("Run `python3 scripts/sync-scanner-action.py` and include the changes in a pull request.")
+        else:
+            print(f"Updated scanner action to {version} ({commit})")
         for path in changed:
             print(f"  {path.relative_to(REPO_ROOT)}")
     else:
