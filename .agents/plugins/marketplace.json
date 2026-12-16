@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -2095,6 +2095,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "hopper-documentation",
+      "displayName": "hopper-documentation",
+      "description": "Writes 7 Markdown documents per Codex conversation, including decisions, pending items and a handoff for the next session, through `codex exec` with your signed-in account and outside the session's context.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "jonathanpah",
+      "repo": "hopper-documentation",
+      "url": "https://github.com/jonathanpah/hopper-documentation",
+      "install_url": "https://raw.githubusercontent.com/jonathanpah/hopper-documentation/HEAD/hopper-documentation/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "HOTL Plugin",
       "displayName": "HOTL Plugin",
       "description": "Human-on-the-Loop AI coding workflow plugin for Codex, Claude Code, and Cline with structured planning, review, and verification guardrails.",
@@ -3142,6 +3158,24 @@
       "repo": "quiver",
       "url": "https://github.com/yagizdo/quiver",
       "install_url": "https://raw.githubusercontent.com/yagizdo/quiver/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "QuorumProof Verify",
+      "displayName": "QuorumProof Verify",
+      "description": "Offline MIT-licensed SHA-256 and optional Ed25519 release evidence verifier and .NET vs SQL Server rounding drift CLI with a free read-only MCP endpoint.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "owner": "Quorum-Proof",
+      "repo": "quorumproof-verify",
+      "url": "https://github.com/Quorum-Proof/quorumproof-verify",
+      "install_url": "https://raw.githubusercontent.com/Quorum-Proof/quorumproof-verify/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/Quorum-Proof/quorumproof-verify#readme",
       "commercial_candidate": false
     },
     {
@@ -10217,6 +10251,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "asis-tobe",
+      "displayName": "asis-tobe",
+      "description": "Agent Skill for Claude Code that turns a PR, branch, working tree, or multi-repo change into one HTML page comparing AS-IS and TO-BE for each changed layer (data, API payload, server behavior, screenshots), with a compatibility verdict against the released app version, a rollback check, and the rollout order",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "chordpli",
+      "repo": "asis-tobe",
+      "url": "https://github.com/chordpli/asis-tobe",
+      "installation_url": "https://github.com/chordpli/asis-tobe#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Atlas Cloud Skills",
       "displayName": "Atlas Cloud Skills",
       "description": "Agent Skills for Claude Code, Codex and Gemini CLI that generate images, videos and audio (Seedance, Kling, Wan, Seedream, Flux) and call OpenAI-compatible LLMs through one Atlas Cloud API key",
@@ -12375,6 +12425,22 @@
       "url": "https://github.com/questionpunk/research-skills",
       "installation_url": "https://github.com/questionpunk/research-skills#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "Raphael Visual Skills",
+      "displayName": "Raphael Visual Skills",
+      "description": "MIT-licensed Agent Skills and Claude Code plugin with a zero-dependency offline Node.js auditor (`og-social-card-audit`) for OpenGraph/Twitter social cards, favicon/PWA icon matrices, and `>500 KB` LCP images, plus deterministic HEX-locked visual and video storyboard prompt workflows",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "RaphaelAI-OpenLab",
+      "repo": "raphael-agent-skills",
+      "url": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills",
+      "installation_url": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Ratatui Skill",
@@ -19252,6 +19318,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "nextshift",
+      "displayName": "nextshift",
+      "description": "Claude Code plugin that hands work over between sessions like a shift change: a Markdown state file in the repo, a resume briefing injected at session start, and automatic log checkpoints before compaction and at session end",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "NoxDuo",
+      "repo": "nextshift",
+      "url": "https://github.com/NoxDuo/nextshift",
+      "install_url": "https://raw.githubusercontent.com/NoxDuo/nextshift/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "Nibbl",
       "displayName": "Nibbl",
       "description": "Tamagotchi-style pixel pet for Claude Code that lives in a band above the prompt via function hooks and reacts to tool calls, passing checks, and commits",
@@ -23390,6 +23472,22 @@
       "url": "https://github.com/ij8055563-wq/Autocat-mec",
       "installation_url": "https://github.com/ij8055563-wq/Autocat-mec#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "Automata",
+      "displayName": "Automata",
+      "description": "MCP server: scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "ju-li",
+      "repo": "automata-mcp",
+      "url": "https://github.com/ju-li/automata-mcp",
+      "installation_url": "https://github.com/ju-li/automata-mcp#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Autotouch AI",

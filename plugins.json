@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-15",
-  "total": 2298,
+  "last_updated": "2026-12-16",
+  "total": 2304,
   "platforms": [
     "codex",
     "grok",
@@ -1981,6 +1981,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "hopper-documentation",
+      "url": "https://github.com/jonathanpah/hopper-documentation",
+      "owner": "jonathanpah",
+      "repo": "hopper-documentation",
+      "description": "Writes 7 Markdown documents per Codex conversation, including decisions, pending items and a handoff for the next session, through `codex exec` with your signed-in account and outside the session's context.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/jonathanpah/hopper-documentation/HEAD/hopper-documentation/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "commercial_candidate": false
+    },
+    {
       "name": "HOTL Plugin",
       "url": "https://github.com/yimwoo/hotl-plugin",
       "owner": "yimwoo",
@@ -2966,6 +2981,23 @@
         "codex"
       ],
       "commercial_candidate": false
+    },
+    {
+      "name": "QuorumProof Verify",
+      "url": "https://github.com/Quorum-Proof/quorumproof-verify",
+      "owner": "Quorum-Proof",
+      "repo": "quorumproof-verify",
+      "description": "Offline MIT-licensed SHA-256 and optional Ed25519 release evidence verifier and .NET vs SQL Server rounding drift CLI with a free read-only MCP endpoint.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "install_url": "https://raw.githubusercontent.com/Quorum-Proof/quorumproof-verify/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/Quorum-Proof/quorumproof-verify#readme"
     },
     {
       "name": "RAG Reviewer",
@@ -9609,6 +9641,21 @@
       ]
     },
     {
+      "name": "asis-tobe",
+      "url": "https://github.com/chordpli/asis-tobe",
+      "owner": "chordpli",
+      "repo": "asis-tobe",
+      "description": "Agent Skill for Claude Code that turns a PR, branch, working tree, or multi-repo change into one HTML page comparing AS-IS and TO-BE for each changed layer (data, API payload, server behavior, screenshots), with a compatibility verdict against the released app version, a rollback check, and the rollout order",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/chordpli/asis-tobe#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Atlas Cloud Skills",
       "url": "https://github.com/AtlasCloudAI/atlas-cloud-skills",
       "owner": "AtlasCloudAI",
@@ -11629,6 +11676,21 @@
       "platform": "agent-skills",
       "installation_url": "https://github.com/questionpunk/research-skills#readme",
       "commercial_candidate": true,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "Raphael Visual Skills",
+      "url": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills",
+      "owner": "RaphaelAI-OpenLab",
+      "repo": "raphael-agent-skills",
+      "description": "MIT-licensed Agent Skills and Claude Code plugin with a zero-dependency offline Node.js auditor (`og-social-card-audit`) for OpenGraph/Twitter social cards, favicon/PWA icon matrices, and `>500 KB` LCP images, plus deterministic HEX-locked visual and video storyboard prompt workflows",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills#readme",
+      "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
       ]
@@ -18055,6 +18117,21 @@
       ]
     },
     {
+      "name": "nextshift",
+      "url": "https://github.com/NoxDuo/nextshift",
+      "owner": "NoxDuo",
+      "repo": "nextshift",
+      "description": "Claude Code plugin that hands work over between sessions like a shift change: a Markdown state file in the repo, a resume briefing injected at session start, and automatic log checkpoints before compaction and at session end",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/NoxDuo/nextshift/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Nibbl",
       "url": "https://github.com/nuromirzak/nibbl",
       "owner": "nuromirzak",
@@ -21913,6 +21990,21 @@
       "platform": "mcp",
       "installation_url": "https://github.com/ij8055563-wq/Autocat-mec#readme",
       "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "Automata",
+      "url": "https://github.com/ju-li/automata-mcp",
+      "owner": "ju-li",
+      "repo": "automata-mcp",
+      "description": "MCP server: scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/ju-li/automata-mcp#readme",
+      "commercial_candidate": false,
       "ecosystems": [
         "mcp"
       ]
