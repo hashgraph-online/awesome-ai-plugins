@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-16",
-  "total": 2305,
+  "total": 2308,
   "platforms": [
     "codex",
     "grok",
@@ -9667,6 +9667,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/chordpli/asis-tobe#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "AtAt Skills",
+      "url": "https://github.com/xinyao27/atat-skill",
+      "owner": "xinyao27",
+      "repo": "atat-skill",
+      "description": "MIT-licensed Agent Skills, Claude Code plugin, Codex plugin, and Antigravity plugin giving Mac agents controlled window and scrolling screenshots, clipboard history, Finder context, Accessibility/OCR app control, and local Git memory via the `atat` CLI",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/xinyao27/atat-skill#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -23861,6 +23876,17 @@
       ]
     },
     {
+      "name": "FullEnrich MCP",
+      "url": "https://github.com/FullEnrich/fullenrich-mcp",
+      "owner": "FullEnrich",
+      "repo": "fullenrich-mcp",
+      "description": "Find B2B contacts and get verified work emails and phone numbers from 20+ providers, right inside your AI agent",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/FullEnrich/fullenrich-mcp#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "FXMacroData",
       "url": "https://github.com/fxmacrodata/claude-plugin-fxmacrodata",
       "owner": "fxmacrodata",
@@ -29836,8 +29862,12 @@
       "description": "Claude Code plugin for the RankControl CLI: plan, write and publish SEO articles to your own CMS, then check Google rankings, site traffic and AI citations from the terminal",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/rankcontrol/rankcontrol#readme",
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/rankcontrol/rankcontrol/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "RAPR AI",
@@ -30833,6 +30863,17 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/usenetstate/statsnet-mcp#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "stdioshield",
+      "url": "https://github.com/sabtain05/stdioshield",
+      "owner": "sabtain05",
+      "repo": "stdioshield",
+      "description": "Stdout firewall for Node.js MCP, LSP, and JSON-RPC 2.0 stdio servers",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/sabtain05/stdioshield#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Substack MCP",
