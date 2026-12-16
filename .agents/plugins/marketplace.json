@@ -3049,6 +3049,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Pragmatic DevX",
+      "displayName": "Pragmatic DevX",
+      "description": "AI-SDLC workflows for planning, specs, implementation, pull request review, and software diagnosis.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "rvfvazquez",
+      "repo": "pragmatic-devx-plugin",
+      "url": "https://github.com/rvfvazquez/pragmatic-devx-plugin",
+      "install_url": "https://raw.githubusercontent.com/rvfvazquez/pragmatic-devx-plugin/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "Praxis",
       "displayName": "Praxis",
       "description": "Intent-driven workflow skills for coding agents: describe what done looks like, not the steps. Triage-first design keeps token costs low across design, TDD, debug, review, and release.",
@@ -7151,12 +7167,14 @@
       "source": "awesome-ai-plugins",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
       "owner": "magichourhq",
       "repo": "skills",
       "url": "https://github.com/magichourhq/skills",
       "install_url": "https://raw.githubusercontent.com/magichourhq/skills/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/magichourhq/skills#readme",
       "commercial_candidate": false
     },
     {
@@ -11709,6 +11727,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "mad-science",
+      "displayName": "mad-science",
+      "description": "Sixteen Agent Skills that make coding agents run hypothesis-driven data science and ML experiments, from a falsifiable hypothesis to reviewed, reproducible Jupyter notebooks",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "samuhs",
+      "repo": "mad-science",
+      "url": "https://github.com/samuhs/mad-science",
+      "installation_url": "https://github.com/samuhs/mad-science#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "mailpassed",
       "displayName": "mailpassed",
       "description": "Four Agent Skills, packaged as a Claude Code plugin, that check SPF, DKIM, DMARC, DNSSEC and CAA records from live DNS, decode email bounce errors, and move Microsoft 365 printers and apps off SMTP AUTH Basic authentication",
@@ -12557,9 +12591,25 @@
       "commercial_candidate": false
     },
     {
+      "name": "rds-pg14-audit",
+      "displayName": "rds-pg14-audit",
+      "description": "Agent Skill that scans Terraform, CDK, CloudFormation or describe-db-instances JSON for AWS RDS PostgreSQL 11 to 14 instances and estimates Extended Support surcharges after 1 March 2027",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "stephanet88",
+      "repo": "rds-pg14-audit",
+      "url": "https://github.com/stephanet88/rds-pg14-audit",
+      "installation_url": "https://github.com/stephanet88/rds-pg14-audit#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "relica",
       "displayName": "relica",
-      "description": "Agent skill providing version-exact Relica query builder documentation, a code audit script, and upgrade guidance",
+      "description": "Agent skill and Claude Code plugin for Relica, a zero-dependency, type-safe Go SQL query builder (PostgreSQL, MySQL, SQLite) and successor to ozzo-dbx: version-exact API docs for the Model and Expression APIs, upsert, transactions and struct scanning, best practices for working with the library, an audit script for real-world mistakes and the v0.20.0 breaking changes, and upgrade guidance",
       "category": "Agent Skills",
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
@@ -12810,6 +12860,22 @@
       "repo": "shipvet",
       "url": "https://github.com/bradley0710/shipvet",
       "installation_url": "https://github.com/bradley0710/shipvet#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "shopify-jan1-audit",
+      "displayName": "shopify-jan1-audit",
+      "description": "Agent Skill that audits a Shopify app repository for 1 January 2027 compliance blockers including legacy install flow, the 30-origin network_access cap, webhook API versions, GDPR topics and expiring offline tokens",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "stephanet88",
+      "repo": "shopify-jan1-audit",
+      "url": "https://github.com/stephanet88/shopify-jan1-audit",
+      "installation_url": "https://github.com/stephanet88/shopify-jan1-audit#readme",
       "commercial_candidate": false
     },
     {
@@ -13261,6 +13327,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "USPS Physical Mail & Handwritten Letters MCP",
+      "displayName": "USPS Physical Mail & Handwritten Letters MCP",
+      "description": "Zero-API-key Agent Skill (`skills/usps-physical-mail/SKILL.md`), multi-client plugin, and Streamable HTTP/stdio MCP server (`https://mcpmails.com/mcp/physical`, 17 tools) for sending real USPS letters ($2.49), Handwritten Letters ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "FlicLabs",
+      "repo": "usps-mail-mcp",
+      "url": "https://github.com/FlicLabs/usps-mail-mcp",
+      "installation_url": "https://github.com/FlicLabs/usps-mail-mcp#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "vaultcraft",
       "displayName": "vaultcraft",
       "description": "Agent Skill and plugin for Claude Code, Codex and Cursor that turns slides, notes and papers into a linked Obsidian knowledge vault with atomic notes",
@@ -13451,6 +13533,22 @@
       "url": "https://github.com/tubeagentkit/youtube-transcript-skills",
       "installation_url": "https://github.com/tubeagentkit/youtube-transcript-skills#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "Zebracat",
+      "displayName": "Zebracat",
+      "description": "Ten Agent Skills and a hosted MCP server for Claude Code, Codex, Cursor and Gemini CLI that turn ideas, scripts, links or product pages into finished AI videos with voiceover and captions, quoting the exact price before anything is generated",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "zebracatai",
+      "repo": "skills",
+      "url": "https://github.com/zebracatai/skills",
+      "installation_url": "https://github.com/zebracatai/skills#readme",
+      "commercial_candidate": true
     },
     {
       "name": "Zitieku Print",
@@ -14646,6 +14744,22 @@
       "repo": "atelier",
       "url": "https://github.com/pdcgomes/atelier",
       "install_url": "https://raw.githubusercontent.com/pdcgomes/atelier/HEAD/plugin/claude-code/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Attachment Memory",
+      "displayName": "Attachment Memory",
+      "description": "Keeps a short local note for every screenshot, file and link you share, so later Claude Code and Codex sessions still know what it showed and what was decided",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "hulagerushikesh",
+      "repo": "attachment-memory",
+      "url": "https://github.com/hulagerushikesh/attachment-memory",
+      "install_url": "https://raw.githubusercontent.com/hulagerushikesh/attachment-memory/HEAD/plugin/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -16927,6 +17041,18 @@
       "repo": "flexviz",
       "url": "https://github.com/flex-analytics/flexviz",
       "install_url": "https://raw.githubusercontent.com/flex-analytics/flexviz/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Flight Recorder",
+      "displayName": "Flight Recorder",
+      "description": "Google Antigravity plugin that shows what's actually happening under the hood of your sessions\u2014revealing which plugins, skills, tools, and models drive token burn, prompt cache carry, context compactions, and slow turns",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "fmedery",
+      "repo": "antigravity-plugin-flight-recorder",
+      "url": "https://github.com/fmedery/antigravity-plugin-flight-recorder",
+      "installation_url": "https://github.com/fmedery/antigravity-plugin-flight-recorder#readme",
       "commercial_candidate": false
     },
     {
@@ -24058,6 +24184,18 @@
       "repo": "busabase",
       "url": "https://github.com/busabase/busabase",
       "installation_url": "https://github.com/busabase/busabase#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Cactus",
+      "displayName": "Cactus",
+      "description": "Runs Claude Code or Codex in a devcontainer with short-lived, read-only AWS credentials, just-in-time permission requests and a CloudTrail-based activity monitor",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "owner": "f-lucini",
+      "repo": "Cactus",
+      "url": "https://github.com/f-lucini/Cactus",
+      "installation_url": "https://github.com/f-lucini/Cactus#readme",
       "commercial_candidate": false
     },
     {
