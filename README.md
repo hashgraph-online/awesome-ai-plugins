@@ -152,6 +152,7 @@ Native plugins for the Herdr agent multiplexer. Herdr plugins declare their acti
 
 Individually installable Agent Skills collections, rather than one client-specific plugin bundle.
 
+- [AU Compliance MCP & Skill Kit](https://github.com/jeremy665/au-compliance-mcp) - MIT-licensed Australian Privacy Act APP 1.7-1.9 ADM, ATO Mod-89 ABN & 10% GST, and 8-state call-recording audit skill bundled with a zero-auth Streamable HTTP MCP server (`https://theaiconsultancy.com.au/api/mcp`) and docs (`https://theaiconsultancy.com.au/mcp-server/`).
 - [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Thirteen Agent Skills that plan the work before coding and verify it with real tests and bounded formal checks before calling it done, for Claude Code, Cursor, Codex and Grok.
 - [97](https://github.com/oribarilan/97) - Agent skills distilled from established programming practice that load at decision points like refactoring, testing, API design, and code review, packaged as a plugin for Claude Code, GitHub Copilot CLI, and OpenCode.
 - [A7s Analytics](https://github.com/A7s-AI/a7s) - MIT-licensed Agent Skill and cross-client plugin with a 41-tool remote MCP server (`https://a7s.ai/mcp`) for installing `<2 KB` web & AI analytics, running two-stage migrations from GA4/Plausible/Umami/Fathom/Matomo, and auditing AI crawlers, Google Search Console SEO radars, Cloudflare edge errors, and first-touch revenue.
