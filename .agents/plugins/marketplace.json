@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -10401,6 +10401,22 @@
       "commercial_candidate": true
     },
     {
+      "name": "AU Compliance MCP & Skill Kit",
+      "displayName": "AU Compliance MCP & Skill Kit",
+      "description": "MIT-licensed Australian Privacy Act APP 1.7-1.9 ADM, ATO Mod-89 ABN & 10% GST, and 8-state call-recording audit skill bundled with a zero-auth Streamable HTTP MCP server (`https://theaiconsultancy.com.au/api/mcp`) and docs (`https://theaiconsultancy.com.au/mcp-server/`)",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "jeremy665",
+      "repo": "au-compliance-mcp",
+      "url": "https://github.com/jeremy665/au-compliance-mcp",
+      "installation_url": "https://github.com/jeremy665/au-compliance-mcp#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "Auto Poster AI",
       "displayName": "Auto Poster AI",
       "description": "Seven Agent Skills plus the hosted Auto Poster AI MCP server for drafting, scheduling, publishing and analyzing social media posts on Instagram, TikTok, LinkedIn, X and more; also ships Claude Code, Cursor, Grok and Gemini CLI manifests",
@@ -12046,6 +12062,22 @@
       "repo": "antigravity-mobile",
       "url": "https://github.com/GHSaiMo/antigravity-mobile",
       "installation_url": "https://github.com/GHSaiMo/antigravity-mobile#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Murrow: podcast production skills",
+      "displayName": "Murrow: podcast production skills",
+      "description": "Four Agent Skills (also packaged as a Claude Code plugin with two background agents) that take a podcast episode from guest research to release: guest notes and checked interview questions, a local Whisper transcript, cuts planned from the transcript with a reason for each, a -16 LUFS mp3 and a check of the RSS feed",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "ilenkov4you",
+      "repo": "murrow-podcast-production-skills",
+      "url": "https://github.com/ilenkov4you/murrow-podcast-production-skills",
+      "installation_url": "https://github.com/ilenkov4you/murrow-podcast-production-skills#readme",
       "commercial_candidate": false
     },
     {
@@ -16344,6 +16376,22 @@
       "repo": "craft",
       "url": "https://github.com/drobins25/craft",
       "install_url": "https://raw.githubusercontent.com/drobins25/craft/HEAD/plugins/craft/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Crawler",
+      "displayName": "Crawler",
+      "description": "MCP server: read-only code recon for AI agents that answers a lookup in one call with a folder map of classes and functions with line numbers, one method with every call site, or an exact line range",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "YaroslavKupriyanov",
+      "repo": "Crawler",
+      "url": "https://github.com/YaroslavKupriyanov/Crawler",
+      "installation_url": "https://github.com/YaroslavKupriyanov/Crawler#readme",
       "commercial_candidate": false
     },
     {
@@ -26105,6 +26153,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Guaardvark",
+      "displayName": "Guaardvark",
+      "description": "Claude Code plugin and MCP server for a self-hosted AI studio that runs on your own GPU: images, video, music videos, voice, LoRA training and local document search, each with an agent skill naming its tool",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "guaardvark",
+      "repo": "guaardvark",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "install_url": "https://raw.githubusercontent.com/guaardvark/guaardvark/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "GymLog",
       "displayName": "GymLog",
       "description": "MCP server: hosted (not open source) OAuth connector for the GymLog strength-training log that lets an AI assistant read workouts, lift history and records, plan sessions with target weights, and log or import workouts, with per-permission consent and 30-day undo in the app",
@@ -31509,6 +31573,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Orbtile Plugins",
+      "displayName": "Orbtile Plugins",
+      "description": "Claude Code, Codex, Antigravity, and ZCode plugins for Orbtile that connect agent sessions to the Orbtile desktop app with live hooks and an embedded Orbtile pad, for answering local requests from a Logitech MX Creative Keypad, Elgato Stream Deck MK.2, iPhone, or Android phone",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "Orbtile",
+      "repo": "orbtile-plugins",
+      "url": "https://github.com/Orbtile/orbtile-plugins",
+      "installation_url": "https://github.com/Orbtile/orbtile-plugins#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "OrcaReplay",
       "displayName": "OrcaReplay",
       "description": "MCP server: record and replay coding-agent runs, exposing recorded traces for offline inspection",
@@ -36116,6 +36196,22 @@
       "repo": "opencode-goal-plugin",
       "url": "https://github.com/prevalentWare/opencode-goal-plugin",
       "installation_url": "https://github.com/prevalentWare/opencode-goal-plugin#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "opencode-honcho",
+      "displayName": "opencode-honcho",
+      "description": "OpenCode V1 and V2 plugin that gives the agent persistent Honcho memory across sessions and restarts, saving each conversation, adding the user's profile at session start, and providing `honcho_*` recall tools and a `honcho-memory` skill",
+      "category": "OpenCode Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "opencode",
+      "ecosystems": [
+        "opencode"
+      ],
+      "owner": "plastic-labs",
+      "repo": "opencode-honcho",
+      "url": "https://github.com/plastic-labs/opencode-honcho",
+      "installation_url": "https://github.com/plastic-labs/opencode-honcho#readme",
       "commercial_candidate": false
     },
     {
