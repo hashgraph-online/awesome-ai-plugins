@@ -1781,6 +1781,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [OpenProject Codex](https://github.com/varaprasadreddy9676/openproject-codex-plugin) - OpenProject integration for Codex with project, team, work package, bulk workflow, boards, wiki, meeting, attachment, and reporting support.
 - [OpenZine](https://github.com/JosssphZhou/openzine) - Agent skill for Claude Code and Codex that turns a PDF or a folder of page images into a page-turning 3D booklet, saved as one offline HTML file.
 - [Ophis](https://github.com/ophis-fi/skills) - Onchain token swaps for Codex via the hosted Ophis MCP server, MEV-protected and gasless, built on CoW Protocol.
+- [Orbtile Plugins](https://github.com/Orbtile/orbtile-plugins) - Claude Code, Codex, Antigravity, and ZCode plugins for Orbtile that connect agent sessions to the Orbtile desktop app with live hooks and an embedded Orbtile pad, for answering local requests from a Logitech MX Creative Keypad, Elgato Stream Deck MK.2, iPhone, or Android phone.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - MCP server: record and replay coding-agent runs, exposing recorded traces for offline inspection.
 - [OrgX](https://github.com/useorgx/orgx-codex-plugin) - MCP access and initiative-aware skills for organizational workflows.
 - [orionbelt-analytics](https://github.com/ralforion/orionbelt-analytics) - MCP server: analyzes database schemas, generates RDF/OWL ontologies with SQL mappings, and validates Text-to-SQL with fan-trap detection.
