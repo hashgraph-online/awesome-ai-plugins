@@ -10849,6 +10849,22 @@
       "commercial_candidate": true
     },
     {
+      "name": "Cublet",
+      "displayName": "Cublet",
+      "description": "Standalone Rust MCP server and agent skill (`skills/cublet/SKILL.md`) for diagnosing macOS disk usage, System Data growth, and safely reclaiming verified rebuildable caches",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "Undertone0809",
+      "repo": "Cublet",
+      "url": "https://github.com/Undertone0809/Cublet",
+      "installation_url": "https://github.com/Undertone0809/Cublet#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "CutWater",
       "displayName": "CutWater",
       "description": "Agent skill that audits GitHub repositories and guides issue-first development from branches and commits to pull requests",
@@ -12049,6 +12065,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Mova UI",
+      "displayName": "Mova UI",
+      "description": "Agent skill (`skills/mova-ui/SKILL.md`) and 220+ MIT-licensed React motion components with zero Tailwind config and an offline source-copy CLI",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "Undertone0809",
+      "repo": "mova-ui",
+      "url": "https://github.com/Undertone0809/mova-ui",
+      "installation_url": "https://github.com/Undertone0809/mova-ui#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Multigravity",
       "displayName": "Multigravity",
       "description": "Bundled setup Agent Skill (`multigravity-setup`) plus an MIT-licensed local Go gateway (`mgy`) and native iOS, Android, and Web companion for controlling Google Antigravity coding agents over LAN or zero-knowledge E2EE relay with APNs lock-screen approvals, Live Activities, and quota widgets",
@@ -12673,6 +12705,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "reask",
+      "displayName": "reask",
+      "description": "Agent Skill that makes a coding agent explain and ask again a question you cannot answer, as a self-contained briefing with the context you lost, each option's pros and cons and a recommendation that says how sure it is, for Claude Code, Codex, Cursor and Gemini CLI",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "Nezhinskiy",
+      "repo": "reask",
+      "url": "https://github.com/Nezhinskiy/reask",
+      "installation_url": "https://github.com/Nezhinskiy/reask#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "relica",
       "displayName": "relica",
       "description": "Agent skill and Claude Code plugin for Relica, a zero-dependency, type-safe Go SQL query builder (PostgreSQL, MySQL, SQLite) and successor to ozzo-dbx: version-exact API docs for the Model and Expression APIs, upsert, transactions and struct scanning, best practices for working with the library, an audit script for real-world mistakes and the v0.20.0 breaking changes, and upgrade guidance",
@@ -12735,6 +12783,22 @@
       "url": "https://github.com/RevylAI/revyl-cli",
       "installation_url": "https://github.com/RevylAI/revyl-cli#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "Robosled",
+      "displayName": "Robosled",
+      "description": "Agent Skill and Claude Code / Codex hook for a memory-aware queue that starts the tests and builds parallel coding agents run when the machine has the memory for them, so they do not freeze it",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "robosled",
+      "repo": "robosled",
+      "url": "https://github.com/robosled/robosled",
+      "installation_url": "https://github.com/robosled/robosled#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Routine Cleanup",
@@ -13102,6 +13166,22 @@
       "repo": "slideshow-skill",
       "url": "https://github.com/eduardo-de-bastiani/slideshow-skill",
       "installation_url": "https://github.com/eduardo-de-bastiani/slideshow-skill#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "snagbook",
+      "displayName": "snagbook",
+      "description": "Agent Skills and a CLI that keep bugs and tech debt as plain Markdown files in your repository, so a coding agent files what it should not fix right now and proposes the open entries its next change could close",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "SnagBook",
+      "repo": "snagbook",
+      "url": "https://github.com/SnagBook/snagbook",
+      "installation_url": "https://github.com/SnagBook/snagbook#readme",
       "commercial_candidate": false
     },
     {
@@ -22441,6 +22521,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "traceroot for Claude Code",
+      "displayName": "traceroot for Claude Code",
+      "description": "Claude Code plugin that records each conversation turn as a trace in traceroot, with the LLM call, tool calls, token usage and nested sub-agents grouped by session",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "traceroot-ai",
+      "repo": "traceroot-claude-code-plugin",
+      "url": "https://github.com/traceroot-ai/traceroot-claude-code-plugin",
+      "install_url": "https://raw.githubusercontent.com/traceroot-ai/traceroot-claude-code-plugin/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "traceway",
       "displayName": "traceway",
       "description": "Agent skills that instrument repositories with Traceway OpenTelemetry monitoring and query production exceptions, logs, endpoints, and metrics",
@@ -23415,18 +23511,6 @@
       "repo": "agentweb-mcp",
       "url": "https://github.com/AgentWeb-Labs/agentweb-mcp",
       "installation_url": "https://github.com/AgentWeb-Labs/agentweb-mcp#readme",
-      "commercial_candidate": false
-    },
-    {
-      "name": "aginxbrowser",
-      "displayName": "aginxbrowser",
-      "description": "Rust MCP server and HTTP service that lets agents fetch JS-rendered or protected pages as clean markdown, meta-search 14 engines, screenshot, and run persistent logged-in sessions \u2014 each session exposes a live view URL so a human can watch and take over with the mouse",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "owner": "yinnho",
-      "repo": "aginxbrowser",
-      "url": "https://github.com/yinnho/aginxbrowser",
-      "installation_url": "https://github.com/yinnho/aginxbrowser#readme",
       "commercial_candidate": false
     },
     {
@@ -25158,6 +25242,18 @@
       "commercial_candidate": true
     },
     {
+      "name": "Diting",
+      "displayName": "Diting",
+      "description": "Apache-2.0 single-binary Rust + V8 web and information engine (zero Chromium, zero Node.js) with a built-in 15-tool MCP stdio server (`diting mcp`), drop-in Firecrawl v1/v2 API, Playwright CDP, native WebMCP, citation Markdown/RAG chunks, 21-engine meta-search, and persistent sessions with live view",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "owner": "yinnho",
+      "repo": "diting",
+      "url": "https://github.com/yinnho/diting",
+      "installation_url": "https://github.com/yinnho/diting#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "DiviOps",
       "displayName": "DiviOps",
       "description": "MCP server and authoring skills for building and editing native Divi 5 pages on WordPress with AI assistants",
@@ -26075,6 +26171,22 @@
       "url": "https://github.com/huynhtanan/google-hotels-mcp",
       "installation_url": "https://github.com/huynhtanan/google-hotels-mcp#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "govcon-mcp-server",
+      "displayName": "govcon-mcp-server",
+      "description": "MCP server: standalone MIT-licensed Python stdio server for querying SAM.gov contract opportunities, USASpending federal awards, EU TED procurement tenders, and the US Federal Register with no API key required, runnable via `uvx` or GHCR Docker (`ghcr.io/bergvictor/govcon-mcp-server:0.1.0`) and listed in the Official MCP Registry as `io.github.bergvictor/govcon-mcp-server`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "bergvictor",
+      "repo": "govcon-mcp-server",
+      "url": "https://github.com/bergvictor/govcon-mcp-server",
+      "installation_url": "https://github.com/bergvictor/govcon-mcp-server#readme",
+      "commercial_candidate": true
     },
     {
       "name": "GPT-6 Astra Outbound System",
@@ -32732,6 +32844,22 @@
       "repo": "sec-edgar-mcp-server",
       "url": "https://github.com/bergvictor/sec-edgar-mcp-server",
       "installation_url": "https://github.com/bergvictor/sec-edgar-mcp-server#readme",
+      "commercial_candidate": true
+    },
+    {
+      "name": "secops-mcp-server",
+      "displayName": "secops-mcp-server",
+      "description": "MCP server: standalone MIT-licensed Python stdio server for querying CISA KEV, NIST NVD CVE 2.0, SEC EDGAR 8-K Item 1.05 cyber disclosures, OFAC SDN and crypto sanctions via US ITA CSL, and domain SPF/DMARC/MX records via Cloudflare DoH with no API key required, runnable via `uvx` or GHCR Docker (`ghcr.io/bergvictor/secops-mcp-server:0.1.0`) and listed in the Official MCP Registry as `io.github.bergvictor/secops-mcp-server`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "bergvictor",
+      "repo": "secops-mcp-server",
+      "url": "https://github.com/bergvictor/secops-mcp-server",
+      "installation_url": "https://github.com/bergvictor/secops-mcp-server#readme",
       "commercial_candidate": true
     },
     {
