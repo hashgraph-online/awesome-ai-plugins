@@ -21654,6 +21654,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "shell-guard",
+      "displayName": "shell-guard",
+      "description": "Claude Code plugin whose PreToolUse hook denies destructive shell commands (recursive deletes of a root or `.git`, force pushes, `curl | sh`, `terraform destroy`) and asks first on risky ones (`git reset --hard`, `npm publish`), even when they are written as `/bin/rm`, behind `sudo` or `env`, or inside `bash -c`, `cmd /c`, `powershell -Command` or `$( )`, as one Node.js script with no dependencies",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "machinebout",
+      "repo": "pretooluse-shell-guard",
+      "url": "https://github.com/machinebout/pretooluse-shell-guard",
+      "install_url": "https://raw.githubusercontent.com/machinebout/pretooluse-shell-guard/HEAD/plugin/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "Shrike",
       "displayName": "Shrike",
       "description": "Claude Code plugin for the Shrike desktop app that shows your agent what your web app actually did on each click (the code path, real values, queries and errors), so it fixes from what ran instead of guessing; every code change waits for your approval in Shrike",
@@ -22982,6 +22998,22 @@
       "repo": "gemini-voice-mic",
       "url": "https://github.com/PrySky-Labs/gemini-voice-mic",
       "install_url": "https://raw.githubusercontent.com/PrySky-Labs/gemini-voice-mic/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Vynix MCP",
+      "displayName": "Vynix MCP",
+      "description": "MCP server: gives coding agents website bug reports with screenshots, page context, and diagnostics for triage",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "UseVynix",
+      "repo": "vynix-mcp",
+      "url": "https://github.com/UseVynix/vynix-mcp",
+      "installation_url": "https://github.com/UseVynix/vynix-mcp#readme",
       "commercial_candidate": false
     },
     {

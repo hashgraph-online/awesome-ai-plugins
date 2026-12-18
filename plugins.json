@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-18",
-  "total": 2358,
+  "total": 2360,
   "platforms": [
     "codex",
     "grok",
@@ -20295,6 +20295,21 @@
       ]
     },
     {
+      "name": "shell-guard",
+      "url": "https://github.com/machinebout/pretooluse-shell-guard",
+      "owner": "machinebout",
+      "repo": "pretooluse-shell-guard",
+      "description": "Claude Code plugin whose PreToolUse hook denies destructive shell commands (recursive deletes of a root or `.git`, force pushes, `curl | sh`, `terraform destroy`) and asks first on risky ones (`git reset --hard`, `npm publish`), even when they are written as `/bin/rm`, behind `sudo` or `env`, or inside `bash -c`, `cmd /c`, `powershell -Command` or `$( )`, as one Node.js script with no dependencies",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/machinebout/pretooluse-shell-guard/HEAD/plugin/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Shrike",
       "url": "https://github.com/SumantxD/shrike",
       "owner": "SumantxD",
@@ -21537,6 +21552,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "Vynix MCP",
+      "url": "https://github.com/UseVynix/vynix-mcp",
+      "owner": "UseVynix",
+      "repo": "vynix-mcp",
+      "description": "MCP server: gives coding agents website bug reports with screenshots, page context, and diagnostics for triage",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/UseVynix/vynix-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
