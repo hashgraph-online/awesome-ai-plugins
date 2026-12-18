@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-18",
-  "total": 2363,
+  "total": 2369,
   "platforms": [
     "codex",
     "grok",
@@ -11597,6 +11597,21 @@
       ]
     },
     {
+      "name": "OpenCode Free-Model Subagent",
+      "url": "https://github.com/offx-zinth/opencode-subagent-skill",
+      "owner": "offx-zinth",
+      "repo": "opencode-subagent-skill",
+      "description": "Universal Agent Skill and Antigravity plugin bundle that delegates coding execution to dynamically discovered free OpenCode models while the primary AI handles reasoning, architecture, and review",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/offx-zinth/opencode-subagent-skill#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "OpenPlaceRules",
       "url": "https://github.com/openplacerules/openplacerules.github.io",
       "owner": "openplacerules",
@@ -15762,6 +15777,21 @@
       ]
     },
     {
+      "name": "dev-swarm",
+      "url": "https://github.com/joshuadarron/claude-plugins",
+      "owner": "joshuadarron",
+      "repo": "claude-plugins",
+      "description": "Claude Code skill that sizes an agent team to the task, defaulting to a single agent and fanning out to worktree workers only when the work splits into tasks with disjoint files and runnable checks",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/joshuadarron/claude-plugins/HEAD/plugins/dev-swarm/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Development Skills",
       "url": "https://github.com/reidemeister94/development-skills",
       "owner": "reidemeister94",
@@ -18160,6 +18190,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/PCIRCLE-AI/memesh/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ]
+    },
+    {
+      "name": "memhole",
+      "url": "https://github.com/nanafy/memhole",
+      "owner": "nanafy",
+      "repo": "memhole",
+      "description": "Local shared memory plugin and MCP server for Claude Code, Codex, Antigravity, pi, and opencode that indexes raw chats, notes, and PDFs into one local SQLite database with hybrid semantic and BM25 search",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/nanafy/memhole/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
         "codex"
@@ -22233,6 +22278,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/syedair/ai-memory-skill#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "ai-search-geo-mcp-server",
+      "url": "https://github.com/bergvictor/ai-search-geo-mcp-server",
+      "owner": "bergvictor",
+      "repo": "ai-search-geo-mcp-server",
+      "description": "MCP server: standalone MIT-licensed Python stdio server for auditing AI search and GEO readiness across robots.txt AI crawlers, llms.txt, llms-full.txt, sitemaps, and Schema.org JSON-LD with no API key required, runnable via `uvx` or GHCR Docker (`ghcr.io/bergvictor/ai-search-geo-mcp-server:0.1.0`) and listed in the Official MCP Registry as `io.github.bergvictor/ai-search-geo-mcp-server`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/bergvictor/ai-search-geo-mcp-server#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
     },
     {
       "name": "Akii: SEO & AI Search Optimizer",
@@ -30254,6 +30314,35 @@
       "commercial_candidate": true,
       "ecosystems": [
         "mcp"
+      ]
+    },
+    {
+      "name": "podcast-rss-mcp-server",
+      "url": "https://github.com/bergvictor/podcast-rss-mcp-server",
+      "owner": "bergvictor",
+      "repo": "podcast-rss-mcp-server",
+      "description": "MCP server: standalone MIT-licensed Python stdio server for searching public podcasts via Apple iTunes (with fyyd fallback) and parsing RSS 2.0 feeds, contacts, episodes, and publishing cadence with no API key required, runnable via `uvx` or GHCR Docker (`ghcr.io/bergvictor/podcast-rss-mcp-server:0.1.0`) and listed in the Official MCP Registry as `io.github.bergvictor/podcast-rss-mcp-server`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/bergvictor/podcast-rss-mcp-server#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "PodLocal",
+      "url": "https://github.com/JinghaoZhao/podlocal",
+      "owner": "JinghaoZhao",
+      "repo": "podlocal",
+      "description": "Local-first podcast player and AI knowledge studio (native SwiftUI macOS/iOS app, Docker Web UI, CLI, and bundled `SKILL.md`) with 75x real-time Apple Silicon MLX speech-to-text, CoreML speaker diarization, cited library Q&A, and 10+ PKM exporters",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "standalone",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "standalone"
       ]
     },
     {
