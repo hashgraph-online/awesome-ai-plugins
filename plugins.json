@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-18",
-  "total": 2360,
+  "total": 2363,
   "platforms": [
     "codex",
     "grok",
@@ -20280,6 +20280,21 @@
       ]
     },
     {
+      "name": "setup-lint",
+      "url": "https://github.com/machinebout/claude-setup-lint",
+      "owner": "machinebout",
+      "repo": "claude-setup-lint",
+      "description": "Claude Code plugin with a read-only MCP server and a `/setup-lint:check-setup` skill that check a project's `.mcp.json`, the permission rules in `settings.json`, subagent files and `SKILL.md` files for mistakes that fail quietly (a server that never loads, a rule that matches nothing, a file Claude Code skips), in JavaScript with no dependencies",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/machinebout/claude-setup-lint/HEAD/plugin/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Shadowclone",
       "url": "https://github.com/theonly1me/shadowclone",
       "owner": "theonly1me",
@@ -31220,6 +31235,21 @@
       ]
     },
     {
+      "name": "shopify-storefront-mcp-server",
+      "url": "https://github.com/bergvictor/shopify-storefront-mcp-server",
+      "owner": "bergvictor",
+      "repo": "shopify-storefront-mcp-server",
+      "description": "MCP server: standalone MIT-licensed Python stdio server for inspecting public Shopify storefront products, prices, discounts, stock, collections, and catalog stats with no API key required, runnable via `uvx` or GHCR Docker (`ghcr.io/bergvictor/shopify-storefront-mcp-server:0.1.0`) and listed in the Official MCP Registry as `io.github.bergvictor/shopify-storefront-mcp-server`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/bergvictor/shopify-storefront-mcp-server#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Shotbase",
       "url": "https://github.com/route1-ai/shotbase",
       "owner": "route1-ai",
@@ -33937,6 +33967,21 @@
       "source": "awesome-ai-plugins",
       "platform": "opencode",
       "installation_url": "https://github.com/dhaern/better-opencode-tools#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "opencode"
+      ]
+    },
+    {
+      "name": "CrewBee",
+      "url": "https://github.com/CrewBeeLab/CrewBee",
+      "owner": "CrewBeeLab",
+      "repo": "CrewBee",
+      "description": "OpenCode V1 and V2 Agent Team definition and task execution plugin (`crewbee` on npm) that defines multi-agent collaboration topologies as reusable 4-file Team assets, running isolated agent contexts in parallel across exploration, research, build, and multi-angle independent review to trade tokens for higher project quality",
+      "category": "OpenCode Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "opencode",
+      "installation_url": "https://github.com/CrewBeeLab/CrewBee#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "opencode"
