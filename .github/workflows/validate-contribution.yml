@@ -78,7 +78,7 @@ jobs:
           CONTRIBUTION_URL: https://github.com/${{ matrix.contribution.owner }}/${{ matrix.contribution.repo }}.git
         run: git clone --depth 1 "$CONTRIBUTION_URL" "$RUNNER_TEMP/contributed"
       - name: Run HOL AI Plugin Scanner
-        uses: hashgraph-online/ai-plugin-scanner-action@66a786b6ae4d10838e8e019102e2313e59909e28 # v1.2.824
+        uses: hashgraph-online/ai-plugin-scanner-action@a422069fd3541d5c0572bf75f93ea9d54eadef64 # v1.2.826
         with:
           plugin_dir: ${{ runner.temp }}/contributed
           mode: scan
