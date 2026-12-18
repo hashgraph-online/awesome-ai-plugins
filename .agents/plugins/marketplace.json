@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -10145,6 +10145,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Aglit",
+      "displayName": "Aglit",
+      "description": "Agent Skill, Claude Code plugin, Codex plugin and Gemini CLI extension that installs the Aglit CLI (`@aglit-ai/cli`) to set up remote control of Mac and Windows computers, which you then watch and control together from a web Console or the iPhone and Android app",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "Aglit-AI",
+      "repo": "aglit-skill",
+      "url": "https://github.com/Aglit-AI/aglit-skill",
+      "installation_url": "https://github.com/Aglit-AI/aglit-skill#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "agy-powerline",
       "displayName": "agy-powerline",
       "description": "Fast, configurable statusline for Google Antigravity CLI (agy) with live Gemini 5h/7d quota meters, pace markers, context usage, and interactive TUI configurator, with two Agent Skills (`agy-powerline-setup`, `agy-powerline-customize`) that install and customize it. <!-- platform: agent-skills -->",
@@ -16552,6 +16568,22 @@
       "repo": "cross-llm-delivery",
       "url": "https://github.com/jhesham/cross-llm-delivery",
       "install_url": "https://raw.githubusercontent.com/jhesham/cross-llm-delivery/HEAD/plugins/cross-llm-delivery/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "CrossMem",
+      "displayName": "CrossMem",
+      "description": "MCP server: Local SQLite memory, `<50 ms` cross-IDE search (FTS5, Relation Graph, shared CPU `EmbeddingGemma 2`, PDF/Office/Markdown docs), 3-plane Chronicle project cards, interactive Smart `/compact`, and optional `gemini-decision-2` reranking shared across AntiGravity, Codex, Claude Code, OpenCode, and Kiro",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "WiseYaroslav28",
+      "repo": "crossmem",
+      "url": "https://github.com/WiseYaroslav28/crossmem",
+      "installation_url": "https://github.com/WiseYaroslav28/crossmem#readme",
       "commercial_candidate": false
     },
     {
@@ -25355,10 +25387,14 @@
       "description": "Apache-2.0 single-binary Rust + V8 web and information engine (zero Chromium, zero Node.js) with a built-in 15-tool MCP stdio server (`diting mcp`), drop-in Firecrawl v1/v2 API, Playwright CDP, native WebMCP, citation Markdown/RAG chunks, 21-engine meta-search, and persistent sessions with live view",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
       "owner": "yinnho",
       "repo": "diting",
       "url": "https://github.com/yinnho/diting",
-      "installation_url": "https://github.com/yinnho/diting#readme",
+      "install_url": "https://raw.githubusercontent.com/yinnho/diting/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -27018,6 +27054,22 @@
       "repo": "jvm-pulse",
       "url": "https://github.com/brunoborges/jvm-pulse",
       "install_url": "https://raw.githubusercontent.com/brunoborges/jvm-pulse/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "KDP Preflight MCP",
+      "displayName": "KDP Preflight MCP",
+      "description": "MCP server: deterministic Amazon KDP paperback cover spine width, 300-DPI wrap bleed/gutter validation, and printing royalty estimator runnable locally via npx (`npx -y github:xiaomo945/kdp-preflight-mcp`), MIT",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "xiaomo945",
+      "repo": "kdp-preflight-mcp",
+      "url": "https://github.com/xiaomo945/kdp-preflight-mcp",
+      "installation_url": "https://github.com/xiaomo945/kdp-preflight-mcp#readme",
       "commercial_candidate": false
     },
     {
@@ -32330,6 +32382,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "prediction-markets-mcp-server",
+      "displayName": "prediction-markets-mcp-server",
+      "description": "MCP server: standalone MIT-licensed Python stdio server for querying live public Kalshi and Polymarket prediction markets, prices, volume, and cross-platform odds with no API key required, runnable via `uvx` or GHCR Docker (`ghcr.io/bergvictor/prediction-markets-mcp-server:0.1.0`) and listed in the Official MCP Registry as `io.github.bergvictor/prediction-markets-mcp-server`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "bergvictor",
+      "repo": "prediction-markets-mcp-server",
+      "url": "https://github.com/bergvictor/prediction-markets-mcp-server",
+      "installation_url": "https://github.com/bergvictor/prediction-markets-mcp-server#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "Pronounce",
       "displayName": "Pronounce",
       "description": "Pronounce developer jargon out loud: an MCP server (lookup/search) and skill backed by a 1,721-entry sourced dictionary with IPA, audio, and cited pronunciations for kubectl, nginx, YAML, JWT, and more",
@@ -36512,6 +36580,22 @@
       "repo": "opencode-wakelock",
       "url": "https://github.com/IgnisDa/opencode-wakelock",
       "installation_url": "https://github.com/IgnisDa/opencode-wakelock#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "opencode-web-research",
+      "displayName": "opencode-web-research",
+      "description": "OpenCode 2.6 plugin for cited web research with background jobs and follow-ups that reuse saved research",
+      "category": "OpenCode Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "opencode",
+      "ecosystems": [
+        "opencode"
+      ],
+      "owner": "DoubleM26",
+      "repo": "opencode-web-research",
+      "url": "https://github.com/DoubleM26/opencode-web-research",
+      "installation_url": "https://github.com/DoubleM26/opencode-web-research#readme",
       "commercial_candidate": false
     },
     {

@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-17",
-  "total": 2353,
+  "last_updated": "2026-12-18",
+  "total": 2358,
   "platforms": [
     "codex",
     "grok",
@@ -9542,6 +9542,21 @@
       ]
     },
     {
+      "name": "Aglit",
+      "url": "https://github.com/Aglit-AI/aglit-skill",
+      "owner": "Aglit-AI",
+      "repo": "aglit-skill",
+      "description": "Agent Skill, Claude Code plugin, Codex plugin and Gemini CLI extension that installs the Aglit CLI (`@aglit-ai/cli`) to set up remote control of Mac and Windows computers, which you then watch and control together from a web Console or the iPhone and Android app",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/Aglit-AI/aglit-skill#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
       "owner": "wassim-azi",
@@ -15538,6 +15553,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "CrossMem",
+      "url": "https://github.com/WiseYaroslav28/crossmem",
+      "owner": "WiseYaroslav28",
+      "repo": "crossmem",
+      "description": "MCP server: Local SQLite memory, `<50 ms` cross-IDE search (FTS5, Relation Graph, shared CPU `EmbeddingGemma 2`, PDF/Office/Markdown docs), 3-plane Chronicle project cards, interactive Smart `/compact`, and optional `gemini-decision-2` reranking shared across AntiGravity, Codex, Claude Code, OpenCode, and Kiro",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/WiseYaroslav28/crossmem#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -23757,8 +23787,12 @@
       "description": "Apache-2.0 single-binary Rust + V8 web and information engine (zero Chromium, zero Node.js) with a built-in 15-tool MCP stdio server (`diting mcp`), drop-in Firecrawl v1/v2 API, Playwright CDP, native WebMCP, citation Markdown/RAG chunks, 21-engine meta-search, and persistent sessions with live view",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/yinnho/diting#readme",
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/yinnho/diting/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "DiviOps",
@@ -25309,6 +25343,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "KDP Preflight MCP",
+      "url": "https://github.com/xiaomo945/kdp-preflight-mcp",
+      "owner": "xiaomo945",
+      "repo": "kdp-preflight-mcp",
+      "description": "MCP server: deterministic Amazon KDP paperback cover spine width, 300-DPI wrap bleed/gutter validation, and printing royalty estimator runnable locally via npx (`npx -y github:xiaomo945/kdp-preflight-mcp`), MIT",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/xiaomo945/kdp-preflight-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -30280,6 +30329,21 @@
       ]
     },
     {
+      "name": "prediction-markets-mcp-server",
+      "url": "https://github.com/bergvictor/prediction-markets-mcp-server",
+      "owner": "bergvictor",
+      "repo": "prediction-markets-mcp-server",
+      "description": "MCP server: standalone MIT-licensed Python stdio server for querying live public Kalshi and Polymarket prediction markets, prices, volume, and cross-platform odds with no API key required, runnable via `uvx` or GHCR Docker (`ghcr.io/bergvictor/prediction-markets-mcp-server:0.1.0`) and listed in the Official MCP Registry as `io.github.bergvictor/prediction-markets-mcp-server`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/bergvictor/prediction-markets-mcp-server#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Pronounce",
       "url": "https://github.com/anzy-renlab-ai/pronounce",
       "owner": "anzy-renlab-ai",
@@ -34188,6 +34252,21 @@
       "source": "awesome-ai-plugins",
       "platform": "opencode",
       "installation_url": "https://github.com/IgnisDa/opencode-wakelock#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "opencode"
+      ]
+    },
+    {
+      "name": "opencode-web-research",
+      "url": "https://github.com/DoubleM26/opencode-web-research",
+      "owner": "DoubleM26",
+      "repo": "opencode-web-research",
+      "description": "OpenCode 2.6 plugin for cited web research with background jobs and follow-ups that reuse saved research",
+      "category": "OpenCode Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "opencode",
+      "installation_url": "https://github.com/DoubleM26/opencode-web-research#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "opencode"
