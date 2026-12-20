@@ -30,7 +30,7 @@ on:
 permissions: {}
 
 concurrency:
-  group: repository-star-gate-${{ github.event.pull_request.number || inputs.pr_number || (github.event_name == 'watch' && github.event.sender.login) || 'all-open' }}
+  group: repository-star-gate
   cancel-in-progress: false
 
 jobs:
@@ -38,7 +38,6 @@ jobs:
     name: Publish repository star gate
     runs-on: ubuntu-latest
     permissions:
-      checks: write
       contents: write
       pull-requests: read
       statuses: write
