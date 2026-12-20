@@ -2102,6 +2102,7 @@ Depending on the plugin version, a repository can expose `kimi.plugin.json` or
 plugins here in alphabetical order. See the [official Kimi plugin documentation](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/customization/plugins.md)
 before submitting.
 
+- [Agenteca](https://github.com/Agenteca/agenteca-kimi) - Search, inspect, install and update AI agent packages (skills, agents, commands, hooks, MCP servers) from the open Agenteca catalog, with a plan shown before anything is written.
 - [CloudBase AI Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) - Backend for AI coding agents on Tencent CloudBase — database, auth, and functions via Plugin, Skills & MCP.
 - [deja](https://github.com/vshulcz/deja-vu) - Recalls the sessions the other coding agents on the machine already wrote to disk, including work from before it was installed, through MCP tools, a `/deja:recall` command and recall on every prompt.
 - [Evidence Review](https://github.com/hermes-labs-ai/.github) - Check how missing evaluation cases affect the reported pass rate using a read-only MCP tool in Kimi Code.
