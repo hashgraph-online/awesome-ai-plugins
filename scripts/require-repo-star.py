@@ -666,7 +666,7 @@ def parse_args(argv: list[str] | None = None):
     parser.add_argument("--pr-number", type=positive_int)
     parser.add_argument("--author", type=login_argument)
     parser.add_argument("--run-url", default=os.environ.get("STAR_GATE_RUN_URL", ""))
-    parser.add_argument("--dry-run", action="store_true", help="evaluate PRs without writing check runs")
+    parser.add_argument("--dry-run", action="store_true", help="evaluate PRs without writing statuses or checks")
     return parser.parse_args(argv)
 
 
