@@ -1,8 +1,8 @@
 name: Require Repository Star
 
 # Merge enforcement comes from the repository ruleset that requires the
-# `Repository Star Gate` check on pull request heads. Keep that ruleset context
-# in sync with CHECK_NAME in scripts/require-repo-star.py.
+# `Repository Star Requirement` status on pull request heads. Keep that ruleset
+# context in sync with STATUS_CONTEXT in scripts/require-repo-star.py.
 
 on:
   pull_request_target:
@@ -41,6 +41,7 @@ jobs:
       checks: write
       contents: write
       pull-requests: read
+      statuses: write
     steps:
       - name: Check out trusted gate
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2

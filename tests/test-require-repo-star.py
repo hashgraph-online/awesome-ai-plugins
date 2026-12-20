@@ -115,15 +115,15 @@ class RequireRepoStarTests(unittest.TestCase):
                 pulls = MODULE.list_open_pull_requests("example/repo", "test-token", 7)
             self.assertEqual(len(pulls), expected)
 
-    def test_graphql_pull_parser_extracts_newest_gate_check_state(self) -> None:
+    def test_graphql_pull_parser_extracts_gate_commit_status_state(self) -> None:
         node = graphql_pr_node(contexts=[
-            {"__typename": "CheckRun", "name": MODULE.CHECK_NAME, "status": "COMPLETED", "conclusion": "FAILURE", "databaseId": 9},
-            {"__typename": "CheckRun", "name": "Unrelated", "status": "COMPLETED", "conclusion": "SUCCESS", "databaseId": 12},
-            {"__typename": "CheckRun", "name": MODULE.CHECK_NAME, "status": "COMPLETED", "conclusion": "SUCCESS", "databaseId": 11},
+            {"__typename": "StatusContext", "context": MODULE.STATUS_CONTEXT, "state": "FAILURE", "createdAt": "2026-01-01T00:00:00Z"},
+            {"__typename": "StatusContext", "context": "Unrelated", "state": "SUCCESS", "createdAt": "2026-01-01T00:02:00Z"},
+            {"__typename": "StatusContext", "context": MODULE.STATUS_CONTEXT, "state": "SUCCESS", "createdAt": "2026-01-01T00:01:00Z"},
         ])
         parsed = MODULE.parse_graphql_pull_request(node)
         self.assertEqual(parsed.number, 7)
-        self.assertEqual(parsed.star_check.database_id, 11)
+        self.assertIsNone(parsed.star_check.database_id)
         self.assertEqual(parsed.star_check.status, "completed")
         self.assertEqual(parsed.star_check.conclusion, "success")
 
@@ -138,6 +138,7 @@ class RequireRepoStarTests(unittest.TestCase):
 
     def test_open_pull_request_query_requests_author_type(self) -> None:
         self.assertIn("author { __typename login }", MODULE.OPEN_PULL_REQUESTS_QUERY)
+        self.assertIn("... on StatusContext", MODULE.OPEN_PULL_REQUESTS_QUERY)
 
     def test_graphql_open_pull_requests_paginates_with_cursor(self) -> None:
         responses = [
@@ -312,8 +313,27 @@ class RequireRepoStarTests(unittest.TestCase):
             )
         self.assertEqual(conclusion, "failure")
 
-    def test_publish_star_check_creates_check_run(self) -> None:
-        responses = [{"check_runs": []}, {"id": 10}]
+    def test_fetch_star_check_state_uses_newest_matching_commit_status(self) -> None:
+        payload = {
+            "statuses": [
+                {"id": 9, "context": MODULE.STATUS_CONTEXT, "state": "failure"},
+                {"id": 10, "context": "Unrelated", "state": "failure"},
+                {"id": 11, "context": MODULE.STATUS_CONTEXT, "state": "success"},
+            ]
+        }
+        with patch.object(MODULE, "github_api", return_value=payload) as api:
+            state = MODULE.fetch_star_check_state("example/repo", "a" * 40, "test-token")
+        self.assertEqual(api.call_args_list[0].args[0], "/repos/example/repo/commits/" + "a" * 40 + "/status")
+        self.assertEqual(state.status, "completed")
+        self.assertEqual(state.conclusion, "success")
+
+    def test_publish_star_check_creates_legacy_check_and_commit_status(self) -> None:
+        responses = [
+            {"statuses": []},
+            {"check_runs": []},
+            {"id": 10},
+            {"id": 20},
+        ]
         with patch.object(MODULE, "github_api", side_effect=responses) as api:
             conclusion = MODULE.publish_star_check(
                 "example/repo",
@@ -323,18 +343,38 @@ class RequireRepoStarTests(unittest.TestCase):
                 "test-token",
             )
         self.assertEqual(conclusion, "failure")
-        create = api.call_args_list[1]
-        self.assertEqual(create.args[0], "/repos/example/repo/check-runs")
-        self.assertEqual(create.kwargs["method"], "POST")
-        payload = create.kwargs["payload"]
-        self.assertEqual(payload["name"], MODULE.CHECK_NAME)
-        self.assertEqual(payload["head_sha"], "a" * 40)
-        self.assertEqual(payload["conclusion"], "failure")
-        self.assertIn("Star the repository", payload["output"]["summary"])
+        legacy_create = api.call_args_list[2]
+        self.assertEqual(legacy_create.args[0], "/repos/example/repo/check-runs")
+        self.assertEqual(legacy_create.kwargs["method"], "POST")
+        legacy_payload = legacy_create.kwargs["payload"]
+        self.assertEqual(legacy_payload["name"], MODULE.LEGACY_CHECK_NAME)
+        self.assertEqual(legacy_payload["head_sha"], "a" * 40)
+        self.assertEqual(legacy_payload["conclusion"], "failure")
+        self.assertIn("Star the repository", legacy_payload["output"]["summary"])
 
-    def test_publish_star_check_updates_newest_existing_check_run(self) -> None:
-        existing = {"check_runs": [{"id": 9, "name": MODULE.CHECK_NAME}, {"id": 11, "name": MODULE.CHECK_NAME}]}
-        with patch.object(MODULE, "github_api", side_effect=[existing, {"id": 11}]) as api:
+        status_create = api.call_args_list[3]
+        self.assertEqual(status_create.args[0], "/repos/example/repo/statuses/" + "a" * 40)
+        self.assertEqual(status_create.kwargs["method"], "POST")
+        status_payload = status_create.kwargs["payload"]
+        self.assertEqual(status_payload["context"], MODULE.STATUS_CONTEXT)
+        self.assertEqual(status_payload["state"], "failure")
+        self.assertEqual(status_payload["target_url"], "https://example.test/run")
+        self.assertEqual(status_payload["description"], "Pull request author must star this repository")
+
+    def test_publish_star_check_updates_newest_existing_legacy_check_run(self) -> None:
+        existing = {
+            "check_runs": [
+                {"id": 9, "name": MODULE.LEGACY_CHECK_NAME},
+                {"id": 11, "name": MODULE.LEGACY_CHECK_NAME},
+            ]
+        }
+        responses = [
+            {"statuses": []},
+            existing,
+            {"id": 11},
+            {"id": 20},
+        ]
+        with patch.object(MODULE, "github_api", side_effect=responses) as api:
             conclusion = MODULE.publish_star_check(
                 "example/repo",
                 pull(),
@@ -343,11 +383,13 @@ class RequireRepoStarTests(unittest.TestCase):
                 "test-token",
             )
         self.assertEqual(conclusion, "success")
-        update = api.call_args_list[1]
+        update = api.call_args_list[2]
         self.assertEqual(update.args[0], "/repos/example/repo/check-runs/11")
         self.assertEqual(update.kwargs["method"], "PATCH")
         self.assertNotIn("head_sha", update.kwargs["payload"])
         self.assertEqual(update.kwargs["payload"]["conclusion"], "success")
+        status_create = api.call_args_list[3]
+        self.assertEqual(status_create.kwargs["payload"]["state"], "success")
 
     def test_main_marks_bot_success_without_resolving_user_stars(self) -> None:
         bot_pull = MODULE.PullRequest(
@@ -462,7 +504,7 @@ class RequireRepoStarTests(unittest.TestCase):
         job = workflow["jobs"]["publish"]
         self.assertEqual(
             job["permissions"],
-            {"checks": "write", "contents": "write", "pull-requests": "read"},
+            {"checks": "write", "contents": "write", "pull-requests": "read", "statuses": "write"},
         )
         checkout = job["steps"][0]
         self.assertTrue(checkout["uses"].startswith("actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683"))

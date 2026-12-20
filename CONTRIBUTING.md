@@ -215,12 +215,12 @@ Reruns update the existing bot comment and check in place.
 
 Every pull request author must star this repository before their pull request
 can merge. The trusted `.github/workflows/require-repo-star.yml` workflow
-publishes the `Repository Star Gate` check on the pull request head. It reads
-only pull request metadata and GitHub star state; it does not execute fork
-code. The check runs on pull request activity, when a repository star is
-created, every 15 minutes, and through manual workflow dispatch. If the check
+publishes the `Repository Star Requirement` status on the pull request head. It
+reads only pull request metadata and GitHub star state; it does not execute
+fork code. The status runs on pull request activity, when a repository star is
+created, every 15 minutes, and through manual workflow dispatch. If the status
 fails, star the repository and wait for the automatic refresh. Removing the
-star returns the check to failure during the next reconciliation. Pull requests
+star returns the status to failure during the next reconciliation. Pull requests
 authored by GitHub automation accounts are exempt because those accounts cannot
 star repositories.
 

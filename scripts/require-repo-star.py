@@ -3,7 +3,8 @@
 
 The workflow that runs this script uses ``pull_request_target`` and checks out
 only the default branch. It never executes pull-request code; it reads pull
-request metadata and public star state, then writes one trusted check run.
+request metadata and public star state, then writes one trusted commit status.
+It also maintains the legacy check run with the same outcome during migration.
 """
 
 from __future__ import annotations
@@ -20,7 +21,8 @@ from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 API_ROOT = "https://api.github.com"
-CHECK_NAME = "Repository Star Gate"
+STATUS_CONTEXT = "Repository Star Requirement"
+LEGACY_CHECK_NAME = "Repository Star Gate"
 USER_AGENT = "awesome-ai-plugins-star-gate"
 REQUEST_TIMEOUT_SECONDS = 30
 MAX_STAR_PAGES = 100
@@ -90,11 +92,10 @@ query($owner: String!, $name: String!, $cursor: String) {
                   totalCount
                   nodes {
                     __typename
-                    ... on CheckRun {
-                      name
-                      status
-                      conclusion
-                      databaseId
+                    ... on StatusContext {
+                      context
+                      state
+                      createdAt
                     }
                   }
                 }
@@ -213,31 +214,35 @@ def graphql_enum(value: object) -> str | None:
 
 
 def star_check_state_from_contexts(nodes: object) -> StarCheckState:
-    """Extract the newest Repository Star Gate check from GraphQL rollup nodes."""
+    """Extract the current repository-star commit status from GraphQL rollup nodes."""
 
     if nodes is None:
         return StarCheckState(None, None, None)
     if not isinstance(nodes, list):
         raise RuntimeError("GitHub GraphQL returned invalid status context nodes")
-    matching: list[StarCheckState] = []
+    matching: list[tuple[str, StarCheckState]] = []
     for node in nodes:
         if not isinstance(node, dict):
             continue
-        if node.get("__typename") != "CheckRun" or node.get("name") != CHECK_NAME:
+        if node.get("__typename") != "StatusContext" or node.get("context") != STATUS_CONTEXT:
             continue
-        database_id = node.get("databaseId")
-        if not isinstance(database_id, int) or isinstance(database_id, bool) or database_id < 1:
-            raise RuntimeError(f"GitHub GraphQL returned an invalid {CHECK_NAME} check ID")
-        matching.append(
+        state = graphql_enum(node.get("state"))
+        created_at = node.get("createdAt")
+        if state not in {"error", "expected", "failure", "pending", "success"}:
+            raise RuntimeError(f"GitHub GraphQL returned an invalid {STATUS_CONTEXT} state")
+        if not isinstance(created_at, str):
+            raise RuntimeError(f"GitHub GraphQL returned an invalid {STATUS_CONTEXT} creation time")
+        matching.append((
+            created_at,
             StarCheckState(
-                database_id=database_id,
-                status=graphql_enum(node.get("status")),
-                conclusion=graphql_enum(node.get("conclusion")),
-            )
-        )
+                database_id=None,
+                status="completed" if state in {"error", "failure", "success"} else state,
+                conclusion=state if state in {"error", "failure", "success"} else None,
+            ),
+        ))
     if not matching:
         return StarCheckState(None, None, None)
-    return max(matching, key=lambda item: item.database_id or 0)
+    return max(matching, key=lambda item: item[0])[1]
 
 
 def parse_graphql_pull_request(node: object) -> PullRequest:
@@ -497,19 +502,47 @@ def star_check_text(
 
 
 def fetch_star_check_state(repository: str, head_sha: str, token: str) -> StarCheckState:
-    """Read the newest existing gate check for one commit through REST."""
+    """Read the newest repository-star commit status for one commit through REST."""
+
+    payload = github_api(repository_path(repository, f"/commits/{quote(head_sha, safe='')}/status"), token)
+    statuses = payload.get("statuses") if isinstance(payload, dict) else None
+    if not isinstance(statuses, list):
+        raise RuntimeError("GitHub returned invalid commit statuses")
+    matching = [
+        item for item in statuses
+        if isinstance(item, dict) and item.get("context") == STATUS_CONTEXT and isinstance(item.get("id"), int)
+    ]
+    if not matching:
+        return StarCheckState(None, None, None)
+    latest = max(matching, key=lambda item: item["id"])
+    state = latest.get("state")
+    if not isinstance(state, str):
+        raise RuntimeError(f"GitHub returned an invalid {STATUS_CONTEXT} state")
+    state = state.lower()
+    if state not in {"error", "failure", "pending", "success"}:
+        raise RuntimeError(f"GitHub returned an invalid {STATUS_CONTEXT} state")
+    completed = state in {"error", "failure", "success"}
+    return StarCheckState(
+        database_id=None,
+        status="completed" if completed else state,
+        conclusion=state if completed else None,
+    )
+
+
+def fetch_legacy_check_state(repository: str, head_sha: str, token: str) -> StarCheckState:
+    """Read the newest legacy gate check run for one commit through REST."""
 
     existing = github_api(
         repository_path(
             repository,
-            f"/commits/{quote(head_sha, safe='')}/check-runs?{urlencode({'check_name': CHECK_NAME, 'per_page': 100})}",
+            f"/commits/{quote(head_sha, safe='')}/check-runs?{urlencode({'check_name': LEGACY_CHECK_NAME, 'per_page': 100})}",
         ),
         token,
     )
     check_runs = existing.get("check_runs", []) if isinstance(existing, dict) else []
     matching = [
         item for item in check_runs
-        if isinstance(item, dict) and item.get("name") == CHECK_NAME and isinstance(item.get("id"), int)
+        if isinstance(item, dict) and item.get("name") == LEGACY_CHECK_NAME and isinstance(item.get("id"), int)
     ]
     if not matching:
         return StarCheckState(None, None, None)
@@ -523,27 +556,23 @@ def fetch_star_check_state(repository: str, head_sha: str, token: str) -> StarCh
     )
 
 
-def publish_star_check(
+def publish_legacy_check_run(
     repository: str,
     pull: PullRequest,
-    starred: bool,
+    conclusion: str,
+    title: str,
+    summary: str,
     run_url: str,
     token: str,
-    *,
-    dry_run: bool = False,
-    bot_exempt: bool = False,
-) -> str:
-    """Create or update the trusted check run for one pull request head."""
+) -> None:
+    """Maintain the informational legacy check run while the ruleset migrates."""
 
-    conclusion, title, summary = star_check_text(repository, pull, starred, bot_exempt=bot_exempt)
-    state = pull.star_check if pull.star_check is not None else fetch_star_check_state(repository, pull.head_sha, token)
+    state = fetch_legacy_check_state(repository, pull.head_sha, token)
     if state.status == "completed" and state.conclusion == conclusion:
-        print(f"Unchanged {CHECK_NAME} for PR #{pull.number}: {conclusion}")
-        return conclusion
-
+        return
     now = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     payload = {
-        "name": CHECK_NAME,
+        "name": LEGACY_CHECK_NAME,
         "head_sha": pull.head_sha,
         "status": "completed",
         "conclusion": conclusion,
@@ -555,14 +584,8 @@ def publish_star_check(
             "summary": f"PR #{pull.number} — {pull.title}\n\n{summary}",
         },
     }
-    update_payload = {key: value for key, value in payload.items() if key != "head_sha"}
-
-    if dry_run:
-        action = "update" if state.database_id is not None else "create"
-        print(f"Dry run: would {action} {CHECK_NAME} for PR #{pull.number}: {conclusion}")
-        return conclusion
-
     if state.database_id is not None:
+        update_payload = {key: value for key, value in payload.items() if key != "head_sha"}
         github_api(
             repository_path(repository, f"/check-runs/{state.database_id}"),
             token,
@@ -571,7 +594,44 @@ def publish_star_check(
         )
     else:
         github_api(repository_path(repository, "/check-runs"), token, method="POST", payload=payload)
-    print(f"Published {CHECK_NAME} for PR #{pull.number}: {conclusion}")
+
+
+def publish_star_check(
+    repository: str,
+    pull: PullRequest,
+    starred: bool,
+    run_url: str,
+    token: str,
+    *,
+    dry_run: bool = False,
+    bot_exempt: bool = False,
+) -> str:
+    """Publish the trusted commit status and informational legacy check."""
+
+    conclusion, title, summary = star_check_text(repository, pull, starred, bot_exempt=bot_exempt)
+    state = pull.star_check if pull.star_check is not None else fetch_star_check_state(repository, pull.head_sha, token)
+    if state.status == "completed" and state.conclusion == conclusion:
+        print(f"Unchanged {STATUS_CONTEXT} for PR #{pull.number}: {conclusion}")
+        return conclusion
+
+    if dry_run:
+        print(f"Dry run: would publish {STATUS_CONTEXT} for PR #{pull.number}: {conclusion}")
+        return conclusion
+
+    publish_legacy_check_run(repository, pull, conclusion, title, summary, run_url, token)
+    status_payload = {
+        "state": conclusion,
+        "target_url": run_url,
+        "description": title,
+        "context": STATUS_CONTEXT,
+    }
+    github_api(
+        repository_path(repository, f"/statuses/{quote(pull.head_sha, safe='')}"),
+        token,
+        method="POST",
+        payload=status_payload,
+    )
+    print(f"Published {STATUS_CONTEXT} for PR #{pull.number}: {conclusion}")
     return conclusion
 
 
