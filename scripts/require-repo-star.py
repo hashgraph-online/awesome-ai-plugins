@@ -504,29 +504,34 @@ def star_check_text(
 def fetch_star_check_state(repository: str, head_sha: str, token: str) -> StarCheckState:
     """Read the newest repository-star commit status for one commit through REST."""
 
-    payload = github_api(repository_path(repository, f"/commits/{quote(head_sha, safe='')}/status"), token)
-    statuses = payload.get("statuses") if isinstance(payload, dict) else None
-    if not isinstance(statuses, list):
-        raise RuntimeError("GitHub returned invalid commit statuses")
-    matching = [
-        item for item in statuses
-        if isinstance(item, dict) and item.get("context") == STATUS_CONTEXT and isinstance(item.get("id"), int)
-    ]
-    if not matching:
-        return StarCheckState(None, None, None)
-    latest = max(matching, key=lambda item: item["id"])
-    state = latest.get("state")
-    if not isinstance(state, str):
-        raise RuntimeError(f"GitHub returned an invalid {STATUS_CONTEXT} state")
-    state = state.lower()
-    if state not in {"error", "failure", "pending", "success"}:
-        raise RuntimeError(f"GitHub returned an invalid {STATUS_CONTEXT} state")
-    completed = state in {"error", "failure", "success"}
-    return StarCheckState(
-        database_id=None,
-        status="completed" if completed else state,
-        conclusion=state if completed else None,
-    )
+    for page in range(1, 11):
+        payload = github_api(
+            repository_path(
+                repository,
+                f"/commits/{quote(head_sha, safe='')}/statuses?{urlencode({'per_page': 100, 'page': page})}",
+            ),
+            token,
+        )
+        if not isinstance(payload, list):
+            raise RuntimeError("GitHub returned invalid commit statuses")
+        for item in payload:
+            if not isinstance(item, dict) or item.get("context") != STATUS_CONTEXT:
+                continue
+            state = item.get("state")
+            if not isinstance(state, str):
+                raise RuntimeError(f"GitHub returned an invalid {STATUS_CONTEXT} state")
+            state = state.lower()
+            if state not in {"error", "failure", "pending", "success"}:
+                raise RuntimeError(f"GitHub returned an invalid {STATUS_CONTEXT} state")
+            completed = state in {"error", "failure", "success"}
+            return StarCheckState(
+                database_id=None,
+                status="completed" if completed else state,
+                conclusion=state if completed else None,
+            )
+        if len(payload) < 100:
+            break
+    return StarCheckState(None, None, None)
 
 
 def fetch_legacy_check_state(repository: str, head_sha: str, token: str) -> StarCheckState:

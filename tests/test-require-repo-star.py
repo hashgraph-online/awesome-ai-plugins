@@ -314,22 +314,20 @@ class RequireRepoStarTests(unittest.TestCase):
         self.assertEqual(conclusion, "failure")
 
     def test_fetch_star_check_state_uses_newest_matching_commit_status(self) -> None:
-        payload = {
-            "statuses": [
-                {"id": 9, "context": MODULE.STATUS_CONTEXT, "state": "failure"},
-                {"id": 10, "context": "Unrelated", "state": "failure"},
-                {"id": 11, "context": MODULE.STATUS_CONTEXT, "state": "success"},
-            ]
-        }
+        payload = [
+            {"id": 11, "context": MODULE.STATUS_CONTEXT, "state": "success"},
+            {"id": 10, "context": "Unrelated", "state": "failure"},
+            {"id": 9, "context": MODULE.STATUS_CONTEXT, "state": "failure"},
+        ]
         with patch.object(MODULE, "github_api", return_value=payload) as api:
             state = MODULE.fetch_star_check_state("example/repo", "a" * 40, "test-token")
-        self.assertEqual(api.call_args_list[0].args[0], "/repos/example/repo/commits/" + "a" * 40 + "/status")
+        self.assertEqual(api.call_args_list[0].args[0], "/repos/example/repo/commits/" + "a" * 40 + "/statuses?per_page=100&page=1")
         self.assertEqual(state.status, "completed")
         self.assertEqual(state.conclusion, "success")
 
     def test_publish_star_check_creates_legacy_check_and_commit_status(self) -> None:
         responses = [
-            {"statuses": []},
+            [],
             {"check_runs": []},
             {"id": 10},
             {"id": 20},
@@ -369,7 +367,7 @@ class RequireRepoStarTests(unittest.TestCase):
             ]
         }
         responses = [
-            {"statuses": []},
+            [],
             existing,
             {"id": 11},
             {"id": 20},
