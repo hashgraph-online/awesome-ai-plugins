@@ -391,6 +391,32 @@ class RequireRepoStarTests(unittest.TestCase):
         status_create = api.call_args_list[3]
         self.assertEqual(status_create.kwargs["payload"]["state"], "success")
 
+    def test_publish_star_check_posts_status_when_legacy_check_write_fails(self) -> None:
+        missing = MODULE.PullRequest(
+            number=7,
+            title="Add example plugin",
+            author_login="octocat",
+            head_sha="a" * 40,
+            star_check=MODULE.StarCheckState(database_id=None, status=None, conclusion=None),
+        )
+        with patch.object(
+            MODULE,
+            "publish_legacy_check_run",
+            side_effect=MODULE.GitHubApiError("legacy write failed", 500),
+        ), patch.object(MODULE, "github_api", return_value={"id": 20}) as api:
+            conclusion = MODULE.publish_star_check(
+                "example/repo",
+                missing,
+                False,
+                "https://example.test/run",
+                "test-token",
+            )
+        self.assertEqual(conclusion, "failure")
+        self.assertEqual(len(api.call_args_list), 1)
+        status_create = api.call_args_list[0]
+        self.assertEqual(status_create.args[0], "/repos/example/repo/statuses/" + "a" * 40)
+        self.assertEqual(status_create.kwargs["payload"]["context"], MODULE.STATUS_CONTEXT)
+
     def test_main_marks_bot_success_without_resolving_user_stars(self) -> None:
         bot_pull = MODULE.PullRequest(
             number=9,

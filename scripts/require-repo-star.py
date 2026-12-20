@@ -618,7 +618,10 @@ def publish_star_check(
         print(f"Dry run: would publish {STATUS_CONTEXT} for PR #{pull.number}: {conclusion}")
         return conclusion
 
-    publish_legacy_check_run(repository, pull, conclusion, title, summary, run_url, token)
+    try:
+        publish_legacy_check_run(repository, pull, conclusion, title, summary, run_url, token)
+    except GitHubApiError as error:
+        print(f"Warning: could not maintain {LEGACY_CHECK_NAME}: {error}", file=sys.stderr)
     status_payload = {
         "state": conclusion,
         "target_url": run_url,
