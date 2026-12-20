@@ -1,5 +1,7 @@
 ## Listing
 
+- [ ] I have starred this repository. This is required before the pull request can merge.
+
 Project repository:
 
 Category and description:

@@ -213,6 +213,17 @@ trust-score benefit. Missing scanner CI does not replace or waive the required
 centralized scan.
 Reruns update the existing bot comment and check in place.
 
+Every pull request author must star this repository before their pull request
+can merge. The trusted `.github/workflows/require-repo-star.yml` workflow
+publishes the `Repository Star Requirement` status on the pull request head. It
+reads only pull request metadata and GitHub star state; it does not execute
+fork code. The status runs on pull request activity, when a repository star is
+created, every 15 minutes, and through manual workflow dispatch. If the status
+fails, star the repository and wait for the automatic refresh. Removing the
+star returns the status to failure during the next reconciliation. Pull requests
+authored by GitHub automation accounts are exempt because those accounts cannot
+star repositories.
+
 The scheduled `.github/workflows/audit-catalog.yml` workflow rechecks every
 Community Plugins listing, including entries added before ecosystem-surface
 validation existed. It produces JSON and Markdown reports for unreachable,
