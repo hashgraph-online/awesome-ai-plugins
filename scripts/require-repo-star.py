@@ -57,6 +57,10 @@ class PullRequest:
     author_login: str
     head_sha: str
     star_check: StarCheckState | None = None
+    author_is_bot: bool = False
+
+    def is_automation_author(self) -> bool:
+        return self.author_is_bot or is_bot_login(self.author_login)
 
 
 OPEN_PULL_REQUESTS_QUERY = """
@@ -68,7 +72,7 @@ query($owner: String!, $name: String!, $cursor: String) {
         number
         title
         headRefOid
-        author { login }
+        author { __typename login }
         commits(last: 1) {
           nodes {
             commit {
@@ -90,6 +94,19 @@ query($owner: String!, $name: String!, $cursor: String) {
           }
         }
       }
+    }
+  }
+}
+"""
+
+
+REPOSITORY_STARGAZERS_QUERY = """
+query($owner: String!, $name: String!, $cursor: String) {
+  repository(owner: $owner, name: $name) {
+    stargazers(first: 100, after: $cursor, orderBy: {field: STARRED_AT, direction: DESC}) {
+      totalCount
+      pageInfo { hasNextPage endCursor }
+      nodes { login }
     }
   }
 }
@@ -176,6 +193,7 @@ def parse_pull_request(payload: object) -> PullRequest | None:
     user = payload.get("user")
     head = payload.get("head")
     author = user.get("login") if isinstance(user, dict) else None
+    author_type = user.get("type") if isinstance(user, dict) else None
     head_sha = head.get("sha") if isinstance(head, dict) else None
     if not isinstance(number, int) or isinstance(number, bool) or number < 1:
         raise RuntimeError("pull request payload has an invalid number")
@@ -185,7 +203,13 @@ def parse_pull_request(payload: object) -> PullRequest | None:
         raise RuntimeError(f"pull request #{number} has an invalid author login")
     if not isinstance(head_sha, str) or not SHA_RE.fullmatch(head_sha):
         raise RuntimeError(f"pull request #{number} has an invalid head SHA")
-    return PullRequest(number=number, title=title, author_login=author, head_sha=head_sha.lower())
+    return PullRequest(
+        number=number,
+        title=title,
+        author_login=author,
+        head_sha=head_sha.lower(),
+        author_is_bot=author_type == "Bot",
+    )
 
 
 def graphql_enum(value: object) -> str | None:
@@ -229,6 +253,7 @@ def parse_graphql_pull_request(node: object) -> PullRequest:
     title = node.get("title")
     author = node.get("author")
     author_login = author.get("login") if isinstance(author, dict) else None
+    author_type = author.get("__typename") if isinstance(author, dict) else None
     head_sha = node.get("headRefOid")
     if not isinstance(number, int) or isinstance(number, bool) or number < 1:
         raise RuntimeError("GitHub GraphQL returned an invalid pull request number")
@@ -266,6 +291,7 @@ def parse_graphql_pull_request(node: object) -> PullRequest:
         author_login=author_login,
         head_sha=head_sha.lower(),
         star_check=star_check,
+        author_is_bot=author_type == "Bot",
     )
 
 
@@ -328,6 +354,61 @@ def pull_request_still_open(repository: str, pull: PullRequest, token: str) -> b
     return True
 
 
+def list_repository_stargazers_graphql(repository: str, token: str) -> frozenset[str]:
+    """Return normalized visible stargazer logins through GraphQL."""
+
+    owner, name = repository.split("/", 1)
+    expected_count: int | None = None
+    stargazers: set[str] = set()
+    cursor: str | None = None
+    for _page in range(MAX_STAR_PAGES):
+        try:
+            data = github_graphql(
+                REPOSITORY_STARGAZERS_QUERY,
+                {"owner": owner, "name": name, "cursor": cursor},
+                token,
+            )
+        except RuntimeError as error:
+            message = str(error).lower()
+            if any(term in message for term in ("resource not accessible", "forbidden", "unauthorized", "permission")):
+                raise StargazerAccessError("repository stargazer list is not accessible") from error
+            raise
+
+        repository_data = data.get("repository")
+        connection = repository_data.get("stargazers") if isinstance(repository_data, dict) else None
+        if not isinstance(connection, dict):
+            raise RuntimeError("GitHub GraphQL returned no stargazer connection")
+        total_count = connection.get("totalCount")
+        if not isinstance(total_count, int) or isinstance(total_count, bool) or total_count < 0:
+            raise RuntimeError("GitHub GraphQL returned an invalid stargazer count")
+        if expected_count is None:
+            expected_count = total_count
+
+        nodes = connection.get("nodes")
+        if not isinstance(nodes, list):
+            raise RuntimeError("GitHub GraphQL returned invalid stargazer nodes")
+        for node in nodes:
+            login = node.get("login") if isinstance(node, dict) else None
+            if isinstance(login, str) and valid_login(login):
+                stargazers.add(login.lower())
+
+        page_info = connection.get("pageInfo")
+        if not isinstance(page_info, dict):
+            raise RuntimeError("GitHub GraphQL returned invalid stargazer pagination")
+        if page_info.get("hasNextPage") is not True:
+            break
+        end_cursor = page_info.get("endCursor")
+        if not isinstance(end_cursor, str) or not end_cursor:
+            raise RuntimeError("GitHub GraphQL returned no stargazer page cursor")
+        cursor = end_cursor
+    else:
+        raise RuntimeError(f"stargazer pagination exceeded {MAX_STAR_PAGES} pages")
+
+    if expected_count and not stargazers:
+        raise StargazerAccessError("repository stargazer list is empty even though the repository has stars")
+    return frozenset(stargazers)
+
+
 def repository_star_count(repository: str, token: str) -> int:
     payload = github_api(repository_path(repository), token)
     if not isinstance(payload, dict):
@@ -338,8 +419,8 @@ def repository_star_count(repository: str, token: str) -> int:
     return count
 
 
-def list_repository_stargazers(repository: str, token: str) -> frozenset[str]:
-    """Return normalized logins currently visible in the repository star list."""
+def list_repository_stargazers_rest(repository: str, token: str) -> frozenset[str]:
+    """Return normalized visible stargazer logins through the REST list API."""
 
     expected_count = repository_star_count(repository, token)
     stargazers: set[str] = set()
@@ -361,6 +442,15 @@ def list_repository_stargazers(repository: str, token: str) -> frozenset[str]:
     if expected_count > 0 and not stargazers:
         raise StargazerAccessError("repository stargazer list is empty even though the repository has stars")
     return frozenset(stargazers)
+
+
+def list_repository_stargazers(repository: str, token: str) -> frozenset[str]:
+    """Return normalized logins currently visible in the repository star list."""
+
+    try:
+        return list_repository_stargazers_graphql(repository, token)
+    except StargazerAccessError:
+        return list_repository_stargazers_rest(repository, token)
 
 
 def user_starred_repository(repository: str, author_login: str, token: str) -> bool:
@@ -396,19 +486,25 @@ class StarResolver:
         self._repository_listing_failed = False
         self._user_cache: dict[str, bool] = {}
 
+    def _use_user_fallback(self, reason: str) -> None:
+        if not self._repository_listing_failed:
+            print(f"Repository stargazer list unavailable ({reason}); using public per-user starred lists")
+        self._repository_listing_failed = True
+
     def author_starred(self, author_login: str) -> bool:
         normalized = author_login.lower()
         if not self._repository_listing_failed:
             try:
                 if self._repository_stargazers is None:
                     self._repository_stargazers = list_repository_stargazers(self.repository, self.token)
+                    print(f"Loaded {len(self._repository_stargazers)} visible repository stargazer entries")
                 return normalized in self._repository_stargazers
-            except StargazerAccessError:
-                self._repository_listing_failed = True
+            except StargazerAccessError as error:
+                self._use_user_fallback(str(error))
             except GitHubApiError as error:
                 if error.status not in {401, 403, 404}:
                     raise
-                self._repository_listing_failed = True
+                self._use_user_fallback(f"HTTP {error.status}")
 
         if normalized not in self._user_cache:
             self._user_cache[normalized] = user_starred_repository(self.repository, author_login, self.token)
@@ -597,7 +693,7 @@ def main(argv: list[str] | None = None) -> int:
 
         resolver = StarResolver(repository, token)
         for pull in pulls:
-            bot_exempt = is_bot_login(pull.author_login)
+            bot_exempt = pull.is_automation_author()
             starred = bot_exempt or resolver.author_starred(pull.author_login)
             if not star_check_needs_update(pull, starred):
                 publish_star_check(repository, pull, starred, args.run_url, token, dry_run=args.dry_run, bot_exempt=bot_exempt)

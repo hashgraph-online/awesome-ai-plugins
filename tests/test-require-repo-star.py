@@ -21,12 +21,13 @@ def pull_payload(
     author: str = "octocat",
     head_sha: str = "a" * 40,
     state: str = "open",
+    author_type: str = "User",
 ) -> dict[str, object]:
     return {
         "number": number,
         "state": state,
         "title": "Add example plugin",
-        "user": {"login": author},
+        "user": {"login": author, "type": author_type},
         "head": {"sha": head_sha},
     }
 
@@ -45,13 +46,14 @@ def graphql_pr_node(
     author: str = "octocat",
     contexts: list[dict[str, object]] | None = None,
     total_count: int | None = None,
+    author_type: str = "User",
 ) -> dict[str, object]:
     context_nodes = contexts if contexts is not None else []
     return {
         "number": number,
         "title": "Add example plugin",
         "headRefOid": "a" * 40,
-        "author": {"login": author},
+        "author": {"__typename": author_type, "login": author},
         "commits": {
             "nodes": [
                 {
@@ -80,13 +82,32 @@ def graphql_page(nodes: list[dict[str, object]], *, has_next: bool = False, curs
     }
 
 
+def stargazers_page(
+    logins: list[str],
+    *,
+    total_count: int | None = None,
+    has_next: bool = False,
+    cursor: str | None = None,
+) -> dict[str, object]:
+    return {
+        "repository": {
+            "stargazers": {
+                "totalCount": len(logins) if total_count is None else total_count,
+                "nodes": [{"login": login} for login in logins],
+                "pageInfo": {"hasNextPage": has_next, "endCursor": cursor},
+            }
+        }
+    }
+
+
 class RequireRepoStarTests(unittest.TestCase):
     def test_parse_pull_request_accepts_user_and_bot_authors(self) -> None:
-        self.assertEqual(MODULE.parse_pull_request(pull_payload()).author_login, "octocat")
-        self.assertEqual(
-            MODULE.parse_pull_request(pull_payload(author="dependabot[bot]")).author_login,
-            "dependabot[bot]",
-        )
+        user_pull = MODULE.parse_pull_request(pull_payload())
+        bot_pull = MODULE.parse_pull_request(pull_payload(author="dependabot[bot]", author_type="Bot"))
+        self.assertEqual(user_pull.author_login, "octocat")
+        self.assertFalse(user_pull.is_automation_author())
+        self.assertEqual(bot_pull.author_login, "dependabot[bot]")
+        self.assertTrue(bot_pull.is_automation_author())
 
     def test_parse_pull_request_rejects_unsafe_or_missing_identities(self) -> None:
         for author in ("bad/login", "", "octocat[bot]extra"):
@@ -121,6 +142,14 @@ class RequireRepoStarTests(unittest.TestCase):
         parsed = MODULE.parse_graphql_pull_request(graphql_pr_node(contexts=[], total_count=101))
         self.assertIsNone(parsed.star_check)
 
+    def test_graphql_pull_parser_uses_bot_actor_type(self) -> None:
+        parsed = MODULE.parse_graphql_pull_request(graphql_pr_node(author="dependabot", author_type="Bot"))
+        self.assertEqual(parsed.author_login, "dependabot")
+        self.assertTrue(parsed.is_automation_author())
+
+    def test_open_pull_request_query_requests_author_type(self) -> None:
+        self.assertIn("author { __typename login }", MODULE.OPEN_PULL_REQUESTS_QUERY)
+
     def test_graphql_open_pull_requests_paginates_with_cursor(self) -> None:
         responses = [
             graphql_page([graphql_pr_node(7, "octocat")], has_next=True, cursor="cursor-2"),
@@ -142,27 +171,55 @@ class RequireRepoStarTests(unittest.TestCase):
             MODULE.github_graphql("query { viewer { login } }", {}, "test-token")
 
     def test_list_repository_stargazers_paginates_and_normalizes_logins(self) -> None:
-        first_page = [{"login": f"user{index}"} for index in range(99)]
-        first_page.append({"login": "OctoCat"})
         responses = [
-            {"stargazers_count": 101},
-            first_page,
-            [{"user": {"login": "Second-User"}}],
+            stargazers_page(["OctoCat"], total_count=2, has_next=True, cursor="cursor-2"),
+            stargazers_page(["Second-User"], total_count=2),
         ]
-        with patch.object(MODULE, "github_api", side_effect=responses) as api:
+        with patch.object(MODULE, "github_graphql", side_effect=responses) as graphql:
             stargazers = MODULE.list_repository_stargazers("example/repo", "test-token")
         self.assertIn("octocat", stargazers)
         self.assertIn("second-user", stargazers)
-        self.assertEqual(api.call_args_list[0].args[0], "/repos/example/repo")
-        self.assertIn("page=1", api.call_args_list[1].args[0])
-        self.assertIn("page=2", api.call_args_list[2].args[0])
+        self.assertEqual(graphql.call_args_list[0].args[0], MODULE.REPOSITORY_STARGAZERS_QUERY)
+        self.assertEqual(graphql.call_args_list[0].args[1]["cursor"], None)
+        self.assertEqual(graphql.call_args_list[1].args[1]["cursor"], "cursor-2")
 
-    def test_empty_stargazer_page_is_treated_as_access_redaction_when_stars_exist(self) -> None:
+    def test_empty_stargazer_pages_are_treated_as_access_redaction_when_stars_exist(self) -> None:
         with patch.object(
+            MODULE,
+            "github_graphql",
+            return_value=stargazers_page([], total_count=3),
+        ), patch.object(
             MODULE,
             "github_api",
             side_effect=[{"stargazers_count": 3}, []],
         ), self.assertRaises(MODULE.StargazerAccessError):
+            MODULE.list_repository_stargazers("example/repo", "test-token")
+
+    def test_restricted_graphql_stargazers_fall_back_to_rest_listing(self) -> None:
+        with patch.object(
+            MODULE,
+            "github_graphql",
+            side_effect=RuntimeError("GitHub GraphQL failed: Resource not accessible by integration"),
+        ), patch.object(
+            MODULE,
+            "github_api",
+            side_effect=[{"stargazers_count": 1}, [{"login": "OctoCat"}]],
+        ) as api:
+            stargazers = MODULE.list_repository_stargazers("example/repo", "test-token")
+        self.assertEqual(stargazers, frozenset({"octocat"}))
+        self.assertEqual(api.call_args_list[0].args[0], "/repos/example/repo")
+        self.assertIn("/stargazers?", api.call_args_list[1].args[0])
+
+    def test_restricted_graphql_and_rest_stargazers_are_access_redaction(self) -> None:
+        with patch.object(
+            MODULE,
+            "github_graphql",
+            side_effect=RuntimeError("GitHub GraphQL failed: Resource not accessible by integration"),
+        ), patch.object(
+            MODULE,
+            "github_api",
+            side_effect=MODULE.GitHubApiError("denied", 403),
+        ), self.assertRaises(MODULE.GitHubApiError):
             MODULE.list_repository_stargazers("example/repo", "test-token")
 
     def test_user_starred_repository_paginates_until_case_insensitive_match(self) -> None:
@@ -313,8 +370,9 @@ class RequireRepoStarTests(unittest.TestCase):
         bot_pull = MODULE.PullRequest(
             number=9,
             title="Bump scanner action",
-            author_login="dependabot[bot]",
+            author_login="dependabot",
             head_sha="a" * 40,
+            author_is_bot=True,
         )
         with patch.dict(MODULE.os.environ, {"GITHUB_TOKEN": "test-token"}, clear=True), patch.object(
             MODULE,
