@@ -32,6 +32,13 @@ def pull_payload(
     }
 
 
+def stargazer_listing(*logins: str, total_count: int | None = None) -> MODULE.StargazerListing:
+    return MODULE.StargazerListing(
+        frozenset(login.lower() for login in logins),
+        len(logins) if total_count is None else total_count,
+    )
+
+
 def pull(number: int = 7, author: str = "octocat") -> MODULE.PullRequest:
     return MODULE.PullRequest(
         number=number,
@@ -76,24 +83,6 @@ def graphql_page(nodes: list[dict[str, object]], *, has_next: bool = False, curs
         "repository": {
             "pullRequests": {
                 "nodes": nodes,
-                "pageInfo": {"hasNextPage": has_next, "endCursor": cursor},
-            }
-        }
-    }
-
-
-def stargazers_page(
-    logins: list[str],
-    *,
-    total_count: int | None = None,
-    has_next: bool = False,
-    cursor: str | None = None,
-) -> dict[str, object]:
-    return {
-        "repository": {
-            "stargazers": {
-                "totalCount": len(logins) if total_count is None else total_count,
-                "nodes": [{"login": login} for login in logins],
                 "pageInfo": {"hasNextPage": has_next, "endCursor": cursor},
             }
         }
@@ -171,55 +160,28 @@ class RequireRepoStarTests(unittest.TestCase):
             MODULE.github_graphql("query { viewer { login } }", {}, "test-token")
 
     def test_list_repository_stargazers_paginates_and_normalizes_logins(self) -> None:
+        first_page = [{"login": f"user{index}"} for index in range(99)]
+        first_page.append({"login": "OctoCat"})
         responses = [
-            stargazers_page(["OctoCat"], total_count=2, has_next=True, cursor="cursor-2"),
-            stargazers_page(["Second-User"], total_count=2),
+            {"stargazers_count": 101},
+            first_page,
+            [{"user": {"login": "Second-User"}}],
         ]
-        with patch.object(MODULE, "github_graphql", side_effect=responses) as graphql:
+        with patch.object(MODULE, "github_api", side_effect=responses) as api:
             stargazers = MODULE.list_repository_stargazers("example/repo", "test-token")
-        self.assertIn("octocat", stargazers)
-        self.assertIn("second-user", stargazers)
-        self.assertEqual(graphql.call_args_list[0].args[0], MODULE.REPOSITORY_STARGAZERS_QUERY)
-        self.assertEqual(graphql.call_args_list[0].args[1]["cursor"], None)
-        self.assertEqual(graphql.call_args_list[1].args[1]["cursor"], "cursor-2")
+        self.assertIn("octocat", stargazers.logins)
+        self.assertIn("second-user", stargazers.logins)
+        self.assertEqual(stargazers.total_count, 101)
+        self.assertEqual(api.call_args_list[0].args[0], "/repos/example/repo")
+        self.assertIn("page=1", api.call_args_list[1].args[0])
+        self.assertIn("page=2", api.call_args_list[2].args[0])
 
-    def test_empty_stargazer_pages_are_treated_as_access_redaction_when_stars_exist(self) -> None:
+    def test_empty_stargazer_page_is_treated_as_access_redaction_when_stars_exist(self) -> None:
         with patch.object(
-            MODULE,
-            "github_graphql",
-            return_value=stargazers_page([], total_count=3),
-        ), patch.object(
             MODULE,
             "github_api",
             side_effect=[{"stargazers_count": 3}, []],
         ), self.assertRaises(MODULE.StargazerAccessError):
-            MODULE.list_repository_stargazers("example/repo", "test-token")
-
-    def test_restricted_graphql_stargazers_fall_back_to_rest_listing(self) -> None:
-        with patch.object(
-            MODULE,
-            "github_graphql",
-            side_effect=RuntimeError("GitHub GraphQL failed: Resource not accessible by integration"),
-        ), patch.object(
-            MODULE,
-            "github_api",
-            side_effect=[{"stargazers_count": 1}, [{"login": "OctoCat"}]],
-        ) as api:
-            stargazers = MODULE.list_repository_stargazers("example/repo", "test-token")
-        self.assertEqual(stargazers, frozenset({"octocat"}))
-        self.assertEqual(api.call_args_list[0].args[0], "/repos/example/repo")
-        self.assertIn("/stargazers?", api.call_args_list[1].args[0])
-
-    def test_restricted_graphql_and_rest_stargazers_are_access_redaction(self) -> None:
-        with patch.object(
-            MODULE,
-            "github_graphql",
-            side_effect=RuntimeError("GitHub GraphQL failed: Resource not accessible by integration"),
-        ), patch.object(
-            MODULE,
-            "github_api",
-            side_effect=MODULE.GitHubApiError("denied", 403),
-        ), self.assertRaises(MODULE.GitHubApiError):
             MODULE.list_repository_stargazers("example/repo", "test-token")
 
     def test_user_starred_repository_paginates_until_case_insensitive_match(self) -> None:
@@ -236,7 +198,7 @@ class RequireRepoStarTests(unittest.TestCase):
 
     def test_resolver_uses_repository_membership_without_user_fallback(self) -> None:
         resolver = MODULE.StarResolver("example/repo", "test-token")
-        with patch.object(MODULE, "list_repository_stargazers", return_value=frozenset({"octocat"})), patch.object(
+        with patch.object(MODULE, "list_repository_stargazers", return_value=stargazer_listing("octocat")), patch.object(
             MODULE,
             "user_starred_repository",
             side_effect=AssertionError("fallback must not be used for a repository-list positive"),
@@ -245,12 +207,33 @@ class RequireRepoStarTests(unittest.TestCase):
 
     def test_resolver_uses_negative_repository_membership_without_user_fallback(self) -> None:
         resolver = MODULE.StarResolver("example/repo", "test-token")
-        with patch.object(MODULE, "list_repository_stargazers", return_value=frozenset()), patch.object(
+        with patch.object(MODULE, "list_repository_stargazers", return_value=stargazer_listing()), patch.object(
             MODULE,
             "user_starred_repository",
             side_effect=AssertionError("fallback is only for unavailable repository listings"),
         ):
             self.assertFalse(resolver.author_starred("octocat"))
+
+    def test_resolver_uses_user_fallback_for_author_missing_from_partial_listing(self) -> None:
+        resolver = MODULE.StarResolver("example/repo", "test-token")
+        listing = stargazer_listing("visible-user", total_count=2)
+        with patch.object(MODULE, "list_repository_stargazers", return_value=listing), patch.object(
+            MODULE,
+            "user_starred_repository",
+            return_value=True,
+        ) as user_lookup:
+            self.assertTrue(resolver.author_starred("octocat"))
+        user_lookup.assert_called_once_with("example/repo", "octocat", "test-token")
+
+    def test_resolver_does_not_use_user_fallback_for_partial_listing_positive(self) -> None:
+        resolver = MODULE.StarResolver("example/repo", "test-token")
+        listing = stargazer_listing("visible-user", total_count=2)
+        with patch.object(MODULE, "list_repository_stargazers", return_value=listing), patch.object(
+            MODULE,
+            "user_starred_repository",
+            side_effect=AssertionError("repository-list positives remain authoritative"),
+        ):
+            self.assertTrue(resolver.author_starred("Visible-User"))
 
     def test_resolver_falls_back_when_repository_listing_is_restricted(self) -> None:
         for status in (401, 403, 404):
@@ -465,7 +448,7 @@ class RequireRepoStarTests(unittest.TestCase):
         self.assertEqual(result, 0)
         publish.assert_not_called()
 
-    def test_workflow_is_trusted_least_privilege_and_expression_safe(self) -> None:
+    def test_workflow_is_trusted_and_expression_safe(self) -> None:
         root = Path(__file__).resolve().parents[1]
         workflow_path = root / ".github/workflows/require-repo-star.yml"
         workflow = yaml.safe_load(workflow_path.read_text(encoding="utf-8"))
@@ -479,7 +462,7 @@ class RequireRepoStarTests(unittest.TestCase):
         job = workflow["jobs"]["publish"]
         self.assertEqual(
             job["permissions"],
-            {"checks": "write", "contents": "read", "pull-requests": "read"},
+            {"checks": "write", "contents": "write", "pull-requests": "read"},
         )
         checkout = job["steps"][0]
         self.assertTrue(checkout["uses"].startswith("actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683"))

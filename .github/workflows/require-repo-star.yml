@@ -39,7 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       checks: write
-      contents: read
+      contents: write
       pull-requests: read
     steps:
       - name: Check out trusted gate

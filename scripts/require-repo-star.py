@@ -51,6 +51,15 @@ class StarCheckState:
 
 
 @dataclass(frozen=True)
+class StargazerListing:
+    logins: frozenset[str]
+    total_count: int
+
+    def complete(self) -> bool:
+        return len(self.logins) >= self.total_count
+
+
+@dataclass(frozen=True)
 class PullRequest:
     number: int
     title: str
@@ -94,19 +103,6 @@ query($owner: String!, $name: String!, $cursor: String) {
           }
         }
       }
-    }
-  }
-}
-"""
-
-
-REPOSITORY_STARGAZERS_QUERY = """
-query($owner: String!, $name: String!, $cursor: String) {
-  repository(owner: $owner, name: $name) {
-    stargazers(first: 100, after: $cursor, orderBy: {field: STARRED_AT, direction: DESC}) {
-      totalCount
-      pageInfo { hasNextPage endCursor }
-      nodes { login }
     }
   }
 }
@@ -354,61 +350,6 @@ def pull_request_still_open(repository: str, pull: PullRequest, token: str) -> b
     return True
 
 
-def list_repository_stargazers_graphql(repository: str, token: str) -> frozenset[str]:
-    """Return normalized visible stargazer logins through GraphQL."""
-
-    owner, name = repository.split("/", 1)
-    expected_count: int | None = None
-    stargazers: set[str] = set()
-    cursor: str | None = None
-    for _page in range(MAX_STAR_PAGES):
-        try:
-            data = github_graphql(
-                REPOSITORY_STARGAZERS_QUERY,
-                {"owner": owner, "name": name, "cursor": cursor},
-                token,
-            )
-        except RuntimeError as error:
-            message = str(error).lower()
-            if any(term in message for term in ("resource not accessible", "forbidden", "unauthorized", "permission")):
-                raise StargazerAccessError("repository stargazer list is not accessible") from error
-            raise
-
-        repository_data = data.get("repository")
-        connection = repository_data.get("stargazers") if isinstance(repository_data, dict) else None
-        if not isinstance(connection, dict):
-            raise RuntimeError("GitHub GraphQL returned no stargazer connection")
-        total_count = connection.get("totalCount")
-        if not isinstance(total_count, int) or isinstance(total_count, bool) or total_count < 0:
-            raise RuntimeError("GitHub GraphQL returned an invalid stargazer count")
-        if expected_count is None:
-            expected_count = total_count
-
-        nodes = connection.get("nodes")
-        if not isinstance(nodes, list):
-            raise RuntimeError("GitHub GraphQL returned invalid stargazer nodes")
-        for node in nodes:
-            login = node.get("login") if isinstance(node, dict) else None
-            if isinstance(login, str) and valid_login(login):
-                stargazers.add(login.lower())
-
-        page_info = connection.get("pageInfo")
-        if not isinstance(page_info, dict):
-            raise RuntimeError("GitHub GraphQL returned invalid stargazer pagination")
-        if page_info.get("hasNextPage") is not True:
-            break
-        end_cursor = page_info.get("endCursor")
-        if not isinstance(end_cursor, str) or not end_cursor:
-            raise RuntimeError("GitHub GraphQL returned no stargazer page cursor")
-        cursor = end_cursor
-    else:
-        raise RuntimeError(f"stargazer pagination exceeded {MAX_STAR_PAGES} pages")
-
-    if expected_count and not stargazers:
-        raise StargazerAccessError("repository stargazer list is empty even though the repository has stars")
-    return frozenset(stargazers)
-
-
 def repository_star_count(repository: str, token: str) -> int:
     payload = github_api(repository_path(repository), token)
     if not isinstance(payload, dict):
@@ -419,8 +360,8 @@ def repository_star_count(repository: str, token: str) -> int:
     return count
 
 
-def list_repository_stargazers_rest(repository: str, token: str) -> frozenset[str]:
-    """Return normalized visible stargazer logins through the REST list API."""
+def list_repository_stargazers(repository: str, token: str) -> StargazerListing:
+    """Return visible repository stargazer logins and the total star count."""
 
     expected_count = repository_star_count(repository, token)
     stargazers: set[str] = set()
@@ -441,16 +382,7 @@ def list_repository_stargazers_rest(repository: str, token: str) -> frozenset[st
 
     if expected_count > 0 and not stargazers:
         raise StargazerAccessError("repository stargazer list is empty even though the repository has stars")
-    return frozenset(stargazers)
-
-
-def list_repository_stargazers(repository: str, token: str) -> frozenset[str]:
-    """Return normalized logins currently visible in the repository star list."""
-
-    try:
-        return list_repository_stargazers_graphql(repository, token)
-    except StargazerAccessError:
-        return list_repository_stargazers_rest(repository, token)
+    return StargazerListing(frozenset(stargazers), expected_count)
 
 
 def user_starred_repository(repository: str, author_login: str, token: str) -> bool:
@@ -474,15 +406,15 @@ def user_starred_repository(repository: str, author_login: str, token: str) -> b
 class StarResolver:
     """Resolve author star state once per run.
 
-    The repository stargazer list is authoritative when the installation token
-    can read it. Public per-user star lists are only a fallback for GitHub's
-    restricted/redacted stargazer-list responses.
+    The complete repository stargazer list is authoritative when the
+    installation token can read it. Public per-user star lists are only a
+    fallback for restricted or partial stargazer-list responses.
     """
 
     def __init__(self, repository: str, token: str):
         self.repository = repository
         self.token = token
-        self._repository_stargazers: frozenset[str] | None = None
+        self._repository_stargazers: StargazerListing | None = None
         self._repository_listing_failed = False
         self._user_cache: dict[str, bool] = {}
 
@@ -497,8 +429,15 @@ class StarResolver:
             try:
                 if self._repository_stargazers is None:
                     self._repository_stargazers = list_repository_stargazers(self.repository, self.token)
-                    print(f"Loaded {len(self._repository_stargazers)} visible repository stargazer entries")
-                return normalized in self._repository_stargazers
+                    print(
+                        "Loaded "
+                        f"{len(self._repository_stargazers.logins)} of {self._repository_stargazers.total_count} "
+                        "visible repository stargazer entries"
+                    )
+                if normalized in self._repository_stargazers.logins:
+                    return True
+                if self._repository_stargazers.complete():
+                    return False
             except StargazerAccessError as error:
                 self._use_user_fallback(str(error))
             except GitHubApiError as error:
