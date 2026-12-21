@@ -4368,12 +4368,14 @@
       "source": "awesome-ai-plugins",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
       "owner": "LumioGames",
       "repo": "vibe-game-publishing",
       "url": "https://github.com/LumioGames/vibe-game-publishing",
       "install_url": "https://raw.githubusercontent.com/LumioGames/vibe-game-publishing/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/LumioGames/vibe-game-publishing#readme",
       "commercial_candidate": false
     },
     {
@@ -11817,6 +11819,22 @@
       "commercial_candidate": true
     },
     {
+      "name": "HopBase API Skill",
+      "displayName": "HopBase API Skill",
+      "description": "Installable Agent Skill (`SKILL.md`) and zero-dependency Python verifier for integrating and troubleshooting the HopBase AI gateway across OpenAI, native Anthropic (Claude Code), Gemini, DeepSeek V4.1 Flash, and async video APIs (Seedance 2.5, Kling 4.0, Wan 3.0, MiniMax Hailuo H3)",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "detongz",
+      "repo": "hopbase-api-skill",
+      "url": "https://github.com/detongz/hopbase-api-skill",
+      "installation_url": "https://github.com/detongz/hopbase-api-skill#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Hostemi",
       "displayName": "Hostemi",
       "description": "Agent Skills (`hostemi`, `pricing-strategy`, `get-started`) and a Claude Code plugin for the hosted OAuth MCP server of Hostemi, so a host runs Airbnb, Booking.com, Vrbo and other short-term rental listings (calendar, prices, bookings, guest messages, booking website) from their AI, with every change proposed as a preview first",
@@ -15906,6 +15924,22 @@
       "repo": "claude-code-cache-warmer",
       "url": "https://github.com/paulbkim-dev/claude-code-cache-warmer",
       "install_url": "https://raw.githubusercontent.com/paulbkim-dev/claude-code-cache-warmer/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "cachescope",
+      "displayName": "cachescope",
+      "description": "Offline prompt cache analyzer, root-cause waste debugger (ttl_expired, prefix_mutation, uncached_tail, model_switch), and 5m vs 1h TTL ROI simulator for Claude Code, Pi, and Codex CLI transcripts",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "TranHoaiPhu",
+      "repo": "cachescope",
+      "url": "https://github.com/TranHoaiPhu/cachescope",
+      "install_url": "https://raw.githubusercontent.com/TranHoaiPhu/cachescope/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -27039,7 +27073,7 @@
     {
       "name": "Grip",
       "displayName": "Grip",
-      "description": "Claude Code plugin that registers the Grip MCP server: browser automation CLI and MCP server for agents, working with your logged-in browser profiles; paid, $79/yr",
+      "description": "Claude Code plugin that registers the Grip MCP server: browser automation CLI and MCP server for agents, working with your logged-in browser profiles; paid, $129/yr",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "platform": "claude-code",

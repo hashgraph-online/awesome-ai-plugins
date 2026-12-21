@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-21",
-  "total": 2580,
+  "total": 2582,
   "platforms": [
     "codex",
     "grok",
@@ -4119,9 +4119,11 @@
       "install_url": "https://raw.githubusercontent.com/LumioGames/vibe-game-publishing/HEAD/.codex-plugin/plugin.json",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/LumioGames/vibe-game-publishing#readme"
     },
     {
       "name": "Vibe Gaming",
@@ -11111,6 +11113,21 @@
       ]
     },
     {
+      "name": "HopBase API Skill",
+      "url": "https://github.com/detongz/hopbase-api-skill",
+      "owner": "detongz",
+      "repo": "hopbase-api-skill",
+      "description": "Installable Agent Skill (`SKILL.md`) and zero-dependency Python verifier for integrating and troubleshooting the HopBase AI gateway across OpenAI, native Anthropic (Claude Code), Gemini, DeepSeek V4.1 Flash, and async video APIs (Seedance 2.5, Kling 4.0, Wan 3.0, MiniMax Hailuo H3)",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/detongz/hopbase-api-skill#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Hostemi",
       "url": "https://github.com/norbertlevente/hostemi-agent",
       "owner": "norbertlevente",
@@ -14934,6 +14951,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/paulbkim-dev/claude-code-cache-warmer/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "cachescope",
+      "url": "https://github.com/TranHoaiPhu/cachescope",
+      "owner": "TranHoaiPhu",
+      "repo": "cachescope",
+      "description": "Offline prompt cache analyzer, root-cause waste debugger (ttl_expired, prefix_mutation, uncached_tail, model_switch), and 5m vs 1h TTL ROI simulator for Claude Code, Pi, and Codex CLI transcripts",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/TranHoaiPhu/cachescope/HEAD/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -25334,7 +25366,7 @@
       "url": "https://github.com/DO-SAY-GO/grip-plugin",
       "owner": "DO-SAY-GO",
       "repo": "grip-plugin",
-      "description": "Claude Code plugin that registers the Grip MCP server: browser automation CLI and MCP server for agents, working with your logged-in browser profiles; paid, $79/yr",
+      "description": "Claude Code plugin that registers the Grip MCP server: browser automation CLI and MCP server for agents, working with your logged-in browser profiles; paid, $129/yr",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
