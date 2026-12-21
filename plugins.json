@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-20",
-  "total": 2410,
+  "last_updated": "2026-12-21",
+  "total": 2580,
   "platforms": [
     "codex",
     "grok",
@@ -6658,9 +6658,11 @@
       "source_ref": "codex-plugin",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "installation_url": "https://github.com/PerrinYong/jops-for-jenkins#readme"
     },
     {
       "name": "Kachilu Browser",
@@ -11964,6 +11966,21 @@
       ]
     },
     {
+      "name": "other-history",
+      "url": "https://github.com/suuuuuu-1/other-history",
+      "owner": "suuuuuu-1",
+      "repo": "other-history",
+      "description": "Read-only Agent Skill (Python 3.8+ stdlib, optional Zstd decoder for DSH bodies) that lets coding agents inspect raw local session history from Claude Code, Codex, Antigravity (incl. legacy Gemini CLI), Cursor / Grok Build, OpenCode, and DeepSeek Harness (dsh), with always-on secret redaction and no index, daemon, or network calls",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/suuuuuu-1/other-history#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "OursMeme",
       "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
       "owner": "muranwirebaugh-cmyk",
@@ -13293,6 +13310,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/Jeffallan/writing-with-agents#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "YouTube Transcript Skill",
+      "url": "https://github.com/TranscriptFetch/youtube-transcript-skill",
+      "owner": "TranscriptFetch",
+      "repo": "youtube-transcript-skill",
+      "description": "Agent Skill for Claude Code, Codex, Cursor and other agents that fetches YouTube transcripts with timestamps, falling back to audio transcription when a video has no captions, and lists search results, channels and playlists through the TranscriptFetch API",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/TranscriptFetch/youtube-transcript-skill#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "agent-skills"
@@ -33714,11 +33746,39 @@
       ]
     },
     {
+      "name": "dsh-academic-workbench",
+      "url": "https://github.com/PerryLink/dsh-academic-workbench",
+      "owner": "PerryLink",
+      "repo": "dsh-academic-workbench",
+      "description": "Academic research workbench for DeepSeek Harness that registers submission, grant and ethics and systematic-review skills orchestrating preflight, NSFC, IRB, DMP and dataset checks and evidence packages",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-agent-team",
       "url": "https://github.com/Contexera/dsh-agent-team",
       "owner": "Contexera",
       "repo": "dsh-agent-team",
       "description": "DeepSeek Harness plugin providing persistent team agents with per-member memory, Channels, and durable Task Threads",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-ap-three-way",
+      "url": "https://github.com/PerryLink/dsh-ap-three-way",
+      "owner": "PerryLink",
+      "repo": "dsh-ap-three-way",
+      "description": "AP invoice, PO and GRN three-way matching for DeepSeek Harness with tolerance policy and exception workpaper output",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33742,11 +33802,179 @@
       ]
     },
     {
+      "name": "dsh-aqua-input-check",
+      "url": "https://github.com/PerryLink/dsh-aqua-input-check",
+      "owner": "PerryLink",
+      "repo": "dsh-aqua-input-check",
+      "description": "Checks aquaculture input records for consistency across dosage, withdrawal periods and harvest intervals for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-ar-aging",
+      "url": "https://github.com/PerryLink/dsh-ar-aging",
+      "owner": "PerryLink",
+      "repo": "dsh-ar-aging",
+      "description": "Accounts-receivable aging for DeepSeek Harness with local CSV ledger ingest, age-bucket reports, customer summaries, overdue ratios and top-overdue lists",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-ar-collection",
+      "url": "https://github.com/PerryLink/dsh-ar-collection",
+      "owner": "PerryLink",
+      "repo": "dsh-ar-collection",
+      "description": "Per-customer receivables collection plans, local collection-letter drafts and collection-list CSV exports for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-archive-check",
+      "url": "https://github.com/PerryLink/dsh-archive-check",
+      "owner": "PerryLink",
+      "repo": "dsh-archive-check",
+      "description": "Checks archival completeness and retention periods for DeepSeek Harness based on the Archives Law and related rules, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-atlas",
       "url": "https://github.com/jameswatt139240-crypto/dsh-ATLAS",
       "owner": "jameswatt139240-crypto",
       "repo": "dsh-ATLAS",
       "description": "Type @ in the DeepSeek Harness composer to reference files by line range (@src/a.ts:12-40), skills, plugins and any git repo, with the token cost of each reference shown before you send; install with `dsh plugin --profile web add @sidequest-007/dsh-atlas`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-attendance-check",
+      "url": "https://github.com/PerryLink/dsh-attendance-check",
+      "owner": "PerryLink",
+      "repo": "dsh-attendance-check",
+      "description": "Attendance and overtime reconciliation for DeepSeek Harness from a local punch CSV, covering daily hours, overtime, over-limit days, missing punches, short breaks and monthly caps",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-audit-log",
+      "url": "https://github.com/PerryLink/dsh-audit-log",
+      "owner": "PerryLink",
+      "repo": "dsh-audit-log",
+      "description": "Local hash-chained audit log for DeepSeek Harness with tamper-evident append, verification, retention and SIEM-friendly JSONL/JSON export",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-auto-review",
+      "url": "https://github.com/PerryLink/dsh-auto-review",
+      "owner": "PerryLink",
+      "repo": "dsh-auto-review",
+      "description": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent or local non-generative decision model decides allow or deny, with fail-closed fallback and session-log audit",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-autotier",
+      "url": "https://github.com/PerryLink/dsh-autotier",
+      "owner": "PerryLink",
+      "repo": "dsh-autotier",
+      "description": "Automatic strong/cheap model-tier routing for DeepSeek Harness, with plan-mode handoff, high-risk guards, failure escalation and `/tier` status tools",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-bankrec",
+      "url": "https://github.com/PerryLink/dsh-bankrec",
+      "owner": "PerryLink",
+      "repo": "dsh-bankrec",
+      "description": "Bank-statement ingest, CAMT.053/MT940 reconciliation and three-sheet workpapers for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-bid-ca-precheck",
+      "url": "https://github.com/PerryLink/dsh-bid-ca-precheck",
+      "owner": "PerryLink",
+      "repo": "dsh-bid-ca-precheck",
+      "description": "Prechecks bid-document compliance against tender requirements item by item for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-bid-health-check",
+      "url": "https://github.com/PerryLink/dsh-bid-health-check",
+      "owner": "PerryLink",
+      "repo": "dsh-bid-health-check",
+      "description": "Reads RequirementsPack and bid documents to report which requirements appear answered, which are unanswered and which cannot be located for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-bid-qual-check",
+      "url": "https://github.com/PerryLink/dsh-bid-qual-check",
+      "owner": "PerryLink",
+      "repo": "dsh-bid-qual-check",
+      "description": "Checks bidder qualification conditions against supporting evidence for DeepSeek Harness, reporting discrepancies only",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33784,11 +34012,137 @@
       ]
     },
     {
+      "name": "dsh-budget",
+      "url": "https://github.com/PerryLink/dsh-budget",
+      "owner": "PerryLink",
+      "repo": "dsh-budget",
+      "description": "Cost governance for DeepSeek Harness with per-model, per-session and per-day token/cost metering, budget caps and alert/block/degrade policies, carbon estimates and latency benchmarks",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-canteen-retention-check",
+      "url": "https://github.com/PerryLink/dsh-canteen-retention-check",
+      "owner": "PerryLink",
+      "repo": "dsh-canteen-retention-check",
+      "description": "Checks canteen sample-retention ledgers for required fields, 125 g minimum samples, 48-hour refrigeration and leftover template placeholders",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-cert-mcp",
+      "url": "https://github.com/PerryLink/dsh-cert-mcp",
+      "owner": "PerryLink",
+      "repo": "dsh-cert-mcp",
+      "description": "Read-only MCP server exposing certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins from the dsh-plugin-attestation registry",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-checkpoint-rewind",
+      "url": "https://github.com/PerryLink/dsh-checkpoint-rewind",
+      "owner": "PerryLink",
+      "repo": "dsh-checkpoint-rewind",
+      "description": "Unified DeepSeek Harness checkpoints for session, workspace and config state with one-shot rollback, pairwise diffs and seed-replay session restoration",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-cite-verify",
+      "url": "https://github.com/PerryLink/dsh-cite-verify",
+      "owner": "PerryLink",
+      "repo": "dsh-cite-verify",
+      "description": "Verifies citation existence and metadata for DeepSeek Harness through Crossref, PubMed and arXiv, with field-by-field comparisons, retraction observations and content-addressed evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-claim-check",
+      "url": "https://github.com/PerryLink/dsh-claim-check",
+      "owner": "PerryLink",
+      "repo": "dsh-claim-check",
+      "description": "Deterministic claim-support checking for DeepSeek Harness with verbatim quote spans, number matching, contradiction and negation checks, REP v1 evidence records and SARIF output",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-claude-move",
+      "url": "https://github.com/PerryLink/dsh-claude-move",
+      "owner": "PerryLink",
+      "repo": "dsh-claude-move",
+      "description": "Copy-only migration wizard that imports Claude Code, Codex, OpenCode and Hermes sessions, memories, skills, instructions and slash commands into DeepSeek Harness as resumable sessions",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-click",
+      "url": "https://github.com/PerryLink/dsh-click",
+      "owner": "PerryLink",
+      "repo": "dsh-click",
+      "description": "Windows-first native desktop control (UIA) for DeepSeek Harness with screen capture, accessibility-tree reading, mouse and keyboard actions and approval-gated mutations",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-clinic",
       "url": "https://github.com/PerryLink/dsh-clinic",
       "owner": "PerryLink",
       "repo": "dsh-clinic",
       "description": "Zero-dependency static and sandbox-smoke checker for DeepSeek Harness plugins, covering package structure, Cordis contract scans, keyless headless smoke tests, and ecosystem-listing checks",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-codemod",
+      "url": "https://github.com/PerryLink/dsh-codemod",
+      "owner": "PerryLink",
+      "repo": "dsh-codemod",
+      "description": "Plugin-author upgrade skill for DeepSeek Harness that detects the caller peer band and routes to matching migration corridor cards via a zero-dependency seam scanner and npx CLI",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33812,11 +34166,165 @@
       ]
     },
     {
+      "name": "dsh-community-bench",
+      "url": "https://github.com/PerryLink/dsh-community-bench",
+      "owner": "PerryLink",
+      "repo": "dsh-community-bench",
+      "description": "Adds an in-app Community Bench tab to the dsh-score public-evidence layer, reading the public registry and showing GOE and unrated evidence without local scoring",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-composer-history",
+      "url": "https://github.com/PerryLink/dsh-composer-history",
+      "owner": "PerryLink",
+      "repo": "dsh-composer-history",
+      "description": "Terminal-style input history for the DeepSeek Harness web composer with edge-first arrows, draft and caret restore, browser-local history, Ctrl+R reverse search, workspace-scoped recall and compaction-aware notices",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-config-manager",
       "url": "https://github.com/xiajiajun516/dsh-config-manager",
       "owner": "xiajiajun516",
       "repo": "dsh-config-manager",
       "description": "Backup, restore, export, import, migrate and sync your complete DeepSeek Harness (DSH) configuration \u2014 settings, model providers, plugins, MCP servers, skills, agent presets and workspaces \u2014 and restore your whole environment on a new machine with one click",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-construction-doc-check",
+      "url": "https://github.com/PerryLink/dsh-construction-doc-check",
+      "owner": "PerryLink",
+      "repo": "dsh-construction-doc-check",
+      "description": "Scans construction-project document directories for missing required records, apparent out-of-date versions and empty files for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-contract-renewal",
+      "url": "https://github.com/PerryLink/dsh-contract-renewal",
+      "owner": "PerryLink",
+      "repo": "dsh-contract-renewal",
+      "description": "Contract register for DeepSeek Harness that lists expired, renewal-window and soon-due contracts for a given date and exports CSV",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-contract-suite",
+      "url": "https://github.com/PerryLink/dsh-contract-suite",
+      "owner": "PerryLink",
+      "repo": "dsh-contract-suite",
+      "description": "One-command install for the dsh-legal-intake and dsh-legal-clause DeepSeek Harness plugins",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-cua-industry-sop",
+      "url": "https://github.com/PerryLink/dsh-cua-industry-sop",
+      "owner": "PerryLink",
+      "repo": "dsh-cua-industry-sop",
+      "description": "Installable read-only industry CUA SOP bundle for DeepSeek Harness covering bank-statement and receipt, invoice and document and legacy ERP report exports with approval gates, checkpoints and evidence manifests",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-customs-doc-check",
+      "url": "https://github.com/PerryLink/dsh-customs-doc-check",
+      "owner": "PerryLink",
+      "repo": "dsh-customs-doc-check",
+      "description": "Checks customs-declaration document consistency across forms against published filing rules and reports discrepancies only for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-data-quality",
+      "url": "https://github.com/PerryLink/dsh-data-quality",
+      "owner": "PerryLink",
+      "repo": "dsh-data-quality",
+      "description": "Deterministic data profiling, cleaning, verification and quality contracts for DeepSeek Harness, with reusable capability seams, tools and workspace-aware reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-dataset-card",
+      "url": "https://github.com/PerryLink/dsh-dataset-card",
+      "owner": "PerryLink",
+      "repo": "dsh-dataset-card",
+      "description": "Dataset documentation for DeepSeek Harness with bounded CSV, TSV, JSON and JSONL profiling, redacted PII detection, Datasheet-style card warnings and Markdown/JSON/SARIF output that stores the analysis but never the raw rows",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-decision-record",
+      "url": "https://github.com/PerryLink/dsh-decision-record",
+      "owner": "PerryLink",
+      "repo": "dsh-decision-record",
+      "description": "Turns a DeepSeek Harness session into architecture decision records covering decisions, context, alternatives, consequences and evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-defend",
+      "url": "https://github.com/PerryLink/dsh-defend",
+      "owner": "PerryLink",
+      "repo": "dsh-defend",
+      "description": "Prompt-injection, jailbreak and secret-leak defense for DeepSeek Harness using Aho-Corasick/regex detection over messages, context, tool arguments, tool values, prompts and descriptions, with allow/ask/block interception and sanitized audit records",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33840,11 +34348,95 @@
       ]
     },
     {
+      "name": "dsh-deliverables",
+      "url": "https://github.com/PerryLink/dsh-deliverables",
+      "owner": "PerryLink",
+      "repo": "dsh-deliverables",
+      "description": "Deliverable skill pack for DeepSeek Harness that turns workpapers, sealed reports and preflight findings into editable XLSX, Word, PDF, HTML and PPT with traceable sources",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-demurrage-ledger",
+      "url": "https://github.com/PerryLink/dsh-demurrage-ledger",
+      "owner": "PerryLink",
+      "repo": "dsh-demurrage-ledger",
+      "description": "Checks demurrage ledger arithmetic for free-time periods and rates against overdue days and amounts for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-dmp",
+      "url": "https://github.com/PerryLink/dsh-dmp",
+      "owner": "PerryLink",
+      "repo": "dsh-dmp",
+      "description": "Data-management-plan tooling for DeepSeek Harness with a ten-section scaffold, completeness and consistency checks and Markdown/JSON/SARIF export",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-doc-anchor",
       "url": "https://github.com/PerryLink/dsh-doc-anchor",
       "owner": "PerryLink",
       "repo": "dsh-doc-anchor",
       "description": "DeepSeek Harness plugin that snapshots PDF, HTML, LaTeX, and Markdown sources with page, section, paragraph, and character anchors plus table grids for locatable evidence records",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-docx-redline",
+      "url": "https://github.com/PerryLink/dsh-docx-redline",
+      "owner": "PerryLink",
+      "repo": "dsh-docx-redline",
+      "description": "Inspects DOCX structure, performs byte-exact roundtrip checks and applies limited exact-run text replacements for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-doublecheck",
+      "url": "https://github.com/PerryLink/dsh-doublecheck",
+      "owner": "PerryLink",
+      "repo": "dsh-doublecheck",
+      "description": "Delivery quality gate for DeepSeek Harness that grills requirements, tests the implementation, proves the delivery and gates handoff with a deliverable or rework decision",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-draw",
+      "url": "https://github.com/PerryLink/dsh-draw",
+      "owner": "PerryLink",
+      "repo": "dsh-draw",
+      "description": "Unified static-image generation router for DeepSeek Harness with OpenAI-compatible engine routing, health-aware fallback, quota accounting and durable workspace attachments",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33868,11 +34460,305 @@
       ]
     },
     {
+      "name": "dsh-drill-script-check",
+      "url": "https://github.com/PerryLink/dsh-drill-script-check",
+      "owner": "PerryLink",
+      "repo": "dsh-drill-script-check",
+      "description": "Checks emergency-drill scripts for stage, response-level, command and resource completeness for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-eia-guide-check",
+      "url": "https://github.com/PerryLink/dsh-eia-guide-check",
+      "owner": "PerryLink",
+      "repo": "dsh-eia-guide-check",
+      "description": "Checks environmental-impact-assessment guideline applicability and execution-standard consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-einvoice",
+      "url": "https://github.com/PerryLink/dsh-einvoice",
+      "owner": "PerryLink",
+      "repo": "dsh-einvoice",
+      "description": "File-level Chinese e-invoice OFD/XML ingest, parsing, deduplication and local archival for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-emergency-plan",
+      "url": "https://github.com/PerryLink/dsh-emergency-plan",
+      "owner": "PerryLink",
+      "repo": "dsh-emergency-plan",
+      "description": "Checks emergency-plan element completeness and clause-level page locators for DeepSeek Harness based on GB/T 29639-2020 and related public documents",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-essay-rubric-check",
+      "url": "https://github.com/PerryLink/dsh-essay-rubric-check",
+      "owner": "PerryLink",
+      "repo": "dsh-essay-rubric-check",
+      "description": "Checks essay-rubric scoring for consistency across rubric items, source locators and score arithmetic for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-eval-pack",
+      "url": "https://github.com/PerryLink/dsh-eval-pack",
+      "owner": "PerryLink",
+      "repo": "dsh-eval-pack",
+      "description": "Lints public or synthetic eval packs and deterministically grades JSON results for DeepSeek Harness without claiming validated benchmark status",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-evidence-check",
+      "url": "https://github.com/PerryLink/dsh-evidence-check",
+      "owner": "PerryLink",
+      "repo": "dsh-evidence-check",
+      "description": "Checks evidence-list completeness against facts to be proved and evidence elements for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-excel-reconcile",
+      "url": "https://github.com/PerryLink/dsh-excel-reconcile",
+      "owner": "PerryLink",
+      "repo": "dsh-excel-reconcile",
+      "description": "Aligns two Excel/CSV tables by primary key, compares fields within tolerances and exports Markdown reports, JSON results and a difference workbook for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-export-ctl-check",
+      "url": "https://github.com/PerryLink/dsh-export-ctl-check",
+      "owner": "PerryLink",
+      "repo": "dsh-export-ctl-check",
+      "description": "Checks export-control item ledgers against control lists, end-use and license requirements for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-famling",
+      "url": "https://github.com/PerryLink/dsh-famling",
+      "owner": "PerryLink",
+      "repo": "dsh-famling",
+      "description": "Famling sidebar-footer pixel pet for DeepSeek Harness with Tinglan, Ragdoll cat and Golden Retriever animations, region-aware interactions, chat personas, a settings popup and a content-pack contract",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-fast",
+      "url": "https://github.com/PerryLink/dsh-fast",
+      "owner": "PerryLink",
+      "repo": "dsh-fast",
+      "description": "Read-only performance diagnostics for DeepSeek Harness covering session load timing, spill hits, compaction, context-injection volume and LLM cache hit rate via `/fast` and `fast_report`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-fin-sources",
+      "url": "https://github.com/PerryLink/dsh-fin-sources",
+      "owner": "PerryLink",
+      "repo": "dsh-fin-sources",
+      "description": "Read-only finance source layer for DeepSeek Harness that registers bank, ERP, invoice and Zotero inputs plus CUA SOP boundaries while preferring official exports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-fin-statement",
+      "url": "https://github.com/PerryLink/dsh-fin-statement",
+      "owner": "PerryLink",
+      "repo": "dsh-fin-statement",
+      "description": "Deterministic balance-sheet, income-statement and cash-flow tie-out workpapers for DeepSeek Harness with multi-period cash continuity and a SHA-256 evidence manifest",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-finclose-workbench",
+      "url": "https://github.com/PerryLink/dsh-finclose-workbench",
+      "owner": "PerryLink",
+      "repo": "dsh-finclose-workbench",
+      "description": "Month-end finance-close workbench for DeepSeek Harness that orchestrates tie-out, bank and GL reconciliation, three-way AP matching and invoice checks through existing finance plugins",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-finops-suite",
+      "url": "https://github.com/PerryLink/dsh-finops-suite",
+      "owner": "PerryLink",
+      "repo": "dsh-finops-suite",
+      "description": "One-command finance-ops suite for DeepSeek Harness that bundles invoice, bank-reconciliation, three-way AP and travel-reconciliation plugins",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-flash-presets",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
       "owner": "LarryE135",
       "repo": "dsh-flash-presets",
       "description": "DSH agent presets shipped as a `dsh.bundle` combo package that tune per-turn round budgets, tool-output folding, and task-completion criteria to cut token spend on DeepSeek V4.1 Flash",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-fmea-table-check",
+      "url": "https://github.com/PerryLink/dsh-fmea-table-check",
+      "owner": "PerryLink",
+      "repo": "dsh-fmea-table-check",
+      "description": "Checks FMEA worksheet completeness and risk-priority-number consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-forecast-penalty",
+      "url": "https://github.com/PerryLink/dsh-forecast-penalty",
+      "owner": "PerryLink",
+      "repo": "dsh-forecast-penalty",
+      "description": "Checks forecast-accuracy assessment arithmetic for DeepSeek Harness against accuracy, threshold and unit-price inputs, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-forge-azure",
+      "url": "https://github.com/PerryLink/dsh-forge-azure",
+      "owner": "PerryLink",
+      "repo": "dsh-forge-azure",
+      "description": "Azure DevOps Repos forge provider for the DeepSeek Harness 0.3.x forge registry, reading and updating pull requests through the Azure DevOps REST API with a personal access token",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-forge-bitbucket",
+      "url": "https://github.com/PerryLink/dsh-forge-bitbucket",
+      "owner": "PerryLink",
+      "repo": "dsh-forge-bitbucket",
+      "description": "Bitbucket Cloud provider for the DeepSeek Harness forge registry, reading pull requests through the Bitbucket Cloud REST API 2.0",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-forge-gitee",
+      "url": "https://github.com/PerryLink/dsh-forge-gitee",
+      "owner": "PerryLink",
+      "repo": "dsh-forge-gitee",
+      "description": "Gitee provider for the DeepSeek Harness forge registry, reading pull requests through Gitee API v5",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-freight-audit",
+      "url": "https://github.com/PerryLink/dsh-freight-audit",
+      "owner": "PerryLink",
+      "repo": "dsh-freight-audit",
+      "description": "Freight rate-card versioning, carrier-bill auditing, recovery summaries and variance exports for DeepSeek Harness",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33896,11 +34782,193 @@
       ]
     },
     {
+      "name": "dsh-ghg",
+      "url": "https://github.com/PerryLink/dsh-ghg",
+      "owner": "PerryLink",
+      "repo": "dsh-ghg",
+      "description": "Electricity activity ingest, location-based GHG calculation, row verification, workpapers and a partial ESRS pack for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-github-bot",
+      "url": "https://github.com/PerryLink/dsh-github-bot",
+      "owner": "PerryLink",
+      "repo": "dsh-github-bot",
+      "description": "GitHub pull requests, reviews, issues and CI for DeepSeek Harness with approval-gated write tools, a CI composite action, a polling review bot and a status-check gate",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-gongwen-flow-check",
+      "url": "https://github.com/PerryLink/dsh-gongwen-flow-check",
+      "owner": "PerryLink",
+      "repo": "dsh-gongwen-flow-check",
+      "description": "Checks official-document circulation completeness and handling deadlines for DeepSeek Harness against public document-processing rules, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-gongwen-word-check",
+      "url": "https://github.com/PerryLink/dsh-gongwen-word-check",
+      "owner": "PerryLink",
+      "repo": "dsh-gongwen-word-check",
+      "description": "Checks official-document format elements against public Chinese government document-format standards for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-grant-cn",
+      "url": "https://github.com/PerryLink/dsh-grant-cn",
+      "owner": "PerryLink",
+      "repo": "dsh-grant-cn",
+      "description": "Chinese grant-application preflight for DeepSeek Harness with configurable checklists, section and placeholder checks, budget arithmetic, recursive material-package hashing and sealed REP evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-graph",
       "url": "https://github.com/miuzel/dsh-graph",
       "owner": "miuzel",
       "repo": "dsh-graph",
       "description": "Organizes agent work into a goal kanban with lifecycle stages, acceptance criteria, context cards, a supervisor/worker execution model and HTTP-authenticated web board; install with `dsh plugin --profile <name> add dsh-graph`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-guard-plan-qc",
+      "url": "https://github.com/PerryLink/dsh-guard-plan-qc",
+      "owner": "PerryLink",
+      "repo": "dsh-guard-plan-qc",
+      "description": "Checks labor-protection and safety-equipment allocation tables for DeepSeek Harness against public staffing-equipment standards, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-hazchem-check",
+      "url": "https://github.com/PerryLink/dsh-hazchem-check",
+      "owner": "PerryLink",
+      "repo": "dsh-hazchem-check",
+      "description": "Checks hazardous-chemical quantities against storage thresholds and major-hazard records for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-hazplan-check",
+      "url": "https://github.com/PerryLink/dsh-hazplan-check",
+      "owner": "PerryLink",
+      "repo": "dsh-hazplan-check",
+      "description": "Checks HAZOP worksheet completeness and deviation-derivation consistency against published hazard-analysis guidance for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-hidden-risk-map",
+      "url": "https://github.com/PerryLink/dsh-hidden-risk-map",
+      "owner": "PerryLink",
+      "repo": "dsh-hidden-risk-map",
+      "description": "Maps hidden-safety-hazard ledgers to applicable clauses of the Chinese major industrial-accident hazard determination standard for DeepSeek Harness as advisory prompts only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-hs-candidate",
+      "url": "https://github.com/PerryLink/dsh-hs-candidate",
+      "owner": "PerryLink",
+      "repo": "dsh-hs-candidate",
+      "description": "HS Top-3 candidates, 12-element completeness, RVC checks and tariff-version gates for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-hs-classify",
+      "url": "https://github.com/PerryLink/dsh-hs-classify",
+      "owner": "PerryLink",
+      "repo": "dsh-hs-classify",
+      "description": "Checks hierarchical consistency of commodity classification across chapters, headings, subheadings and codes for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-icd-rule-check",
+      "url": "https://github.com/PerryLink/dsh-icd-rule-check",
+      "owner": "PerryLink",
+      "repo": "dsh-icd-rule-check",
+      "description": "Checks ICD combination-code and dagger/asterisk pairing consistency for DeepSeek Harness against GB/T 14396-2016 and public usage notes, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-ifc-qto",
+      "url": "https://github.com/PerryLink/dsh-ifc-qto",
+      "owner": "PerryLink",
+      "repo": "dsh-ifc-qto",
+      "description": "IFC element and quantity inventory with CSV takeoff for DeepSeek Harness",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33924,6 +34992,20 @@
       ]
     },
     {
+      "name": "dsh-image-integrity",
+      "url": "https://github.com/PerryLink/dsh-image-integrity",
+      "owner": "PerryLink",
+      "repo": "dsh-image-integrity",
+      "description": "Checks images for duplicated or mirrored regions within or across figures using zero-dependency PNG decoding, block fingerprints and NCC confirmation for DeepSeek Harness, plus REP and SARIF reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-imagegen-video",
       "url": "https://github.com/q253595422/dsh-imagegen-video",
       "owner": "q253595422",
@@ -33938,11 +35020,179 @@
       ]
     },
     {
+      "name": "dsh-industry-research",
+      "url": "https://github.com/PerryLink/dsh-industry-research",
+      "owner": "PerryLink",
+      "repo": "dsh-industry-research",
+      "description": "Industry and company research domain pack for DeepSeek Harness with methodology skills, industry-chain modeling, source tracking, company cards and auditable reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-infinite_canvas",
       "url": "https://github.com/NINKCH/dsh-infinite_canvas",
       "owner": "NINKCH",
       "repo": "dsh-infinite_canvas",
       "description": "A DeepSeek Harness plugin adding a node-based canvas studio for scripting, storyboarding, reference images and multi-shot video generation",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-insurance-claim",
+      "url": "https://github.com/PerryLink/dsh-insurance-claim",
+      "owner": "PerryLink",
+      "repo": "dsh-insurance-claim",
+      "description": "Checks medical-insurance settlement and DRG-DIP arithmetic consistency for DeepSeek Harness, producing review workpapers and exception lists without grouping or clinical judgments",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-intelligence-workbench",
+      "url": "https://github.com/PerryLink/dsh-intelligence-workbench",
+      "owner": "PerryLink",
+      "repo": "dsh-intelligence-workbench",
+      "description": "Industry and investment research workbench for DeepSeek Harness with industry and investment skills that orchestrate existing research tools and evidence outputs",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-invoice-ledger",
+      "url": "https://github.com/PerryLink/dsh-invoice-ledger",
+      "owner": "PerryLink",
+      "repo": "dsh-invoice-ledger",
+      "description": "Checks invoice ledgers for duplicate reimbursements, tax mismatches, header/date issues and template placeholders and exports an exception list plus a normalized ledger for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-irb",
+      "url": "https://github.com/PerryLink/dsh-irb",
+      "owner": "PerryLink",
+      "repo": "dsh-irb",
+      "description": "Ethics-application checklist for DeepSeek Harness with 18 keyword checks, advisory risk levels, required safeguards and structured flags",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-labor-contract",
+      "url": "https://github.com/PerryLink/dsh-labor-contract",
+      "owner": "PerryLink",
+      "repo": "dsh-labor-contract",
+      "description": "Reviews labor-contract required clauses, probation limits and probation-pay ratios and batch-checks contract dates for DeepSeek Harness; local only and not legal advice",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-lawcite-adapter",
+      "url": "https://github.com/PerryLink/dsh-lawcite-adapter",
+      "owner": "PerryLink",
+      "repo": "dsh-lawcite-adapter",
+      "description": "Checks legal-citation verifiability and document-element completeness against names, article numbers, source text and validity status for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-laya",
+      "url": "https://github.com/PerryLink/dsh-laya",
+      "owner": "PerryLink",
+      "repo": "dsh-laya",
+      "description": "Laya typed local decisions (noul, choice and score) as a first-class Cordis service and model-visible tools for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-lc-doc-check",
+      "url": "https://github.com/PerryLink/dsh-lc-doc-check",
+      "owner": "PerryLink",
+      "repo": "dsh-lc-doc-check",
+      "description": "Checks letters of credit for document-type, copy-count, deadline and discrepancy consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-learning-gap-check",
+      "url": "https://github.com/PerryLink/dsh-learning-gap-check",
+      "owner": "PerryLink",
+      "repo": "dsh-learning-gap-check",
+      "description": "Checks competency-gap and development-plan ledgers for level gaps, actions and deadlines for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-legal-clause",
+      "url": "https://github.com/PerryLink/dsh-legal-clause",
+      "owner": "PerryLink",
+      "repo": "dsh-legal-clause",
+      "description": "Maps legal clauses into a tree with a 12-key playbook and exports an unresolved-clause report for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-legal-intake",
+      "url": "https://github.com/PerryLink/dsh-legal-intake",
+      "owner": "PerryLink",
+      "repo": "dsh-legal-intake",
+      "description": "Legal-request intake for DeepSeek Harness with EML ingestion, Message-ID deduplication and ledger export",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -33980,11 +35230,109 @@
       ]
     },
     {
+      "name": "dsh-lit-harvest",
+      "url": "https://github.com/PerryLink/dsh-lit-harvest",
+      "owner": "PerryLink",
+      "repo": "dsh-lit-harvest",
+      "description": "Deterministic multi-source literature harvesting for DeepSeek Harness across OpenAlex, Crossref, arXiv and Europe PMC, with Unpaywall resolution, quota and sufficiency checks and bounded REP run records",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-lit-watch",
+      "url": "https://github.com/PerryLink/dsh-lit-watch",
+      "owner": "PerryLink",
+      "repo": "dsh-lit-watch",
+      "description": "Saves named Crossref literature queries with time windows for DeepSeek Harness, tracks seen DOIs so repeated runs return only genuinely new items and renders Markdown digests plus SARIF",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-local-ai",
+      "url": "https://github.com/PerryLink/dsh-local-ai",
+      "owner": "PerryLink",
+      "repo": "dsh-local-ai",
+      "description": "Local Ollama model integration for DeepSeek Harness to discover, pull and inspect models, route requests by task type or keyword and fall back to the cloud",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-locator",
+      "url": "https://github.com/PerryLink/dsh-locator",
+      "owner": "PerryLink",
+      "repo": "dsh-locator",
+      "description": "Whole-disk millisecond file search for DeepSeek Harness on Windows, macOS and Linux, with a self-built index, Everything-style query language, agent tools and a Web search panel",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-lsp-actions",
+      "url": "https://github.com/PerryLink/dsh-lsp-actions",
+      "owner": "PerryLink",
+      "repo": "dsh-lsp-actions",
+      "description": "LSP action surface for DeepSeek Harness providing diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints and rename tools over language servers",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-m",
       "url": "https://github.com/iasiv5/dsh-m",
       "owner": "iasiv5",
       "repo": "dsh-m",
       "description": "DeepSeek Harness plugin marketplace: searchable community and curated listings with install, update, toggle, and uninstall handled from one sidebar panel, plus eight agent tools and a standalone `dshm` CLI; install with `dsh plugin --profile web add dsh-m`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-manuscript-check",
+      "url": "https://github.com/PerryLink/dsh-manuscript-check",
+      "owner": "PerryLink",
+      "repo": "dsh-manuscript-check",
+      "description": "Pre-submission manuscript checklist for DeepSeek Harness covering structure, declarations, CONSORT/STROBE/PRISMA starter item coverage and submission-pack scans with JSON/Markdown reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-mask",
+      "url": "https://github.com/PerryLink/dsh-mask",
+      "owner": "PerryLink",
+      "repo": "dsh-mask",
+      "description": "PII masking middleware for DeepSeek Harness that replaces phones, emails, ID cards, bank cards, keys and optionally IPs with host-side-restorable placeholders before they reach the model",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -34008,6 +35356,20 @@
       ]
     },
     {
+      "name": "dsh-mcp-extras",
+      "url": "https://github.com/PerryLink/dsh-mcp-extras",
+      "owner": "PerryLink",
+      "repo": "dsh-mcp-extras",
+      "description": "Adds MCP prompt templates and resource subscriptions over an independent MCP client connection for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-mcp-manager",
       "url": "https://github.com/hyqhyq3/dsh-mcp-manager",
       "owner": "hyqhyq3",
@@ -34022,11 +35384,67 @@
       ]
     },
     {
+      "name": "dsh-mcp-panel",
+      "url": "https://github.com/PerryLink/dsh-mcp-panel",
+      "owner": "PerryLink",
+      "repo": "dsh-mcp-panel",
+      "description": "MCP management console for the official DeepSeek Harness MCP client with server CRUD, health diagnostics, OAuth actions, tool trials, credential-safe previews and connection history",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-mcp-tools",
       "url": "https://github.com/hxlog/dsh-mcp-tools",
       "owner": "hxlog",
       "repo": "dsh-mcp-tools",
       "description": "MCP server manager for the DeepSeek Harness settings page: add streamable-HTTP or stdio MCP servers, paste Postman-style request headers, test connectivity, and toggle individual MCP tools so disabled ones never reach the model",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-medrec-qc",
+      "url": "https://github.com/PerryLink/dsh-medrec-qc",
+      "owner": "PerryLink",
+      "repo": "dsh-medrec-qc",
+      "description": "Medical-record front-page quality checks for DeepSeek Harness that flag formal and logical contradictions from public documentation without issuing a verdict",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-memento",
+      "url": "https://github.com/PerryLink/dsh-memento",
+      "owner": "PerryLink",
+      "repo": "dsh-memento",
+      "description": "Bounded, layered, approval-gated cross-session memory for DeepSeek Harness with a ctx.memory service, local SQLite provider, memory tool and frozen snapshot injection",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-meta-analysis",
+      "url": "https://github.com/PerryLink/dsh-meta-analysis",
+      "owner": "PerryLink",
+      "repo": "dsh-meta-analysis",
+      "description": "Meta-analysis arithmetic for DeepSeek Harness with effect-size conversions, fixed-effect and DerSimonian-Laird pooling, heterogeneity statistics, forest-plot data and an Egger test",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -34078,6 +35496,62 @@
       ]
     },
     {
+      "name": "dsh-notebook-capture",
+      "url": "https://github.com/PerryLink/dsh-notebook-capture",
+      "owner": "PerryLink",
+      "repo": "dsh-notebook-capture",
+      "description": "Read-only notebook reproducibility capture for DeepSeek Harness that reports kernel, cell order, imports, seeds, absolute paths and output state, hashes notebook and environment declarations and writes REP evidence plus SARIF",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-nsfc-form-check",
+      "url": "https://github.com/PerryLink/dsh-nsfc-form-check",
+      "owner": "PerryLink",
+      "repo": "dsh-nsfc-form-check",
+      "description": "Reviews NSFC application forms and anonymization prompts for DeepSeek Harness against the applicant imported current guide, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-nurse-record-check",
+      "url": "https://github.com/PerryLink/dsh-nurse-record-check",
+      "owner": "PerryLink",
+      "repo": "dsh-nurse-record-check",
+      "description": "Checks nursing-record timeliness, signatures and assessment-form completeness for DeepSeek Harness from public documentation",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-observe",
+      "url": "https://github.com/PerryLink/dsh-observe",
+      "owner": "PerryLink",
+      "repo": "dsh-observe",
+      "description": "OpenTelemetry and Langfuse observability exporter for DeepSeek Harness that turns session events into turn/step/tool/LLM spans, token and cost metrics and sanitized prompt/completion captures",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-oh-my-claude",
       "url": "https://github.com/lcestou/dsh-oh-my-claude",
       "owner": "lcestou",
@@ -34106,11 +35580,207 @@
       ]
     },
     {
+      "name": "dsh-origin-rvc-check",
+      "url": "https://github.com/PerryLink/dsh-origin-rvc-check",
+      "owner": "PerryLink",
+      "repo": "dsh-origin-rvc-check",
+      "description": "Checks rules-of-origin regional-value-content calculations against definitions and thresholds for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-ota-review-check",
+      "url": "https://github.com/PerryLink/dsh-ota-review-check",
+      "owner": "PerryLink",
+      "repo": "dsh-ota-review-check",
+      "description": "Checks online-review response ledgers for response deadlines, issue categories and remediation status closure for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-output-styles",
+      "url": "https://github.com/PerryLink/dsh-output-styles",
+      "owner": "PerryLink",
+      "repo": "dsh-output-styles",
+      "description": "Runtime output-style switching for DeepSeek Harness with Claude Code outputStyles-equivalent behavior",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-paper-doc-adapter",
+      "url": "https://github.com/PerryLink/dsh-paper-doc-adapter",
+      "owner": "PerryLink",
+      "repo": "dsh-paper-doc-adapter",
+      "description": "Checks exam-paper structure for consistency across question types, answers, scores and yotta markers, reporting discrepancies only for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-paper-workbench",
       "url": "https://github.com/qianxi-00/dsh-paper-workbench",
       "owner": "qianxi-00",
       "repo": "dsh-paper-workbench",
       "description": "Zero-dependency DSH paper workbench: millisecond PDF bilingual reader, 1\u2013100 concurrent translation, 120k adaptive explainer, rule+AI auto-classification, global dark theme, custom prompts, multi-source academic search (arXiv/OpenAlex/Crossref/PubMed/CNKI), bilingual PDF & Obsidian sync. Install with `dsh plugin --profile web add dsh-paper-workbench`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-param-repair",
+      "url": "https://github.com/PerryLink/dsh-param-repair",
+      "owner": "PerryLink",
+      "repo": "dsh-param-repair",
+      "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness, with `/translate` mappings across 11 vendors and a post-execute `fix_json` layer",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-payroll-audit",
+      "url": "https://github.com/PerryLink/dsh-payroll-audit",
+      "owner": "PerryLink",
+      "repo": "dsh-payroll-audit",
+      "description": "Checks payroll worksheets against verified social-insurance, housing-fund and individual-income-tax parameters for DeepSeek Harness, listing differences and their basis without filing",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-pdf-table",
+      "url": "https://github.com/PerryLink/dsh-pdf-table",
+      "owner": "PerryLink",
+      "repo": "dsh-pdf-table",
+      "description": "Extracts text-layer tables from PDFs and exports CSV for DeepSeek Harness without OCR; scanned PDFs are not supported",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-permission-rules",
+      "url": "https://github.com/PerryLink/dsh-permission-rules",
+      "owner": "PerryLink",
+      "repo": "dsh-permission-rules",
+      "description": "Declarative permission rules and process-level network policy for DeepSeek Harness with ordered allow/deny/ask matching, local proxy enforcement, audit logs and a rule editor",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-permit-report-check",
+      "url": "https://github.com/PerryLink/dsh-permit-report-check",
+      "owner": "PerryLink",
+      "repo": "dsh-permit-report-check",
+      "description": "Checks administrative-license application materials, statutory deadlines and decision records for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-phocinae",
+      "url": "https://github.com/PerryLink/dsh-phocinae",
+      "owner": "PerryLink",
+      "repo": "dsh-phocinae",
+      "description": "Local non-generative decision layer for DeepSeek Harness that turns tool calls into structured allow/ask/deny judgments with calibrated confidence and a fail-closed approval gate",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-phone-inbox",
+      "url": "https://github.com/PerryLink/dsh-phone-inbox",
+      "owner": "PerryLink",
+      "repo": "dsh-phone-inbox",
+      "description": "Lists inbound WeChat phone-bridge attachments for the current DeepSeek Harness session and lets the user adopt them into the workspace",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-pim-lint",
+      "url": "https://github.com/PerryLink/dsh-pim-lint",
+      "owner": "PerryLink",
+      "repo": "dsh-pim-lint",
+      "description": "PIM catalog lint for DeepSeek Harness covering required fields, duplicate SKUs, GTIN check digits and prices",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-pipeline-check",
+      "url": "https://github.com/PerryLink/dsh-pipeline-check",
+      "owner": "PerryLink",
+      "repo": "dsh-pipeline-check",
+      "description": "Checks project end-to-end document chains for stage order and amount consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-pleading-draft",
+      "url": "https://github.com/PerryLink/dsh-pleading-draft",
+      "owner": "PerryLink",
+      "repo": "dsh-pleading-draft",
+      "description": "Checks civil-complaint completeness for DeepSeek Harness across claims, facts, evidence and statutory citations, reporting discrepancies only",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -34288,11 +35958,137 @@
       ]
     },
     {
+      "name": "dsh-policy-brief-draft",
+      "url": "https://github.com/PerryLink/dsh-policy-brief-draft",
+      "owner": "PerryLink",
+      "repo": "dsh-policy-brief-draft",
+      "description": "Checks policy-brief element completeness across viewpoint, evidence, sources and recommendations for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-policy-ledger",
+      "url": "https://github.com/PerryLink/dsh-policy-ledger",
+      "owner": "PerryLink",
+      "repo": "dsh-policy-ledger",
+      "description": "Read-only install doctor for DeepSeek Harness that snapshots package capabilities, assigns R0\u2013R3 risk and attributes install failures to a specific phase",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-power-loss-split",
+      "url": "https://github.com/PerryLink/dsh-power-loss-split",
+      "owner": "PerryLink",
+      "repo": "dsh-power-loss-split",
+      "description": "Checks line-loss electricity allocation and assessment tables against public calculation rules for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-power-ticket-check",
+      "url": "https://github.com/PerryLink/dsh-power-ticket-check",
+      "owner": "PerryLink",
+      "repo": "dsh-power-ticket-check",
+      "description": "Checks electrical work-permit element completeness and issue and approval sequencing for DeepSeek Harness against current power-safety regulations, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-ppap-check",
+      "url": "https://github.com/PerryLink/dsh-ppap-check",
+      "owner": "PerryLink",
+      "repo": "dsh-ppap-check",
+      "description": "Checks PPAP submission element completeness and version entries for DeepSeek Harness against public PPAP manuals and submission levels, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-primer",
+      "url": "https://github.com/PerryLink/dsh-primer",
+      "owner": "PerryLink",
+      "repo": "dsh-primer",
+      "description": "On-demand DSH plugin development skill for DeepSeek Harness with an official docs mirror, compatibility matrix, migration seams and measured pitfalls, plus scaffolder, checker and pack verifier CLIs",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-progress-payment",
+      "url": "https://github.com/PerryLink/dsh-progress-payment",
+      "owner": "PerryLink",
+      "repo": "dsh-progress-payment",
+      "description": "Audits construction progress-payment declarations against the contract baseline and exports a review worksheet for DeepSeek Harness with integer-cent amounts",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-prompt",
       "url": "https://github.com/FeatherHunter/dsh-prompt",
       "owner": "FeatherHunter",
       "repo": "dsh-prompt",
       "description": "Prompt toolbox for DeepSeek Harness: preset and custom prompt templates with one-click insert into the conversation",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-protest-deadline",
+      "url": "https://github.com/PerryLink/dsh-protest-deadline",
+      "owner": "PerryLink",
+      "repo": "dsh-protest-deadline",
+      "description": "Checks procurement challenge and complaint deadlines and ledger consistency against published rules for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-provider-params",
+      "url": "https://github.com/PerryLink/dsh-provider-params",
+      "owner": "PerryLink",
+      "repo": "dsh-provider-params",
+      "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness, with tools for temperature, top_p, max_tokens, stop and system fields across 11 vendors plus fix_json",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -34316,11 +36112,417 @@
       ]
     },
     {
+      "name": "dsh-qms-capa",
+      "url": "https://github.com/PerryLink/dsh-qms-capa",
+      "owner": "PerryLink",
+      "repo": "dsh-qms-capa",
+      "description": "QMS NCR ingest, batch alias resolution, impact evaluation, CAPA and 8D state tracking for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-railway-window",
+      "url": "https://github.com/PerryLink/dsh-railway-window",
+      "owner": "PerryLink",
+      "repo": "dsh-railway-window",
+      "description": "Checks railway construction maintenance-window ledgers for time-window arithmetic and command-number consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-reach",
+      "url": "https://github.com/PerryLink/dsh-reach",
+      "owner": "PerryLink",
+      "repo": "dsh-reach",
+      "description": "Multi-channel decision and remote-control bridge for DeepSeek Harness that pushes approval and question cards to IM channels such as WeChat iLink and answers them from chat",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-repair-order-qc",
+      "url": "https://github.com/PerryLink/dsh-repair-order-qc",
+      "owner": "PerryLink",
+      "repo": "dsh-repair-order-qc",
+      "description": "Checks repair-order settlement arithmetic across line items, parts and labor totals and settlement totals for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-repro-audit",
+      "url": "https://github.com/PerryLink/dsh-repro-audit",
+      "owner": "PerryLink",
+      "repo": "dsh-repro-audit",
+      "description": "Bounded read-only reproducibility audit for DeepSeek Harness that records git, dependency, environment and input-data state, derives gap severities and captures rerun commands",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-research-core",
+      "url": "https://github.com/PerryLink/dsh-research-core",
+      "owner": "PerryLink",
+      "repo": "dsh-research-core",
+      "description": "Shared Research Evidence Protocol (REP v1) schemas and TypeScript types for DeepSeek Harness research plugins, plus a content-addressed evidence store, canonical hashing, SARIF export and verifier CLI",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-research-pack",
+      "url": "https://github.com/PerryLink/dsh-research-pack",
+      "owner": "PerryLink",
+      "repo": "dsh-research-pack",
+      "description": "One-command research suite for DeepSeek Harness that installs evidence, verification, systematic-review and report plugins as one bundle layer and adds a `research_doctor` health check",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-research-report",
+      "url": "https://github.com/PerryLink/dsh-research-report",
+      "owner": "PerryLink",
+      "repo": "dsh-research-report",
+      "description": "Verifiable research-report engine for DeepSeek Harness with a content-addressed evidence ledger, sealed report manifests, per-claim verdicts and optional Ed25519 signatures",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-research-skills",
+      "url": "https://github.com/PerryLink/dsh-research-skills",
+      "owner": "PerryLink",
+      "repo": "dsh-research-skills",
+      "description": "Seven research SOP skills for DeepSeek Harness covering literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response, reproducibility audit and data-management planning",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-response-letter",
+      "url": "https://github.com/PerryLink/dsh-response-letter",
+      "owner": "PerryLink",
+      "repo": "dsh-response-letter",
+      "description": "Parses reviewer comments into locators, checks point-by-point response coverage and exports a Markdown response letter for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-retraction-watch",
+      "url": "https://github.com/PerryLink/dsh-retraction-watch",
+      "owner": "PerryLink",
+      "repo": "dsh-retraction-watch",
+      "description": "Monitors retractions and corrections for DeepSeek Harness through Crossref records, per-DOI status tracking, append-only timelines and REP evidence snapshots",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-review-inbox",
+      "url": "https://github.com/PerryLink/dsh-review-inbox",
+      "owner": "PerryLink",
+      "repo": "dsh-review-inbox",
+      "description": "Narrow local human-exception inbox for DeepSeek Harness auto-review fallbacks and permission-rule asks that stores no raw tool arguments",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-review-lenses",
+      "url": "https://github.com/PerryLink/dsh-review-lenses",
+      "owner": "PerryLink",
+      "repo": "dsh-review-lenses",
+      "description": "Review lenses for DeepSeek Harness adding Host-side ForgeLens filters for SQL migration hazards and leaked secrets",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-review-reply-check",
+      "url": "https://github.com/PerryLink/dsh-review-reply-check",
+      "owner": "PerryLink",
+      "repo": "dsh-review-reply-check",
+      "description": "Checks point-by-point coverage of reviewer comments by response items for DeepSeek Harness, reporting gaps only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-rfq-compare",
+      "url": "https://github.com/PerryLink/dsh-rfq-compare",
+      "owner": "PerryLink",
+      "repo": "dsh-rfq-compare",
+      "description": "Ingests supplier quotes, compares them per material, flags below-cost, over-budget and expired quotes and exports a comparison CSV for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-rulefile-check",
+      "url": "https://github.com/PerryLink/dsh-rulefile-check",
+      "owner": "PerryLink",
+      "repo": "dsh-rulefile-check",
+      "description": "Self-checks rule-library files for clause-citation discipline and authority limits for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-safety-brief-check",
+      "url": "https://github.com/PerryLink/dsh-safety-brief-check",
+      "owner": "PerryLink",
+      "repo": "dsh-safety-brief-check",
+      "description": "Checks safety technical-briefing record completeness and signature closure for DeepSeek Harness against public safety regulations, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-safety-ledger-check",
+      "url": "https://github.com/PerryLink/dsh-safety-ledger-check",
+      "owner": "PerryLink",
+      "repo": "dsh-safety-ledger-check",
+      "description": "Checks construction safety qualification ledgers for three-level training hours, training-record fields, special-operation certificates, validity and job matching for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-sanctions",
+      "url": "https://github.com/PerryLink/dsh-sanctions",
+      "owner": "PerryLink",
+      "repo": "dsh-sanctions",
+      "description": "Offline sanctions and restricted-list name-screening precheck for DeepSeek Harness using user-provided lists, normalized matching and false-positive review hints without issuing compliance conclusions",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-scaffold",
+      "url": "https://github.com/PerryLink/dsh-scaffold",
+      "owner": "PerryLink",
+      "repo": "dsh-scaffold",
+      "description": "Shared zero-runtime-dependency toolkit for DSH plugins with a provider registry, fail-closed approval and session-event gates, verify scripts, sanitization/pricing utilities and a new-plugin skeleton",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-score",
+      "url": "https://github.com/PerryLink/dsh-score",
+      "owner": "PerryLink",
+      "repo": "dsh-score",
+      "description": "Multi-dimensional quality scoring for DeepSeek Harness plugins across install success, maintenance, documentation, security scans and protocol compliance",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-session-sync",
+      "url": "https://github.com/PerryLink/dsh-session-sync",
+      "owner": "PerryLink",
+      "repo": "dsh-session-sync",
+      "description": "Cross-device session sync for DeepSeek Harness using a dedicated git mirror, append-only three-way merges with keep-both/fork conflict resolution and manual or automatic push/pull tools",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-sherlock",
+      "url": "https://github.com/PerryLink/dsh-sherlock",
+      "owner": "PerryLink",
+      "repo": "dsh-sherlock",
+      "description": "Temporal evidence workbench for DeepSeek Harness that freezes source snapshots, records date assertions and reports deterministic conflicts, gaps and coverage without issuing true/false verdicts",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-site-log-check",
+      "url": "https://github.com/PerryLink/dsh-site-log-check",
+      "owner": "PerryLink",
+      "repo": "dsh-site-log-check",
+      "description": "Checks cross-day supervision-log continuity and on-site witness coverage for DeepSeek Harness based on GB/T 50319-2013 and related public standards",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-skills-tools",
       "url": "https://github.com/hxlog/dsh-skills-tools",
       "owner": "hxlog",
       "repo": "dsh-skills-tools",
       "description": "Skills manager for the DeepSeek Harness settings page: import Agent Skills from Git repositories, group them by repository, toggle each skill on or off, and expand SKILL.md content; disabled skills never reach the model",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-soe-decision-check",
+      "url": "https://github.com/PerryLink/dsh-soe-decision-check",
+      "owner": "PerryLink",
+      "repo": "dsh-soe-decision-check",
+      "description": "Checks records of major decisions for procedure completeness across pre-study, meeting review and resolution records for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-soilwater-check",
+      "url": "https://github.com/PerryLink/dsh-soilwater-check",
+      "owner": "PerryLink",
+      "repo": "dsh-soilwater-check",
+      "description": "Checks soil and groundwater monitoring ledgers for monitoring points, analytes, limits and exceedance determinations for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-sop-sync-check",
+      "url": "https://github.com/PerryLink/dsh-sop-sync-check",
+      "owner": "PerryLink",
+      "repo": "dsh-sop-sync-check",
+      "description": "Checks cross-document sync of operating procedures, FMEA and control plans by number and version for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-source-cnki",
+      "url": "https://github.com/PerryLink/dsh-source-cnki",
+      "owner": "PerryLink",
+      "repo": "dsh-source-cnki",
+      "description": "Chinese-literature tooling for DeepSeek Harness that imports RIS, EndNote or labeled exports, formats GB/T 7714-2015 or APA 7 citations and validates metadata without scraping",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-spc-gbt-adapter",
+      "url": "https://github.com/PerryLink/dsh-spc-gbt-adapter",
+      "owner": "PerryLink",
+      "repo": "dsh-spc-gbt-adapter",
+      "description": "Checks control-chart constants and process-capability indices against GB/T 17989.2-2020 for DeepSeek Harness, reporting discrepancies only",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -34344,11 +36546,165 @@
       ]
     },
     {
+      "name": "dsh-sr-ledger",
+      "url": "https://github.com/PerryLink/dsh-sr-ledger",
+      "owner": "PerryLink",
+      "repo": "dsh-sr-ledger",
+      "description": "Systematic-review ledger for DeepSeek Harness with PRISMA 2020 protocol revisions, dual screening, conflict adjudication, RoB 2/ROBINS-I/GRADE assessments and export bundles",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-statcheck",
+      "url": "https://github.com/PerryLink/dsh-statcheck",
+      "owner": "PerryLink",
+      "repo": "dsh-statcheck",
+      "description": "Recomputes reported manuscript statistics for DeepSeek Harness, flags self-inconsistent p values and CI-versus-p discrepancies and locates them by character",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-store-replenish",
+      "url": "https://github.com/PerryLink/dsh-store-replenish",
+      "owner": "PerryLink",
+      "repo": "dsh-store-replenish",
+      "description": "Store-SKU replenishment suggestions, per-store plans and replenishment CSV exports for DeepSeek Harness from local files",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-synthidx",
       "url": "https://github.com/synthidx/dsh-synthidx",
       "owner": "synthidx",
       "repo": "dsh-synthidx",
       "description": "DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-table-ingest",
+      "url": "https://github.com/PerryLink/dsh-table-ingest",
+      "owner": "PerryLink",
+      "repo": "dsh-table-ingest",
+      "description": "Converts DOCX, XLSX and CSV files into table JSON with candidate tables, header detection, previews and confidence scores for DeepSeek Harness rule checkers",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-talk",
+      "url": "https://github.com/PerryLink/dsh-talk",
+      "owner": "PerryLink",
+      "repo": "dsh-talk",
+      "description": "Voice-first session loop for DeepSeek Harness with microphone speech-to-text, text-to-speech reply tools, event announcements and speak-to-interrupt",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-tender-extract",
+      "url": "https://github.com/PerryLink/dsh-tender-extract",
+      "owner": "PerryLink",
+      "repo": "dsh-tender-extract",
+      "description": "Checks tender-document clause extraction verbatim against source text for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-tender-matrix",
+      "url": "https://github.com/PerryLink/dsh-tender-matrix",
+      "owner": "PerryLink",
+      "repo": "dsh-tender-matrix",
+      "description": "Checks bid-evaluation scoring matrices against score caps and totals for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-tender-requirements",
+      "url": "https://github.com/PerryLink/dsh-tender-requirements",
+      "owner": "PerryLink",
+      "repo": "dsh-tender-requirements",
+      "description": "Extracts key tender requirements such as schedule, bid security, submission components and copy counts for DeepSeek Harness and reports each as found or missing",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-test-drive",
+      "url": "https://github.com/PerryLink/dsh-test-drive",
+      "owner": "PerryLink",
+      "repo": "dsh-test-drive",
+      "description": "Runs isolated install-and-smoke test drives for DeepSeek Harness plugins, verifying bundle patch layers and boot logs and recording structured pass/fail matrices",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-translate",
+      "url": "https://github.com/PerryLink/dsh-translate",
+      "owner": "PerryLink",
+      "repo": "dsh-translate",
+      "description": "Full-page translation for the DeepSeek Harness web GUI using your own model route while preserving code, paths, commands, identifiers, numbers and product names",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-travel-recon",
+      "url": "https://github.com/PerryLink/dsh-travel-recon",
+      "owner": "PerryLink",
+      "repo": "dsh-travel-recon",
+      "description": "Travel-order, invoice and card ingest with deduplication, three-way matching, read-only policy checks and ledger export for DeepSeek Harness",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
@@ -34414,6 +36770,20 @@
       ]
     },
     {
+      "name": "dsh-warranty-calc",
+      "url": "https://github.com/PerryLink/dsh-warranty-calc",
+      "owner": "PerryLink",
+      "repo": "dsh-warranty-calc",
+      "description": "Checks warranty periods and claims amounts against month and mileage terms and arithmetic for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
       "name": "dsh-whale-girl-pet",
       "url": "https://github.com/yanzwzz/dsh-whale-girl-pet",
       "owner": "yanzwzz",
@@ -34447,6 +36817,20 @@
       "owner": "Vncntvx",
       "repo": "dsh-zotero",
       "description": "DeepSeek Harness plugin that searches, reads, and cites papers from a local Zotero library with an auditable literature trail",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "deepseek-harness"
+      ]
+    },
+    {
+      "name": "dsh-zotero-bridge",
+      "url": "https://github.com/PerryLink/dsh-zotero-bridge",
+      "owner": "PerryLink",
+      "repo": "dsh-zotero-bridge",
+      "description": "Read-only Zotero bridge for DeepSeek Harness that searches and reads the local library through the Local API or a copied SQLite database and registers items as REP evidence",
       "category": "DeepSeek Harness Plugins",
       "source": "awesome-ai-plugins",
       "platform": "deepseek-harness",
