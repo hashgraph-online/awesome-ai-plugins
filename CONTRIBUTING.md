@@ -106,7 +106,12 @@ is no separate `Claude Code Plugins` subsection.
     `.claude-plugin/plugin.json` represents all plugins in the marketplace. If
     `.claude-plugin/marketplace.json` contains only one valid plugin entry, a
     single listing resolves that plugin's `install_url` even when the display
-    name differs.
+    name differs. This single-entry fallback applies only while the repository
+    is otherwise unlisted. When the repository already appears in an upstream
+    feed (for example the Codex catalog), or this catalog lists the repository
+    more than once, the row is a shared-repository entry and must use the
+    individual-name rule below; an unrelated display label does not claim the
+    lone marketplace entry.
   - **Individual named entries:** To list plugins from a shared marketplace
     repository separately with their own `install_url`, add one alphabetical
     line per plugin linking to the same `https://github.com/owner/repo` URL.
