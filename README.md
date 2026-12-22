@@ -1455,6 +1455,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [GymLog](https://github.com/jarm-dev/gymlog-mcp) - MCP server: hosted (not open source) OAuth connector for the GymLog strength-training log that lets an AI assistant read workouts, lift history and records, plan sessions with target weights, and log or import workouts, with per-permission consent and 30-day undo in the app.
 - [HaryAI](https://github.com/haryai-com/plugins) - Claude Code and Codex plugin with two agent skills that make images and videos and run chat-model work through HaryAI below the official prices, picking the cheapest model that gets the job right, quoting the saving and asking before spending.
 - [hcom](https://github.com/aannoo/hcom) - CLI that connects AI coding agents so they can message, observe, and spawn each other across terminals and machines. <!-- platform: standalone -->
+- [Headron](https://github.com/HLIntel/Headron) - Intelligence and verification layer for AI coding agents, available as an MCP server at https://headron.tech/mcp; website: https://headron.tech.
 - [Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp) - MCP server: hosted, no-auth Streamable HTTP server that technically checks profile and job-application photos (resolution, lighting, sharpness, crop) and returns a score with prioritized tips, without judging the person.
 - [Healthcare Agents](https://github.com/ajhcs/healthcare-agents) - Beta healthcare-administration agent skills and local workflow tools for producing evidence-linked drafts under human review; source installation is documented in the repository.
 - [heldkeys](https://github.com/hugomn/heldkeys) - Lists the credentials an AI coding agent can reach on a laptop, in a sandbox or in CI, and flags agent steps in GitHub workflows that hold secrets while reading untrusted input. <!-- platform: standalone -->
@@ -2645,3 +2646,4 @@ To add a plugin:
 2. Submit a PR with the plugin repo URL. Scanner CI in the source repository is optional for listing and recommended for security.
 
 **You do not need to copy plugin files into this repo.** A generator fetches your bundle from your source repo and regenerates catalog files automatically.
+- 
