@@ -9,6 +9,7 @@ on:
       - "scripts/validate-contribution.py"
       - "scripts/backfill-claim-notices.py"
       - "scripts/post-claim-notice.py"
+      - "scripts/post-guard-extension-guide.py"
       - "scripts/publish-open-pr-checks.py"
       - "scripts/require-repo-star.py"
       - "scripts/require_repo_star_api.py"
@@ -18,11 +19,14 @@ on:
       - "tests/test-require-repo-star-api.py"
       - "tests/test-sanitize-scan-report.py"
       - "tests/test-post-claim-notice.py"
+      - "tests/test-post-guard-extension-guide.py"
       - "tests/test-backfill-claim-notices.py"
       - "tests/test-publish-open-pr-checks.py"
       - "tests/test-validate-contribution.py"
       - ".github/workflows/validate-contribution.yml"
       - ".github/workflows/require-repo-star.yml"
+      - ".github/workflows/guard-extension-guide.yml"
+      - ".github/pull_request_template.md"
       - ".github/workflows/audit-catalog.yml"
   workflow_dispatch:
 
@@ -48,7 +52,7 @@ jobs:
       - name: Install validator dependencies
         run: python3 -m pip install --disable-pip-version-check --no-input -r requirements-dev.txt
       - name: Test contributor automation messaging
-        run: python3 -m unittest tests/test-post-claim-notice.py tests/test-backfill-claim-notices.py tests/test-publish-open-pr-checks.py tests/test-require-repo-star.py tests/test-require-repo-star-api.py tests/test-sanitize-scan-report.py tests/test-validate-contribution.py
+        run: python3 -m unittest tests/test-post-claim-notice.py tests/test-post-guard-extension-guide.py tests/test-backfill-claim-notices.py tests/test-publish-open-pr-checks.py tests/test-require-repo-star.py tests/test-require-repo-star-api.py tests/test-sanitize-scan-report.py tests/test-validate-contribution.py
       - name: Validate changed catalog entries
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || 'origin/main' }}
