@@ -273,7 +273,8 @@ Guard. Your source repository needs no code or scanner-CI changes for this
 separate contribution.
 
 To request a guide for your project, check the optional guide request in this
-repository's PR template. You can also begin with the
+repository's PR template. It arrives as a comment on your pull request, usually
+within a few minutes. You can also begin with the
 [MCP contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/mcp-server-contributions.md)
 or the [command contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/extensions/contributing.md).
 The guide request does not guarantee that a useful profile can be established.
