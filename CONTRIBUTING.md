@@ -106,7 +106,12 @@ is no separate `Claude Code Plugins` subsection.
     `.claude-plugin/plugin.json` represents all plugins in the marketplace. If
     `.claude-plugin/marketplace.json` contains only one valid plugin entry, a
     single listing resolves that plugin's `install_url` even when the display
-    name differs.
+    name differs. This single-entry fallback applies only while the repository
+    is otherwise unlisted. When the repository already appears in an upstream
+    feed (for example the Codex catalog), or this catalog lists the repository
+    more than once, the row is a shared-repository entry and must use the
+    individual-name rule below; an unrelated display label does not claim the
+    lone marketplace entry.
   - **Individual named entries:** To list plugins from a shared marketplace
     repository separately with their own `install_url`, add one alphabetical
     line per plugin linking to the same `https://github.com/owner/repo` URL.
@@ -273,7 +278,8 @@ Guard. Your source repository needs no code or scanner-CI changes for this
 separate contribution.
 
 To request a guide for your project, check the optional guide request in this
-repository's PR template. You can also begin with the
+repository's PR template. It arrives as a comment on your pull request, usually
+within a few minutes. You can also begin with the
 [MCP contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/mcp-server-contributions.md)
 or the [command contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/extensions/contributing.md).
 The guide request does not guarantee that a useful profile can be established.
