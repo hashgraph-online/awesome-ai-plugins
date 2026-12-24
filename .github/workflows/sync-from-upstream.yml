@@ -42,6 +42,7 @@ jobs:
     timeout-minutes: 40
     permissions:
       contents: write
+      pull-requests: write
     steps:
       - name: Checkout awesome-ai-plugins
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -54,14 +55,48 @@ jobs:
       - name: Regenerate combined JSON from all upstream sources
         run: python3 scripts/generate_plugins_json.py --require-upstreams
 
-      - name: Commit and push
+      - name: Publish feed sync pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+          SYNC_BRANCH: chore/upstream-feed-sync
         run: |
-          if ! git diff --quiet -- plugins.json .agents/plugins/marketplace.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add plugins.json .agents/plugins/marketplace.json
-            git commit -m "chore: sync from upstream registries"
-            git push
-          else
+          set -euo pipefail
+
+          if git diff --quiet -- plugins.json .agents/plugins/marketplace.json; then
             echo "No changes to sync"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # The automation branch is a rolling review artifact. Replace its prior
+          # generated commit with one based on the current default branch, while
+          # using the remote ref as a lease so a simultaneous update fails closed.
+          git fetch origin "+refs/heads/${SYNC_BRANCH}:refs/remotes/origin/${SYNC_BRANCH}" || true
+          git checkout -B "$SYNC_BRANCH"
+          git add plugins.json .agents/plugins/marketplace.json
+          git commit -m "chore(catalog): sync generated plugin feeds"
+
+          if git show-ref --verify --quiet "refs/remotes/origin/${SYNC_BRANCH}"; then
+            expected="$(git rev-parse "refs/remotes/origin/${SYNC_BRANCH}")"
+            git push --force-with-lease="refs/heads/${SYNC_BRANCH}:${expected}" origin "refs/heads/${SYNC_BRANCH}:refs/heads/${SYNC_BRANCH}"
+          else
+            git push origin "refs/heads/${SYNC_BRANCH}:refs/heads/${SYNC_BRANCH}"
+          fi
+
+          cat > feed-sync-pr-body.md <<'PR_BODY'
+          ## Summary
+          - Regenerate `plugins.json` and `.agents/plugins/marketplace.json` from the current catalog and upstream feeds.
+
+          ## Testing
+          - `python3 scripts/generate_plugins_json.py --require-upstreams`
+          PR_BODY
+
+          existing_pr="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --head "$SYNC_BRANCH" --json number --jq '.[0].number // empty')"
+          if [ -n "$existing_pr" ]; then
+            gh pr edit "$existing_pr" --repo "$GITHUB_REPOSITORY" --title "chore(catalog): sync generated plugin feeds" --body-file feed-sync-pr-body.md
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" --base "$BASE_BRANCH" --head "$SYNC_BRANCH" --title "chore(catalog): sync generated plugin feeds" --body-file feed-sync-pr-body.md
           fi
