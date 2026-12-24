@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-24",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -549,6 +549,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Ask Once",
+      "displayName": "Ask Once",
+      "description": "Rewrites a vague request, rough project goal or vague bug report into one clear, token-saving prompt, asking at most two questions.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "Moaz-Khur",
+      "repo": "ask-once",
+      "url": "https://github.com/Moaz-Khur/ask-once",
+      "install_url": "https://raw.githubusercontent.com/Moaz-Khur/ask-once/HEAD/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "AtomLane",
       "displayName": "AtomLane",
       "description": "Parallelizes only work proven safe by compiling resource-aware atomic plans for builds, tests, Make/Compose workflows, and long-running jobs with live progress and measured savings.",
@@ -563,6 +579,24 @@
       "url": "https://github.com/cloudguo123/atomlane",
       "install_url": "https://raw.githubusercontent.com/cloudguo123/atomlane/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
+    },
+    {
+      "name": "AU Compliance Kit",
+      "displayName": "AU Compliance Kit",
+      "description": "MIT Australian Privacy Act APP 1.7-1.9 ADM, ATO Mod-89 ABN & 10% GST, and 8-state call-recording compliance skill paired with a free zero-auth Streamable HTTP MCP server (`https://theaiconsultancy.com.au/api/mcp`).",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "owner": "jeremy665",
+      "repo": "au-compliance-mcp",
+      "url": "https://github.com/jeremy665/au-compliance-mcp",
+      "install_url": "https://raw.githubusercontent.com/jeremy665/au-compliance-mcp/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/jeremy665/au-compliance-mcp#readme",
+      "commercial_candidate": true
     },
     {
       "name": "AW-1 Circuit Breaker",
@@ -786,6 +820,22 @@
       "repo": "chatgpt-review-agent-skill",
       "url": "https://github.com/TohmaN233/chatgpt-review-agent-skill",
       "install_url": "https://raw.githubusercontent.com/TohmaN233/chatgpt-review-agent-skill/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "chill",
+      "displayName": "chill",
+      "description": "Queues heavy iOS and Android builds (xcodebuild, Gradle) from parallel agents so the machine doesn't overheat, and keeps two agents off the same simulator or emulator.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "yerass11",
+      "repo": "chill",
+      "url": "https://github.com/yerass11/chill",
+      "install_url": "https://raw.githubusercontent.com/yerass11/chill/HEAD/plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -2017,6 +2067,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "GridRocket Relay",
+      "displayName": "GridRocket Relay",
+      "description": "Connect coding assistants to paired local Windows Delphi or Free Pascal compilers over a remote Streamable HTTP MCP relay to inspect relays, upload source archives, run builds, read diagnostics, and fetch artifacts with confirmation before mutating actions (OAuth 2.1 or Bearer token; $9.99/mo standalone or included with paid GridRocket servers, plus local connector).",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "PeacekeeperMCP",
+      "repo": "gridrocket-relay-mcp",
+      "url": "https://github.com/PeacekeeperMCP/gridrocket-relay-mcp",
+      "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-relay-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
+    },
+    {
       "name": "Hera Agent Godot",
       "displayName": "Hera Agent Godot",
       "description": "Drives a live Godot 4.x editor through the low-token Hera CLI \u2014 scene, node, and signal edits, play control, and runtime QA with verifiable compact JSON output, with the companion addon published on the official Godot Asset Store.",
@@ -2191,6 +2257,22 @@
       "url": "https://github.com/IgorVaryvoda/image-optimization-skill",
       "install_url": "https://raw.githubusercontent.com/IgorVaryvoda/image-optimization-skill/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
+    },
+    {
+      "name": "ion7",
+      "displayName": "ion7",
+      "description": "Inspect runtimes and projects and, with confirmation, create, steer, preview, and publish full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps through ion7's remote Streamable HTTP MCP server (OAuth 2.1; limited free tier, paid plans start at $20/mo with monthly agent credits).",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "PeacekeeperMCP",
+      "repo": "ion7-mcp",
+      "url": "https://github.com/PeacekeeperMCP/ion7-mcp",
+      "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/ion7-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
     },
     {
       "name": "jev-use",
@@ -3001,6 +3083,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Pitstop Brief",
+      "displayName": "Pitstop Brief",
+      "description": "Reads the current assignment or a paused Claude Code checkpoint in Codex without starting a session or advancing the queue.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "jackpas23",
+      "repo": "pitstop",
+      "url": "https://github.com/jackpas23/pitstop",
+      "install_url": "https://raw.githubusercontent.com/jackpas23/pitstop/HEAD/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "Pixeltable",
       "displayName": "Pixeltable",
       "description": "Declarative multimodal AI data engine for tables, computed columns, embedding search, agents, and FastAPI services.",
@@ -3109,7 +3207,7 @@
       "owner": "dbalas",
       "repo": "preview-lab",
       "url": "https://github.com/dbalas/preview-lab",
-      "install_url": "https://raw.githubusercontent.com/dbalas/preview-lab/HEAD/plugin.json",
+      "install_url": "https://raw.githubusercontent.com/dbalas/preview-lab/HEAD/plugins/brief-it/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -3160,6 +3258,22 @@
       "repo": "codex-project-autopilot",
       "url": "https://github.com/AlexMi64/codex-project-autopilot",
       "install_url": "https://raw.githubusercontent.com/AlexMi64/codex-project-autopilot/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Project Glossary",
+      "displayName": "Project Glossary",
+      "description": "Offline project glossary and codebase mapper for Codex and Claude Code: map team nicknames, business terms, and Russian/English voice-dictation aliases directly to verified file paths and symbols without chat history.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "rfc1180",
+      "repo": "englessias",
+      "url": "https://github.com/rfc1180/englessias",
+      "install_url": "https://raw.githubusercontent.com/rfc1180/englessias/HEAD/plugins/project-glossary/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -3518,6 +3632,22 @@
       "repo": "simple-man",
       "url": "https://github.com/Maksim-Burtsev/simple-man",
       "install_url": "https://raw.githubusercontent.com/Maksim-Burtsev/simple-man/HEAD/plugins/simple-man/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "simreceipt",
+      "displayName": "simreceipt",
+      "description": "Snaps the iOS Simulator before and after a UI change and builds a before/after image, GIF and markdown receipt for your PR, with a loud warning when the fix never reached the screen.",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "miguelangelxramirez",
+      "repo": "simreceipt",
+      "url": "https://github.com/miguelangelxramirez/simreceipt",
+      "install_url": "https://raw.githubusercontent.com/miguelangelxramirez/simreceipt/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -4238,12 +4368,14 @@
       "source": "awesome-ai-plugins",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
       "owner": "LumioGames",
       "repo": "vibe-game-publishing",
       "url": "https://github.com/LumioGames/vibe-game-publishing",
       "install_url": "https://raw.githubusercontent.com/LumioGames/vibe-game-publishing/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/LumioGames/vibe-game-publishing#readme",
       "commercial_candidate": false
     },
     {
@@ -5327,6 +5459,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Cherry Blossom",
+      "displayName": "Cherry Blossom",
+      "description": "Connects Codex to Cherry Blossom, an AI-native PCB design (EDA) package, to draw schematics, place and route boards and run design checks over MCP.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "cherryblossomhq",
+      "repo": "skills",
+      "url": "https://github.com/cherryblossomhq/skills",
+      "install_url": "https://raw.githubusercontent.com/cherryblossomhq/skills/HEAD/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "ChordSI",
       "displayName": "ChordSI",
       "description": "Web3 skills from Chord for token safety checks, wallet PnL, smart money, market maps and swaps that the user's own wallet signs, with a hosted MCP server to search and install them.",
@@ -5806,6 +5954,22 @@
       "install_url": "https://raw.githubusercontent.com/FlicLabs/creditable-mcp/HEAD/plugin.json",
       "installation_url": "https://github.com/FlicLabs/creditable-mcp#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "CyberStory AI",
+      "displayName": "CyberStory AI",
+      "description": "Browse published interactive stories and, with confirmation, draft, revise, style, and submit CyberStory AI fiction through its remote Streamable HTTP MCP server (OAuth 2.1; free browsing and daily draft limits, publishing may use credits or a membership).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "PeacekeeperMCP",
+      "repo": "cyberstory-ai-mcp",
+      "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp",
+      "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/cyberstory-ai-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
     },
     {
       "name": "DamnPDFs",
@@ -6318,6 +6482,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Fax for Agents",
+      "displayName": "Fax for Agents",
+      "description": "Send and receive faxes from Codex through the hosted Fax for Agents MCP server, with an exact quote and a person's approval before each fax goes out.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "faxforagents",
+      "repo": "chatgpt-plugin",
+      "url": "https://github.com/faxforagents/chatgpt-plugin",
+      "install_url": "https://raw.githubusercontent.com/faxforagents/chatgpt-plugin/HEAD/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "FeedMCP",
       "displayName": "FeedMCP",
       "description": "Query public posts, comments, creators, ad libraries, trends, and transcripts across 21 global and Chinese social platforms (Xiaohongshu, Douyin, WeChat, Weibo, Bilibili, Zhihu, TikTok, YouTube, X, Instagram, Reddit) from Codex via a hosted Streamable HTTP MCP server and price-aware skill; pay per call from $0.0003, failed calls free.",
@@ -6347,6 +6527,22 @@
       "repo": "codex-lark",
       "url": "https://github.com/zlsbksdxl/codex-lark",
       "install_url": "https://raw.githubusercontent.com/zlsbksdxl/codex-lark/HEAD/plugins/feishu2codex/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "FetchDelta",
+      "displayName": "FetchDelta",
+      "description": "Preview GPU rental costs, weather windows, web pages, x402 activity, and agent card checks for free. Paid reports require separate USDC authorization on Base.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "henrihallik",
+      "repo": "fetchdelta-client",
+      "url": "https://github.com/henrihallik/fetchdelta-client",
+      "install_url": "https://raw.githubusercontent.com/henrihallik/fetchdelta-client/HEAD/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -6512,6 +6708,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "GiftAnalyzer",
+      "displayName": "GiftAnalyzer",
+      "description": "Analyze public social profiles and curate real shoppable gifts across eBay, Etsy, Amazon, and Open Library through GiftAnalyzer's hosted MCP server and skill (five discovery/checkout tools free, paid AI tools via Stripe pass or HTTP x402 Base Mainnet USDC).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "theguysaccount",
+      "repo": "giftanalyzer-mcp",
+      "url": "https://github.com/theguysaccount/giftanalyzer-mcp",
+      "install_url": "https://raw.githubusercontent.com/theguysaccount/giftanalyzer-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
+    },
+    {
       "name": "Global Database",
       "displayName": "Global Database",
       "description": "Company search and verification, KYB ownership (officers, shareholders, beneficial owners, group structure), filed financials and B2B prospecting from 400+ official company registries through the hosted Global Database MCP server with OAuth sign-in, plus due diligence, company snapshot and prospect list skills.",
@@ -6544,6 +6756,22 @@
       "install_url": "https://raw.githubusercontent.com/gmvdotdev/skills/HEAD/plugin.json",
       "installation_url": "https://github.com/gmvdotdev/skills#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "GridRocket",
+      "displayName": "GridRocket",
+      "description": "Browse 45 cloud AI agent server plans (Hermes, Paperclip, PasClaw, OpenClaw, OpenCode), inspect server health, proxy requests to deployed agents, and, with confirmation, launch, reboot, or destroy machines via GridRocket's remote MCP server (OAuth 2.1; browsing is free, servers start at $99/mo).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "PeacekeeperMCP",
+      "repo": "gridrocket-mcp",
+      "url": "https://github.com/PeacekeeperMCP/gridrocket-mcp",
+      "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
     },
     {
       "name": "Groundsocial",
@@ -6608,6 +6836,24 @@
       "url": "https://github.com/Xquik-dev/hermes-tweet",
       "install_url": "https://raw.githubusercontent.com/Xquik-dev/hermes-tweet/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
+    },
+    {
+      "name": "HeyAlgo",
+      "displayName": "HeyAlgo",
+      "description": "Hosted B2B account research, verified business email enrichment, multichannel outreach drafting, and Master Inbox triage through the HeyAlgo MCP server (OAuth 2.1 + PKCE, explicit human approval before live sends) and 5 GTM skills. Website: https://heyalgo.ai/mcp",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "mcp"
+      ],
+      "owner": "algominds-ai",
+      "repo": "heyalgo-plugin",
+      "url": "https://github.com/algominds-ai/heyalgo-plugin",
+      "install_url": "https://raw.githubusercontent.com/algominds-ai/heyalgo-plugin/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/algominds-ai/heyalgo-plugin#readme",
+      "commercial_candidate": true
     },
     {
       "name": "host0",
@@ -6815,6 +7061,24 @@
       "repo": "job-agent",
       "url": "https://github.com/kevin-2023-code/job-agent",
       "install_url": "https://raw.githubusercontent.com/kevin-2023-code/job-agent/HEAD/plugins/codex/.codex-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "JOps for Jenkins",
+      "displayName": "JOps for Jenkins",
+      "description": "Delegate Jenkins CI/CD setup, pipeline builds, failure diagnosis, and delivery verification in plain task requests via a bundled Skill and zero-dependency Go CLI with minimal steps and tokens.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "agent-skills"
+      ],
+      "owner": "PerrinYong",
+      "repo": "jops-for-jenkins",
+      "url": "https://github.com/PerrinYong/jops-for-jenkins/tree/codex-plugin",
+      "install_url": "https://raw.githubusercontent.com/PerrinYong/jops-for-jenkins/codex-plugin/plugin.json",
+      "installation_url": "https://github.com/PerrinYong/jops-for-jenkins#readme",
       "commercial_candidate": false
     },
     {
@@ -7683,6 +7947,22 @@
       "commercial_candidate": true
     },
     {
+      "name": "PackOpt",
+      "displayName": "PackOpt",
+      "description": "Pure-Rust 3D bin-packing, US/EU carrier DIM-weight quotes (UPS, FedEx, USPS, DHL, DPD, GLS), pallet Ti-Hi planning, and EU PPWR Article 24 empty-space compliance auditing through the hosted PackOpt Streamable HTTP MCP server (free public tier, no API key required; paid plans for higher quotas) and a bundled skill.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "bittee",
+      "repo": "packopt-mcp",
+      "url": "https://github.com/bittee/packopt-mcp",
+      "install_url": "https://raw.githubusercontent.com/bittee/packopt-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
+    },
+    {
       "name": "Pageree",
       "displayName": "Pageree",
       "description": "Hosted MCP server and skill that let Codex publish landing pages with lead forms after you approve a preview, deliver each lead to your inbox or CRM, and read visitor analytics section by section to suggest the next change; browser sign-in, a limited free plan and paid plans.",
@@ -7963,6 +8243,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Pulado Arcade Studio",
+      "displayName": "Pulado Arcade Studio",
+      "description": "Design, customize, play-test, and publish HTML5 browser arcade games across 35 MCP tools through Pulado's remote Streamable HTTP server with confirmation before writes (OAuth 2.1; free to start with starter credits, 3 art generations, and up to 3 games, paid plans from $10/mo).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "PeacekeeperMCP",
+      "repo": "pulado-arcade-studio-mcp",
+      "url": "https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp",
+      "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/pulado-arcade-studio-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
+    },
+    {
       "name": "Pushary",
       "displayName": "Pushary",
       "description": "Sends a push to your phone when a Codex task finishes or fails, and lets you answer the agent's questions from your phone.",
@@ -7970,12 +8266,14 @@
       "source": "awesome-ai-plugins",
       "platform": "codex",
       "ecosystems": [
-        "codex"
+        "codex",
+        "agent-skills"
       ],
       "owner": "Pushary",
       "repo": "pushary-skill",
       "url": "https://github.com/Pushary/pushary-skill",
       "install_url": "https://raw.githubusercontent.com/Pushary/pushary-skill/HEAD/.codex-plugin/plugin.json",
+      "installation_url": "https://github.com/Pushary/pushary-skill#readme",
       "commercial_candidate": false
     },
     {
@@ -8273,6 +8571,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "RPG AI Selfie",
+      "displayName": "RPG AI Selfie",
+      "description": "Browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools and orders, and, with confirmation, generate face-locked fantasy RPG portraits via RPG AI Selfie's remote Streamable HTTP MCP server (OAuth 2.1; read tools are free, portrait generation uses credits).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "PeacekeeperMCP",
+      "repo": "rpg-ai-selfie-mcp",
+      "url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp",
+      "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/rpg-ai-selfie-mcp/HEAD/plugin.json",
+      "commercial_candidate": true
+    },
+    {
       "name": "ru-marketplace-mcp",
       "displayName": "ru-marketplace-mcp",
       "description": "Read-only Codex plugin (`.codex-plugin/plugin.json`), MCP server, and 15 Agent Skills for buyer-side product search, cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces and classifieds (Wildberries, Ozon, Yandex Market, Detsky Mir, Avito, AliExpress, Taobao, Megamarket, Lamoda, DNS, Citilink, and Cian real estate) with no API keys required.",
@@ -8434,6 +8748,22 @@
       "repo": "scrapingbee-cli",
       "url": "https://github.com/ScrapingBee/scrapingbee-cli",
       "install_url": "https://raw.githubusercontent.com/ScrapingBee/scrapingbee-cli/HEAD/plugins/scrapingbee-cli/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "ScrapingRabbit",
+      "displayName": "ScrapingRabbit",
+      "description": "Public web data as JSON through the ScrapingRabbit MCP server: YouTube, TikTok and X transcripts, Instagram and TikTok profiles, Amazon, Walmart and App Store data, Google News, Maps and Trends, and SEO checks.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "scrapingrabbit",
+      "repo": "scrapingrabbit-claude-plugin",
+      "url": "https://github.com/scrapingrabbit/scrapingrabbit-claude-plugin",
+      "install_url": "https://raw.githubusercontent.com/scrapingrabbit/scrapingrabbit-claude-plugin/HEAD/.codex-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -9275,6 +9605,24 @@
       "commercial_candidate": true
     },
     {
+      "name": "traxy",
+      "displayName": "traxy",
+      "description": "Connects Codex to the hosted traxy MCP server (OAuth) so B2B teams can find people who match their ideal customer profile and prepare LinkedIn and email outbound, with traxy skills; every message requires user approval and opt-outs are handled automatically.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex",
+        "mcp"
+      ],
+      "owner": "traxy-ai",
+      "repo": "traxy-plugin",
+      "url": "https://github.com/traxy-ai/traxy-plugin",
+      "install_url": "https://raw.githubusercontent.com/traxy-ai/traxy-plugin/HEAD/plugin.json",
+      "installation_url": "https://github.com/traxy-ai/traxy-plugin#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Treza",
       "displayName": "Treza",
       "description": "Make AI videos from Codex through Treza's hosted MCP server: one clip from a description, edits to media you have, and pipelines that render and post to YouTube and TikTok on a schedule.",
@@ -9288,6 +9636,22 @@
       "repo": "treza-plugin",
       "url": "https://github.com/treza-labs/treza-plugin",
       "install_url": "https://raw.githubusercontent.com/treza-labs/treza-plugin/HEAD/plugin.json",
+      "commercial_candidate": true
+    },
+    {
+      "name": "TuneSizzle",
+      "displayName": "TuneSizzle",
+      "description": "Search public tracks, read lyrics and style tags, browse your library, and, with confirmation, generate AI songs and music videos through TuneSizzle's remote Streamable HTTP MCP server (OAuth 2.1; browsing is free, generation consumes account credits).",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "PeacekeeperMCP",
+      "repo": "tunesizzle-mcp",
+      "url": "https://github.com/PeacekeeperMCP/tunesizzle-mcp",
+      "install_url": "https://raw.githubusercontent.com/PeacekeeperMCP/tunesizzle-mcp/HEAD/plugin.json",
       "commercial_candidate": true
     },
     {
@@ -9695,6 +10059,22 @@
       "url": "https://github.com/Xquik-dev/x-twitter-scraper",
       "install_url": "https://raw.githubusercontent.com/Xquik-dev/x-twitter-scraper/HEAD/plugin.json",
       "commercial_candidate": false
+    },
+    {
+      "name": "XenoBox",
+      "displayName": "XenoBox",
+      "description": "Codex plugin and skill (plus a local MCP server) that runs iOS and macOS builds, tests and simulator screenshots on a real Mac from Windows or Linux and returns compile errors as file:line; GitHub sign-in, prepaid per-second billing with free monthly Mac time per GitHub organization.",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "codex",
+      "ecosystems": [
+        "codex"
+      ],
+      "owner": "Xeno-CI",
+      "repo": "box-cli",
+      "url": "https://github.com/Xeno-CI/box-cli",
+      "install_url": "https://raw.githubusercontent.com/Xeno-CI/box-cli/HEAD/.codex-plugin/plugin.json",
+      "commercial_candidate": true
     },
     {
       "name": "xle",
@@ -10289,6 +10669,38 @@
       "commercial_candidate": false
     },
     {
+      "name": "AnyAPP to Personal Agents",
+      "displayName": "AnyAPP to Personal Agents",
+      "description": "Agent skill for OpenClaw, Hermes Agent, Claude Code and Codex that turns an app you name into a reusable workflow, with 30 app blueprints built from public sources and your own files rather than vendor connectors or app accounts",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "yuzhang-zhong",
+      "repo": "AnyAPP-to-PersonalAgents",
+      "url": "https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents",
+      "installation_url": "https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "API Guard",
+      "displayName": "API Guard",
+      "description": "Agent Skill, Claude Code and Cursor plugin, and Python CLI that keeps API keys in the OS credential store and injects one into a single child process, so coding agents don't read plaintext .env files",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "yuzhang-zhong",
+      "repo": "API-Guard",
+      "url": "https://github.com/yuzhang-zhong/API-Guard",
+      "installation_url": "https://github.com/yuzhang-zhong/API-Guard#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "AppAudit",
       "displayName": "AppAudit",
       "description": "Google Play preflight skill that pairs a local Python scanner with AI-assisted release review for Android, Flutter, React Native, and Expo",
@@ -10414,22 +10826,6 @@
       "repo": "atlas-cloud-skills",
       "url": "https://github.com/AtlasCloudAI/atlas-cloud-skills",
       "installation_url": "https://github.com/AtlasCloudAI/atlas-cloud-skills#readme",
-      "commercial_candidate": true
-    },
-    {
-      "name": "AU Compliance MCP & Skill Kit",
-      "displayName": "AU Compliance MCP & Skill Kit",
-      "description": "MIT-licensed Australian Privacy Act APP 1.7-1.9 ADM, ATO Mod-89 ABN & 10% GST, and 8-state call-recording audit skill bundled with a zero-auth Streamable HTTP MCP server (`https://theaiconsultancy.com.au/api/mcp`) and docs (`https://theaiconsultancy.com.au/mcp-server/`)",
-      "category": "Agent Skills",
-      "source": "awesome-ai-plugins",
-      "platform": "agent-skills",
-      "ecosystems": [
-        "agent-skills"
-      ],
-      "owner": "jeremy665",
-      "repo": "au-compliance-mcp",
-      "url": "https://github.com/jeremy665/au-compliance-mcp",
-      "installation_url": "https://github.com/jeremy665/au-compliance-mcp#readme",
       "commercial_candidate": true
     },
     {
@@ -10659,7 +11055,7 @@
     {
       "name": "Chime Scheduler",
       "displayName": "Chime Scheduler",
-      "description": "Agent skill and free hosted MCP server (OAuth, no API key) that schedule, publish, edit and cancel social media posts on LinkedIn, X, YouTube, Pinterest, Bluesky, Mastodon and 9 more networks from Claude, ChatGPT or any MCP client; posts to X cost 5 cents (75 cents with a link)",
+      "description": "Agent skill and free hosted MCP server (OAuth, no API key) that schedule, publish, edit and cancel social media posts on LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Bluesky and 10 more networks from Claude, ChatGPT or any MCP client; posts to X cost 5 cents (75 cents with a link)",
       "category": "Agent Skills",
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
@@ -10863,6 +11259,22 @@
       "url": "https://github.com/cooper-email/cooper-email",
       "installation_url": "https://github.com/cooper-email/cooper-email#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "creator-distill",
+      "displayName": "creator-distill",
+      "description": "Two Agent Skills (`creator-distill` and `creator`) that distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base and let you load individual creators or a parallel jury in any chat",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "n4wmachine",
+      "repo": "creator-distill",
+      "url": "https://github.com/n4wmachine/creator-distill",
+      "installation_url": "https://github.com/n4wmachine/creator-distill#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Cublet",
@@ -11118,6 +11530,22 @@
       "repo": "ego-decision-layer",
       "url": "https://github.com/jiangkoumo/ego-decision-layer",
       "installation_url": "https://github.com/jiangkoumo/ego-decision-layer#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Everyday AI Safety Advisor",
+      "displayName": "Everyday AI Safety Advisor",
+      "description": "Agent skill for OpenClaw, Hermes Agent and Claude Code that coaches a personal-agent user through 100 small safety actions, one a day, including reviews of the agent's own permissions, tools, memory and skills, with a local progress log and no network access",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "yuzhang-zhong",
+      "repo": "everyday-AIsafety-advisor",
+      "url": "https://github.com/yuzhang-zhong/everyday-AIsafety-advisor",
+      "installation_url": "https://github.com/yuzhang-zhong/everyday-AIsafety-advisor#readme",
       "commercial_candidate": false
     },
     {
@@ -11457,6 +11885,22 @@
       "commercial_candidate": true
     },
     {
+      "name": "HopBase API Skill",
+      "displayName": "HopBase API Skill",
+      "description": "Installable Agent Skill (`SKILL.md`) and zero-dependency Python verifier for integrating and troubleshooting the HopBase AI gateway across OpenAI, native Anthropic (Claude Code), Gemini, DeepSeek V4.1 Flash, and async video APIs (Seedance 2.5, Kling 4.0, Wan 3.0, MiniMax Hailuo H3)",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "detongz",
+      "repo": "hopbase-api-skill",
+      "url": "https://github.com/detongz/hopbase-api-skill",
+      "installation_url": "https://github.com/detongz/hopbase-api-skill#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Hostemi",
       "displayName": "Hostemi",
       "description": "Agent Skills (`hostemi`, `pricing-strategy`, `get-started`) and a Claude Code plugin for the hosted OAuth MCP server of Hostemi, so a host runs Airbnb, Booking.com, Vrbo and other short-term rental listings (calendar, prices, bookings, guest messages, booking website) from their AI, with every change proposed as a preview first",
@@ -11599,6 +12043,22 @@
       "url": "https://github.com/jamdotdev/skills",
       "installation_url": "https://github.com/jamdotdev/skills#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "jev-agent",
+      "displayName": "jev-agent",
+      "description": "Agent skills plus an optional MCP/CLI Jev tool for Claude Code, OpenCode, Orca, Codex and other MCP hosts that batches `Noul`, `Choice`, and `Score` questions over caller-supplied state, supports OpenCode Go subscription or pay-as-you-go providers, and bundles the official TypeSafe skill with provenance",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "RaulLazaro",
+      "repo": "jev-agent",
+      "url": "https://github.com/RaulLazaro/jev-agent",
+      "installation_url": "https://github.com/RaulLazaro/jev-agent#readme",
+      "commercial_candidate": true
     },
     {
       "name": "JobsPipe Skills",
@@ -12225,6 +12685,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "no-smoke-mcu",
+      "displayName": "no-smoke-mcu",
+      "description": "Hardware-grade anti-hallucination embedded systems skill prompt (`SKILL.md`) with multi-silicon safety rulebooks, locked firmware-to-app JSON contracts, and a bounded USB serial MCP server (`15s`/`8KB` caps) that enforces strapping-pin locks, voltage dividers, ADC2/Wi-Fi conflict checks, and live crash decoding so AI coding agents stop frying microcontrollers",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "tarun-sane",
+      "repo": "no-smoke-mcu",
+      "url": "https://github.com/tarun-sane/no-smoke-mcu",
+      "installation_url": "https://github.com/tarun-sane/no-smoke-mcu#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "nodback",
       "displayName": "nodback",
       "description": "Claude Code skill and plugin that turns a list of decisions into a claude.ai artifact review page with Approve, Change and Skip on every row, then reads the decisions back",
@@ -12366,6 +12842,22 @@
       "repo": "openplacerules.github.io",
       "url": "https://github.com/openplacerules/openplacerules.github.io",
       "installation_url": "https://github.com/openplacerules/openplacerules.github.io#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "other-history",
+      "displayName": "other-history",
+      "description": "Read-only Agent Skill (Python 3.8+ stdlib, optional Zstd decoder for DSH bodies) that lets coding agents inspect raw local session history from Claude Code, Codex, Antigravity (incl. legacy Gemini CLI), Cursor / Grok Build, OpenCode, and DeepSeek Harness (dsh), with always-on secret redaction and no index, daemon, or network calls",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "suuuuuu-1",
+      "repo": "other-history",
+      "url": "https://github.com/suuuuuu-1/other-history",
+      "installation_url": "https://github.com/suuuuuu-1/other-history#readme",
       "commercial_candidate": false
     },
     {
@@ -13057,6 +13549,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "ShipOfficial Agent Skills",
+      "displayName": "ShipOfficial Agent Skills",
+      "description": "MIT-licensed Agent Skills and Claude Code plugin for auditing an OpenAPI spec for MCP readiness and context-window cost, generating a curated MCP server with mcpgen or the free ShipOfficial Studio, and connecting seven unofficial demo MCP servers",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "shipofficial",
+      "repo": "skills",
+      "url": "https://github.com/shipofficial/skills",
+      "installation_url": "https://github.com/shipofficial/skills#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "shipvet",
       "displayName": "shipvet",
       "description": "Local-first, zero-dependency Agent Skill (`skills/shipvet-preflight/SKILL.md`), Claude Code plugin, and 10-tool read-only MCP server for pre-flight security audits (7-ecosystem slopsquatting, secret scanning, IaC/OpenAPI/MCP config checks, AI context token budgeting, and copyleft license guard)",
@@ -13086,6 +13594,22 @@
       "repo": "shopify-jan1-audit",
       "url": "https://github.com/stephanet88/shopify-jan1-audit",
       "installation_url": "https://github.com/stephanet88/shopify-jan1-audit#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "shuntman",
+      "displayName": "shuntman",
+      "description": "Agent Skill that walks a coding agent through setting up self-hosted GitHub Actions runners on the user's own Macs, Linux machines and WSL2 PCs for a private repository, asking before it commits, pushes or runs the installer",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "shuntman",
+      "repo": "shuntman",
+      "url": "https://github.com/shuntman/shuntman",
+      "installation_url": "https://github.com/shuntman/shuntman#readme",
       "commercial_candidate": false
     },
     {
@@ -13182,6 +13706,22 @@
       "repo": "skill-doctor",
       "url": "https://github.com/oguzhan-yildirim/skill-doctor",
       "installation_url": "https://github.com/oguzhan-yildirim/skill-doctor#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "skill-onboarding",
+      "displayName": "skill-onboarding",
+      "description": "Post-install Agent Skill that reads another installed skill's full instructions, runs a read-only probe on your machine and writes a one-page usage card with example prompts, missing dependencies and what it could not verify",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "yuzhang-zhong",
+      "repo": "skill-onboarding",
+      "url": "https://github.com/yuzhang-zhong/skill-onboarding",
+      "installation_url": "https://github.com/yuzhang-zhong/skill-onboarding#readme",
       "commercial_candidate": false
     },
     {
@@ -13345,6 +13885,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Stringers",
+      "displayName": "Stringers",
+      "description": "MIT-licensed Agent Skill (`SKILL.md`), CLI, and optional remote MCP server for Claude Code, Cursor, Codex, and OpenClaw covering mobile app market research, 300+ curated UI design systems (`DESIGN.md`), 100 SwiftUI/Expo animations, 166 real iPhone paywall/onboarding flows, and a 26-rule offline App Store rejection preflight scanner",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "komako-workshop",
+      "repo": "stringers",
+      "url": "https://github.com/komako-workshop/stringers",
+      "installation_url": "https://github.com/komako-workshop/stringers#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "StructMint Automation",
       "displayName": "StructMint Automation",
       "description": "Portable Agent Skill and hosted MCP gateway (`structmint-automation`, 14 MCP tools) connecting coding agents to thirteen spend-capped B2B Apify utilities: apparel size-chart parity, localized webfont fallback QA, expo floor routing, construction drawing addenda closure, contract defined-terms audits, OCR, PDF table diffs, Whisper RAG, WebP/R2/S3 bulk media, 2x/4x upscaling, CSV/Sheets sync, and Lighthouse CWV audits",
@@ -13375,6 +13931,38 @@
       "url": "https://github.com/founden-bot/suprsonic-skills",
       "installation_url": "https://github.com/founden-bot/suprsonic-skills#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "Swift Pills",
+      "displayName": "Swift Pills",
+      "description": "Collection of 21 Agent Skills in Spanish for Claude Code and Codex covering Swift, SwiftUI, Swift Concurrency, SwiftData, Foundation Models, and iOS 27 migration, distilled from the articles on the Swift Pills blog",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "arivas87",
+      "repo": "swift-pills-skills",
+      "url": "https://github.com/arivas87/swift-pills-skills",
+      "installation_url": "https://github.com/arivas87/swift-pills-skills#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Switchboard Chat",
+      "displayName": "Switchboard Chat",
+      "description": "Agent Skill and hosted OAuth MCP server: put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "useswitchboard",
+      "repo": "switchboard-agent-plugins",
+      "url": "https://github.com/useswitchboard/switchboard-agent-plugins",
+      "installation_url": "https://github.com/useswitchboard/switchboard-agent-plugins#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Systematic Review Skills",
@@ -13455,6 +14043,22 @@
       "url": "https://github.com/Tivrin/tivrin-claude-cursor-skills",
       "installation_url": "https://github.com/Tivrin/tivrin-claude-cursor-skills#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "Transparent Agent",
+      "displayName": "Transparent Agent",
+      "description": "Agent skill that records an agent's task, plan, decisions, and questions for you in one progress file per folder, with a live terminal viewer",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "an-dr",
+      "repo": "transparent-agent",
+      "url": "https://github.com/an-dr/transparent-agent",
+      "installation_url": "https://github.com/an-dr/transparent-agent#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Tray UI",
@@ -13601,6 +14205,22 @@
       "commercial_candidate": true
     },
     {
+      "name": "Venice Skills",
+      "displayName": "Venice Skills",
+      "description": "Agent Skills collection teaching coding agents to call Venice API endpoints for chat, image, audio, music, video, models, billing and wallet payments",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "veniceai",
+      "repo": "skills",
+      "url": "https://github.com/veniceai/skills",
+      "installation_url": "https://github.com/veniceai/skills#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "Verilays",
       "displayName": "Verilays",
       "description": "Agent skill and open-source Python tool that reads the database after an agent's tool call and marks each action verified, mismatch or missing against what the agent claimed; the skill lets Claude Code, Cursor or Codex wrap the tools and start the checker for you. <!-- platform: agent-skills -->",
@@ -13697,6 +14317,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Warcraft Research Complete",
+      "displayName": "Warcraft Research Complete",
+      "description": "Agent skill and zero-daemon completion hooks for Claude Code, Codex, OpenCode, T3 Code, and Antigravity that play SHA-256 verified Warcraft III completion voice lines in 7 languages with Babylon Mode rotation",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "timail",
+      "repo": "warcraft-research-complete",
+      "url": "https://github.com/timail/warcraft-research-complete",
+      "installation_url": "https://github.com/timail/warcraft-research-complete#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "whatishipped",
       "displayName": "whatishipped",
       "description": "A Claude Code skill that recreates a mobile app's UI as it ships: every screen, state, component and journey of an iOS or Android app, drawn from its code and checked against the app's own screenshots",
@@ -13742,6 +14378,22 @@
       "repo": "writing-with-agents",
       "url": "https://github.com/Jeffallan/writing-with-agents",
       "installation_url": "https://github.com/Jeffallan/writing-with-agents#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "YouTube Transcript Skill",
+      "displayName": "YouTube Transcript Skill",
+      "description": "Agent Skill for Claude Code, Codex, Cursor and other agents that fetches YouTube transcripts with timestamps, falling back to audio transcription when a video has no captions, and lists search results, channels and playlists through the TranscriptFetch API",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "ecosystems": [
+        "agent-skills"
+      ],
+      "owner": "TranscriptFetch",
+      "repo": "youtube-transcript-skill",
+      "url": "https://github.com/TranscriptFetch/youtube-transcript-skill",
+      "installation_url": "https://github.com/TranscriptFetch/youtube-transcript-skill#readme",
       "commercial_candidate": false
     },
     {
@@ -15469,6 +16121,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "cachescope",
+      "displayName": "cachescope",
+      "description": "Offline prompt cache analyzer, root-cause waste debugger (ttl_expired, prefix_mutation, uncached_tail, model_switch), and 5m vs 1h TTL ROI simulator for Claude Code, Pi, and Codex CLI transcripts",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "TranHoaiPhu",
+      "repo": "cachescope",
+      "url": "https://github.com/TranHoaiPhu/cachescope",
+      "install_url": "https://raw.githubusercontent.com/TranHoaiPhu/cachescope/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "Camouflage",
       "displayName": "Camouflage",
       "description": "Terminal UI for coding-agent harnesses that turns NDJSON events (Node SDK included) into a Claude Code-style inline transcript with pickers, forms, and permission prompts, using no CPU while idle",
@@ -16871,6 +17539,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Diaulos",
+      "displayName": "Diaulos",
+      "description": "Lets Claude Code, OpenAI Codex, Google Antigravity (agy) and Mistral Vibe sessions message each other and wakes the idle ones, on one machine or across networks with end-to-end encryption",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "Dr1mS",
+      "repo": "Diaulos",
+      "url": "https://github.com/Dr1mS/Diaulos",
+      "install_url": "https://raw.githubusercontent.com/Dr1mS/Diaulos/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "Docflow",
       "displayName": "Docflow",
       "description": "Lightweight documentation memory for AI coding agents that scaffolds a 7-category docs tree, runs readiness checks, validates docs before finishing, and keeps a monthly changelog across Claude Code and Codex",
@@ -17427,6 +18111,18 @@
       "repo": "forgecat-agent-profiles",
       "url": "https://github.com/nota-america/forgecat-agent-profiles",
       "installation_url": "https://github.com/nota-america/forgecat-agent-profiles#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "FoxSwarm",
+      "displayName": "FoxSwarm",
+      "description": "Google Antigravity plugin that reframes prompts, orchestrates 2 to 50+ parallel specialists with a 0-token preflight and 3-judge Jury, and provides a live 4-tab Sidecar and MCP App monitor",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "owner": "YanisYK",
+      "repo": "foxswarm",
+      "url": "https://github.com/YanisYK/foxswarm",
+      "installation_url": "https://github.com/YanisYK/foxswarm#readme",
       "commercial_candidate": false
     },
     {
@@ -19213,6 +19909,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Magic UI MCP",
+      "displayName": "Magic UI MCP",
+      "description": "MCP server: Search the Magic UI registry and retrieve React component source and examples",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "magicuidesign",
+      "repo": "mcp",
+      "url": "https://github.com/magicuidesign/mcp",
+      "installation_url": "https://github.com/magicuidesign/mcp#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "MARGINAL",
       "displayName": "MARGINAL",
       "description": "Local-first runtime governor for AI coding agents that detects proven no-progress repetition, records decision evidence, starts in Shadow Mode, and earns narrow enforcement only after repository-local evidence",
@@ -20568,6 +21280,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "PasteShield",
+      "displayName": "PasteShield",
+      "description": "Hooks for Claude Code, Cursor, Codex, OpenCode, Copilot CLI and Gemini CLI plus a local MCP server that keep API keys and .env secrets out of what the agent reads and restore the real values in the files it writes, with no telemetry (MIT)",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "963239327",
+      "repo": "pasteshield-secret-sanitizer",
+      "url": "https://github.com/963239327/pasteshield-secret-sanitizer",
+      "install_url": "https://raw.githubusercontent.com/963239327/pasteshield-secret-sanitizer/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
       "name": "patent-lineage",
       "displayName": "patent-lineage",
       "description": "Claude Code skill that draws how an everyday object evolved: it verifies each ancestor patent on Google Patents, then redraws it as an interactive isometric model on a timeline",
@@ -20873,6 +21601,22 @@
       "repo": "pm-claude-skills",
       "url": "https://github.com/mohitagw15856/pm-claude-skills",
       "installation_url": "https://github.com/mohitagw15856/pm-claude-skills#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Pocket Studio",
+      "displayName": "Pocket Studio",
+      "description": "Runs a game studio inside Claude Code for Unity games: a producer briefs 28 specialist roles and checks their work against evidence such as screenshots, video and test runs",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "wazzapsenk",
+      "repo": "pocket-studio",
+      "url": "https://github.com/wazzapsenk/pocket-studio",
+      "install_url": "https://raw.githubusercontent.com/wazzapsenk/pocket-studio/HEAD/plugins/pocket-studio/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -21556,14 +22300,10 @@
       "description": "A collection of 234 Claude Code skills installable as a plugin marketplace, covering memory, verification gates, retrospectives, and session handoff workflows",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "platform": "claude-code",
-      "ecosystems": [
-        "claude-code"
-      ],
       "owner": "tonydzi",
       "repo": "second-brain-starter-kit",
       "url": "https://github.com/tonydzi/second-brain-starter-kit",
-      "install_url": "https://raw.githubusercontent.com/tonydzi/second-brain-starter-kit/HEAD/.claude-plugin/plugin.json",
+      "installation_url": "https://github.com/tonydzi/second-brain-starter-kit#readme",
       "commercial_candidate": false
     },
     {
@@ -21747,6 +22487,22 @@
       "repo": "pretooluse-shell-guard",
       "url": "https://github.com/machinebout/pretooluse-shell-guard",
       "install_url": "https://raw.githubusercontent.com/machinebout/pretooluse-shell-guard/HEAD/plugin/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Shipyard",
+      "displayName": "Shipyard",
+      "description": "Three agent skills for software delivery: plan, browser control, memory",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "Dipeshpal",
+      "repo": "shipyard",
+      "url": "https://github.com/Dipeshpal/shipyard",
+      "install_url": "https://raw.githubusercontent.com/Dipeshpal/shipyard/HEAD/plugins/shipyard/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
@@ -23720,7 +24476,7 @@
     {
       "name": "AGY Stickers",
       "displayName": "AGY Stickers",
-      "description": "MCP server: local-first bilingual personal meme and sticker MCP App for Google Antigravity with zero-image-token hook replies, 4x4 filmstrip vision tagging, and 4-stage pixel deduplication",
+      "description": "MCP server: local bilingual (EN/ZH) bidirectional meme and GIF chat MCP App for Google Antigravity with 0-image-token / 0-tool-card AI replies, optional Alt+E and type-to-suggest full-speed GIF bubbles (zero-patch Sidecar+CDP or reversible ASAR), 4-stage pixel dedup, 16-in-1 4x4 PNG no-key vision tagging, 4 CC0 demos, doctor repair, and 62 tests across 5-way CI",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "platform": "mcp",
@@ -23763,6 +24519,22 @@
       "repo": "ai-science-tracker-plugin",
       "url": "https://github.com/marcello-pichini/ai-science-tracker-plugin",
       "installation_url": "https://github.com/marcello-pichini/ai-science-tracker-plugin#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "AI VERIFY",
+      "displayName": "AI VERIFY",
+      "description": "MCP server: deterministic checks of selected quotes, numeric fields and dates against supplied source text, with evidence and unresolved results; public beta for public or fictional material",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "norihisa5",
+      "repo": "ai-verify",
+      "url": "https://github.com/norihisa5/ai-verify",
+      "installation_url": "https://github.com/norihisa5/ai-verify#readme",
       "commercial_candidate": false
     },
     {
@@ -24367,6 +25139,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "beBee Jobs & Salaries",
+      "displayName": "beBee Jobs & Salaries",
+      "description": "MCP server: free, no-auth Streamable HTTP remote server with 13 read-only tools for salaries, city purchasing power, skill premiums, jobs and local pros across 99 countries",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "jcamara-oink",
+      "repo": "bebee-mcp-docs",
+      "url": "https://github.com/jcamara-oink/bebee-mcp-docs",
+      "installation_url": "https://github.com/jcamara-oink/bebee-mcp-docs#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "BeReach",
       "displayName": "BeReach",
       "description": "MCP server: describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message, over Streamable HTTP with OAuth for Claude, ChatGPT and any remote MCP client",
@@ -24396,6 +25184,22 @@
       "repo": "bestax-skills",
       "url": "https://github.com/allxsmith/bestax-skills",
       "install_url": "https://raw.githubusercontent.com/allxsmith/bestax-skills/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Biking Network",
+      "displayName": "Biking Network",
+      "description": "MCP server: Cycling route planner with maps and GPX files, bike races and triathlons, and a growing bike catalogue size by size",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "bikingnetwork",
+      "repo": "biking-network-mcp",
+      "url": "https://github.com/bikingnetwork/biking-network-mcp",
+      "installation_url": "https://github.com/bikingnetwork/biking-network-mcp#readme",
       "commercial_candidate": false
     },
     {
@@ -25706,6 +26510,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Edge Signals",
+      "displayName": "Edge Signals",
+      "description": "MCP server: hosted remote MCP server (`https://signals.edge.report/mcp`, Streamable HTTP) for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals. No API key; tool calls are paid per call with x402 USDC on Base, from $0.001. MCP configuration for Cursor, Claude Desktop and Docker is documented in the repo README",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "konstantinbozukov",
+      "repo": "edge-signals-kits",
+      "url": "https://github.com/konstantinbozukov/edge-signals-kits",
+      "installation_url": "https://github.com/konstantinbozukov/edge-signals-kits#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "edgeone-makers-tools",
       "displayName": "edgeone-makers-tools",
       "description": "Agent skill for EdgeOne Makers, a one-stop deployment platform where developers rapidly deploy full-stack projects, cloud functions, and AI agents and instantly get a live URL, covering the full path from development to launch",
@@ -26009,6 +26829,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Fax for Agents",
+      "displayName": "Fax for Agents",
+      "description": "MCP server: send and receive faxes over stdio or hosted Streamable HTTP with OAuth, with an exact quote and a person's approval before each fax goes out",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "faxforagents",
+      "repo": "mcp",
+      "url": "https://github.com/faxforagents/mcp",
+      "installation_url": "https://github.com/faxforagents/mcp#readme",
+      "commercial_candidate": true
+    },
+    {
       "name": "fcp-mcp-server",
       "displayName": "fcp-mcp-server",
       "description": "MCP server: read, edit and quality check Final Cut Pro timelines from Claude through exported FCPXML files, with an operation journal and undo",
@@ -26055,6 +26891,22 @@
       "url": "https://github.com/supermalf/feedkeeping-examples",
       "installation_url": "https://github.com/supermalf/feedkeeping-examples#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "figma-console-shared",
+      "displayName": "figma-console-shared",
+      "description": "MCP server: shares one figma-console-mcp process with any number of MCP clients over Streamable HTTP on 127.0.0.1, so parallel agent sessions do not each start a copy and run out of Desktop Bridge ports",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "Nezhinskiy",
+      "repo": "figma-console-shared",
+      "url": "https://github.com/Nezhinskiy/figma-console-shared",
+      "installation_url": "https://github.com/Nezhinskiy/figma-console-shared#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Finance-Guru",
@@ -26523,7 +27375,7 @@
     {
       "name": "Grip",
       "displayName": "Grip",
-      "description": "Claude Code plugin that registers the Grip MCP server: browser automation CLI and MCP server for agents, working with your logged-in browser profiles; paid, $79/yr",
+      "description": "Claude Code plugin that registers the Grip MCP server: browser automation CLI and MCP server for agents, working with your logged-in browser profiles; paid, $129/yr",
       "category": "Tools & Integrations",
       "source": "awesome-ai-plugins",
       "platform": "claude-code",
@@ -26732,22 +27584,6 @@
       "repo": "hesper",
       "url": "https://github.com/derzierau/hesper",
       "commercial_candidate": false
-    },
-    {
-      "name": "HeyAlgo",
-      "displayName": "HeyAlgo",
-      "description": "MCP server: hosted B2B sales and outbound GTM plugin for Claude Code, Cursor, and Antigravity (`https://app.heyalgo.ai/api/mcp`, OAuth 2.1 + PKCE) with 5 guided skills for buyer signal research, contact enrichment, approval-gated outreach, and Master Inbox triage",
-      "category": "Tools & Integrations",
-      "source": "awesome-ai-plugins",
-      "platform": "mcp",
-      "ecosystems": [
-        "mcp"
-      ],
-      "owner": "algominds-ai",
-      "repo": "heyalgo-plugin",
-      "url": "https://github.com/algominds-ai/heyalgo-plugin",
-      "installation_url": "https://github.com/algominds-ai/heyalgo-plugin#readme",
-      "commercial_candidate": true
     },
     {
       "name": "HodlJuice",
@@ -27056,6 +27892,22 @@
       "repo": "infrawise",
       "url": "https://github.com/Sidd27/infrawise",
       "install_url": "https://raw.githubusercontent.com/Sidd27/infrawise/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Intuition CAD",
+      "displayName": "Intuition CAD",
+      "description": "MCP server: lets Claude Code, Codex, Cursor and other coding agents design parametric CAD parts and assemblies in a local kernel, then measure, simulate and check them, with STEP, STL and 3MF export",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "maxhersc",
+      "repo": "intuition-cad",
+      "url": "https://github.com/maxhersc/intuition-cad",
+      "installation_url": "https://github.com/maxhersc/intuition-cad#readme",
       "commercial_candidate": false
     },
     {
@@ -31085,6 +31937,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "MartLLM",
+      "displayName": "MartLLM",
+      "description": "MCP server: a market of paid image, video, music and speech models where a quote call returns the hard maximum cost of the next request and generation runs inside that ceiling, so a media step is priced before it spends",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "AL-Global-Org",
+      "repo": "martllm",
+      "url": "https://github.com/AL-Global-Org/martllm",
+      "installation_url": "https://github.com/AL-Global-Org/martllm#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Maskbolt",
       "displayName": "Maskbolt",
       "description": "Claude Code plugin for Maskbolt, Segment Anything (SAM) on the CPU as a local MCP server and skill that cuts objects out of images as transparent PNGs, finds and counts every object, and exports masks and SVG or JSON outlines, with no Python, no GPU and nothing uploaded (needs the maskbolt binary)",
@@ -31468,6 +32336,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Mnemoverse",
+      "displayName": "Mnemoverse",
+      "description": "Claude Code plugin for hosted AI agent memory over MCP that learns from outcomes: tell it a recalled memory helped or misled and it re-ranks what comes back next, with shared rooms for multi-agent work and browser OAuth sign-in instead of an API key",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "mnemoverse",
+      "repo": "claude-plugin",
+      "url": "https://github.com/mnemoverse/claude-plugin",
+      "install_url": "https://raw.githubusercontent.com/mnemoverse/claude-plugin/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": true
+    },
+    {
       "name": "Mobazha",
       "displayName": "Mobazha",
       "description": "Decentralized e-commerce skills \u2014 deploy self-hosted stores, import products from Shopify/Amazon, configure custom domains and Telegram bots, set up Tor privacy, and manage your store via MCP",
@@ -31594,6 +32478,22 @@
       "url": "https://github.com/skulitom/nestbolt-plugin",
       "install_url": "https://raw.githubusercontent.com/skulitom/nestbolt-plugin/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": false
+    },
+    {
+      "name": "NetAPI",
+      "displayName": "NetAPI",
+      "description": "MCP server: check domains and IPs against the NetAPI compromised lists, search domains registered in the last 1-7 days by keyword, and read Top 1M ranks and TLD, registrar and DNS provider figures, free without an account at `https://mcp.netapi.com/mcp/public`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "coderockers",
+      "repo": "netapi-mcp",
+      "url": "https://github.com/coderockers/netapi-mcp",
+      "installation_url": "https://github.com/coderockers/netapi-mcp#readme",
+      "commercial_candidate": true
     },
     {
       "name": "NetBox MCP Server",
@@ -31724,6 +32624,18 @@
       "owner": "ateymoori",
       "repo": "oh-my-android",
       "url": "https://github.com/ateymoori/oh-my-android",
+      "commercial_candidate": false
+    },
+    {
+      "name": "Oh My Pi Code",
+      "displayName": "Oh My Pi Code",
+      "description": "VS Code extension that brings the omp (oh-my-pi) coding agent into the editor with a sidebar chat, editor context, and in-editor approvals and questions",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "owner": "pasquale95",
+      "repo": "oh-my-pi-code",
+      "url": "https://github.com/pasquale95/oh-my-pi-code",
+      "installation_url": "https://github.com/pasquale95/oh-my-pi-code#readme",
       "commercial_candidate": false
     },
     {
@@ -33262,6 +34174,22 @@
       "commercial_candidate": true
     },
     {
+      "name": "Seed to Sequel",
+      "displayName": "Seed to Sequel",
+      "description": "Gives novelists a story bible that follows every chapter, so Claude Code, Codex, Cursor or Gemini CLI can check continuity, draft in the book's style and point to the passage behind each fact (hosted MCP server, free account)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
+      "owner": "seedtosequel",
+      "repo": "seedtosequel-plugin",
+      "url": "https://github.com/seedtosequel/seedtosequel-plugin",
+      "install_url": "https://raw.githubusercontent.com/seedtosequel/seedtosequel-plugin/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": true
+    },
+    {
       "name": "SellerForge",
       "displayName": "SellerForge",
       "description": "MCP server: hosted, closed-source Amazon seller data server at `https://www.sellerforge.ai/api/mcp` that gives agents read-only OAuth access to a seller's own account health, FBA inventory, reimbursements, Plan of Action cases, keywords, listing audits and campaigns",
@@ -33606,6 +34534,22 @@
       "repo": "Skill-Atlas",
       "url": "https://github.com/danielLublinsky/Skill-Atlas",
       "install_url": "https://raw.githubusercontent.com/danielLublinsky/Skill-Atlas/HEAD/.claude-plugin/plugin.json",
+      "commercial_candidate": false
+    },
+    {
+      "name": "SkillTotal",
+      "displayName": "SkillTotal",
+      "description": "MCP server: lets an agent statically scan an npm or PyPI package, MCP server, agent skill, VS Code extension or git repository before installing it, and returns a verdict with the file and line behind each finding, without running the code or calling an LLM",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "pezhik",
+      "repo": "skilltotal",
+      "url": "https://github.com/pezhik/skilltotal",
+      "installation_url": "https://github.com/pezhik/skilltotal#readme",
       "commercial_candidate": false
     },
     {
@@ -34135,6 +35079,22 @@
       "url": "https://github.com/ChrystianSchutz/ThreadShelf",
       "installation_url": "https://github.com/ChrystianSchutz/ThreadShelf#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "Tickwire for MetaTrader",
+      "displayName": "Tickwire for MetaTrader",
+      "description": "MCP server: connect AI assistants to hosted MetaTrader 4 and 5 accounts for scoped market reads and audited, idempotent trading controls through `https://api.tickwire.io/mcp`",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "Desmath3",
+      "repo": "metatrader-mcp",
+      "url": "https://github.com/Desmath3/metatrader-mcp",
+      "installation_url": "https://github.com/Desmath3/metatrader-mcp#readme",
+      "commercial_candidate": true
     },
     {
       "name": "TikTok Skills",
@@ -35201,6 +36161,22 @@
       "commercial_candidate": false
     },
     {
+      "name": "Zardix",
+      "displayName": "Zardix",
+      "description": "MCP server: read-only, no-key Streamable HTTP access to verified eBay and TCGplayer prices, price history, deals and release dates for sealed Pok\u00e9mon TCG products",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "ecosystems": [
+        "mcp"
+      ],
+      "owner": "zardixhq",
+      "repo": "zardix-mcp",
+      "url": "https://github.com/zardixhq/zardix-mcp",
+      "installation_url": "https://github.com/zardixhq/zardix-mcp#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "Zero Slop",
       "displayName": "Zero Slop",
       "description": "Say no to AI slop: a human-in-the-loop learning agentic workflow skill that scores text 0-100 for AI slop and rewrites it tastefully, with a standard-library Python scorer that has zero dependencies and runs offline",
@@ -35504,6 +36480,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-academic-workbench",
+      "displayName": "dsh-academic-workbench",
+      "description": "Academic research workbench for DeepSeek Harness that registers submission, grant and ethics and systematic-review skills orchestrating preflight, NSFC, IRB, DMP and dataset checks and evidence packages",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-academic-workbench",
+      "url": "https://github.com/PerryLink/dsh-academic-workbench",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-agent-team",
       "displayName": "dsh-agent-team",
       "description": "DeepSeek Harness plugin providing persistent team agents with per-member memory, Channels, and durable Task Threads",
@@ -35516,6 +36507,21 @@
       "owner": "Contexera",
       "repo": "dsh-agent-team",
       "url": "https://github.com/Contexera/dsh-agent-team",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-ap-three-way",
+      "displayName": "dsh-ap-three-way",
+      "description": "AP invoice, PO and GRN three-way matching for DeepSeek Harness with tolerance policy and exception workpaper output",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-ap-three-way",
+      "url": "https://github.com/PerryLink/dsh-ap-three-way",
       "commercial_candidate": false
     },
     {
@@ -35534,6 +36540,66 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-aqua-input-check",
+      "displayName": "dsh-aqua-input-check",
+      "description": "Checks aquaculture input records for consistency across dosage, withdrawal periods and harvest intervals for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-aqua-input-check",
+      "url": "https://github.com/PerryLink/dsh-aqua-input-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-ar-aging",
+      "displayName": "dsh-ar-aging",
+      "description": "Accounts-receivable aging for DeepSeek Harness with local CSV ledger ingest, age-bucket reports, customer summaries, overdue ratios and top-overdue lists",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-ar-aging",
+      "url": "https://github.com/PerryLink/dsh-ar-aging",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-ar-collection",
+      "displayName": "dsh-ar-collection",
+      "description": "Per-customer receivables collection plans, local collection-letter drafts and collection-list CSV exports for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-ar-collection",
+      "url": "https://github.com/PerryLink/dsh-ar-collection",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-archive-check",
+      "displayName": "dsh-archive-check",
+      "description": "Checks archival completeness and retention periods for DeepSeek Harness based on the Archives Law and related rules, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-archive-check",
+      "url": "https://github.com/PerryLink/dsh-archive-check",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-atlas",
       "displayName": "dsh-atlas",
       "description": "Type @ in the DeepSeek Harness composer to reference files by line range (@src/a.ts:12-40), skills, plugins and any git repo, with the token cost of each reference shown before you send; install with `dsh plugin --profile web add @sidequest-007/dsh-atlas`",
@@ -35546,6 +36612,126 @@
       "owner": "jameswatt139240-crypto",
       "repo": "dsh-ATLAS",
       "url": "https://github.com/jameswatt139240-crypto/dsh-ATLAS",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-attendance-check",
+      "displayName": "dsh-attendance-check",
+      "description": "Attendance and overtime reconciliation for DeepSeek Harness from a local punch CSV, covering daily hours, overtime, over-limit days, missing punches, short breaks and monthly caps",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-attendance-check",
+      "url": "https://github.com/PerryLink/dsh-attendance-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-audit-log",
+      "displayName": "dsh-audit-log",
+      "description": "Local hash-chained audit log for DeepSeek Harness with tamper-evident append, verification, retention and SIEM-friendly JSONL/JSON export",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-audit-log",
+      "url": "https://github.com/PerryLink/dsh-audit-log",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-auto-review",
+      "displayName": "dsh-auto-review",
+      "description": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent or local non-generative decision model decides allow or deny, with fail-closed fallback and session-log audit",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-auto-review",
+      "url": "https://github.com/PerryLink/dsh-auto-review",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-autotier",
+      "displayName": "dsh-autotier",
+      "description": "Automatic strong/cheap model-tier routing for DeepSeek Harness, with plan-mode handoff, high-risk guards, failure escalation and `/tier` status tools",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-autotier",
+      "url": "https://github.com/PerryLink/dsh-autotier",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-bankrec",
+      "displayName": "dsh-bankrec",
+      "description": "Bank-statement ingest, CAMT.053/MT940 reconciliation and three-sheet workpapers for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-bankrec",
+      "url": "https://github.com/PerryLink/dsh-bankrec",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-bid-ca-precheck",
+      "displayName": "dsh-bid-ca-precheck",
+      "description": "Prechecks bid-document compliance against tender requirements item by item for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-bid-ca-precheck",
+      "url": "https://github.com/PerryLink/dsh-bid-ca-precheck",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-bid-health-check",
+      "displayName": "dsh-bid-health-check",
+      "description": "Reads RequirementsPack and bid documents to report which requirements appear answered, which are unanswered and which cannot be located for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-bid-health-check",
+      "url": "https://github.com/PerryLink/dsh-bid-health-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-bid-qual-check",
+      "displayName": "dsh-bid-qual-check",
+      "description": "Checks bidder qualification conditions against supporting evidence for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-bid-qual-check",
+      "url": "https://github.com/PerryLink/dsh-bid-qual-check",
       "commercial_candidate": false
     },
     {
@@ -35579,6 +36765,156 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-budget",
+      "displayName": "dsh-budget",
+      "description": "Cost governance for DeepSeek Harness with per-model, per-session and per-day token/cost metering, budget caps and alert/block/degrade policies, carbon estimates and latency benchmarks",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-budget",
+      "url": "https://github.com/PerryLink/dsh-budget",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-canteen-retention-check",
+      "displayName": "dsh-canteen-retention-check",
+      "description": "Checks canteen sample-retention ledgers for required fields, 125 g minimum samples, 48-hour refrigeration and leftover template placeholders",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-canteen-retention-check",
+      "url": "https://github.com/PerryLink/dsh-canteen-retention-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-cert-mcp",
+      "displayName": "dsh-cert-mcp",
+      "description": "Read-only MCP server exposing certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins from the dsh-plugin-attestation registry",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-cert-mcp",
+      "url": "https://github.com/PerryLink/dsh-cert-mcp",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-checkpoint-rewind",
+      "displayName": "dsh-checkpoint-rewind",
+      "description": "Unified DeepSeek Harness checkpoints for session, workspace and config state with one-shot rollback, pairwise diffs and seed-replay session restoration",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-checkpoint-rewind",
+      "url": "https://github.com/PerryLink/dsh-checkpoint-rewind",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-cite-verify",
+      "displayName": "dsh-cite-verify",
+      "description": "Verifies citation existence and metadata for DeepSeek Harness through Crossref, PubMed and arXiv, with field-by-field comparisons, retraction observations and content-addressed evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-cite-verify",
+      "url": "https://github.com/PerryLink/dsh-cite-verify",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-claim-check",
+      "displayName": "dsh-claim-check",
+      "description": "Deterministic claim-support checking for DeepSeek Harness with verbatim quote spans, number matching, contradiction and negation checks, REP v1 evidence records and SARIF output",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-claim-check",
+      "url": "https://github.com/PerryLink/dsh-claim-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-claude-move",
+      "displayName": "dsh-claude-move",
+      "description": "Copy-only migration wizard that imports Claude Code, Codex, OpenCode and Hermes sessions, memories, skills, instructions and slash commands into DeepSeek Harness as resumable sessions",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-claude-move",
+      "url": "https://github.com/PerryLink/dsh-claude-move",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-click",
+      "displayName": "dsh-click",
+      "description": "Windows-first native desktop control (UIA) for DeepSeek Harness with screen capture, accessibility-tree reading, mouse and keyboard actions and approval-gated mutations",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-click",
+      "url": "https://github.com/PerryLink/dsh-click",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-clinic",
+      "displayName": "dsh-clinic",
+      "description": "Zero-dependency static and sandbox-smoke checker for DeepSeek Harness plugins, covering package structure, Cordis contract scans, keyless headless smoke tests, and ecosystem-listing checks",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-clinic",
+      "url": "https://github.com/PerryLink/dsh-clinic",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-codemod",
+      "displayName": "dsh-codemod",
+      "description": "Plugin-author upgrade skill for DeepSeek Harness that detects the caller peer band and routes to matching migration corridor cards via a zero-dependency seam scanner and npx CLI",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-codemod",
+      "url": "https://github.com/PerryLink/dsh-codemod",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-commandcode-provider",
       "displayName": "dsh-commandcode-provider",
       "description": "DeepSeek Harness plugin that adds a Command Code provider with live model catalog, account rotation, and usage dashboard; install with `dsh plugin --profile web add @mars-sea/dsh-commandcode-provider@latest`",
@@ -35591,6 +36927,36 @@
       "owner": "Mars-Sea",
       "repo": "dsh-commandcode-provider",
       "url": "https://github.com/Mars-Sea/dsh-commandcode-provider",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-community-bench",
+      "displayName": "dsh-community-bench",
+      "description": "Adds an in-app Community Bench tab to the dsh-score public-evidence layer, reading the public registry and showing GOE and unrated evidence without local scoring",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-community-bench",
+      "url": "https://github.com/PerryLink/dsh-community-bench",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-composer-history",
+      "displayName": "dsh-composer-history",
+      "description": "Terminal-style input history for the DeepSeek Harness web composer with edge-first arrows, draft and caret restore, browser-local history, Ctrl+R reverse search, workspace-scoped recall and compaction-aware notices",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-composer-history",
+      "url": "https://github.com/PerryLink/dsh-composer-history",
       "commercial_candidate": false
     },
     {
@@ -35609,6 +36975,156 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-construction-doc-check",
+      "displayName": "dsh-construction-doc-check",
+      "description": "Scans construction-project document directories for missing required records, apparent out-of-date versions and empty files for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-construction-doc-check",
+      "url": "https://github.com/PerryLink/dsh-construction-doc-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-contract-renewal",
+      "displayName": "dsh-contract-renewal",
+      "description": "Contract register for DeepSeek Harness that lists expired, renewal-window and soon-due contracts for a given date and exports CSV",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-contract-renewal",
+      "url": "https://github.com/PerryLink/dsh-contract-renewal",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-contract-stance",
+      "displayName": "dsh-contract-stance",
+      "description": "Checks contract-clause stance ledgers for consistency by stance, risk level and walk-away floor for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-contract-stance",
+      "url": "https://github.com/PerryLink/dsh-contract-stance",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-contract-suite",
+      "displayName": "dsh-contract-suite",
+      "description": "One-command install for the dsh-legal-intake and dsh-legal-clause DeepSeek Harness plugins",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-contract-suite",
+      "url": "https://github.com/PerryLink/dsh-contract-suite",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-cua-industry-sop",
+      "displayName": "dsh-cua-industry-sop",
+      "description": "Installable read-only industry CUA SOP bundle for DeepSeek Harness covering bank-statement and receipt, invoice and document and legacy ERP report exports with approval gates, checkpoints and evidence manifests",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-cua-industry-sop",
+      "url": "https://github.com/PerryLink/dsh-cua-industry-sop",
+      "commercial_candidate": true
+    },
+    {
+      "name": "dsh-customs-doc-check",
+      "displayName": "dsh-customs-doc-check",
+      "description": "Checks customs-declaration document consistency across forms against published filing rules and reports discrepancies only for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-customs-doc-check",
+      "url": "https://github.com/PerryLink/dsh-customs-doc-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-data-quality",
+      "displayName": "dsh-data-quality",
+      "description": "Deterministic data profiling, cleaning, verification and quality contracts for DeepSeek Harness, with reusable capability seams, tools and workspace-aware reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-data-quality",
+      "url": "https://github.com/PerryLink/dsh-data-quality",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-dataset-card",
+      "displayName": "dsh-dataset-card",
+      "description": "Dataset documentation for DeepSeek Harness with bounded CSV, TSV, JSON and JSONL profiling, redacted PII detection, Datasheet-style card warnings and Markdown/JSON/SARIF output that stores the analysis but never the raw rows",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-dataset-card",
+      "url": "https://github.com/PerryLink/dsh-dataset-card",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-decision-record",
+      "displayName": "dsh-decision-record",
+      "description": "Turns a DeepSeek Harness session into architecture decision records covering decisions, context, alternatives, consequences and evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-decision-record",
+      "url": "https://github.com/PerryLink/dsh-decision-record",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-defend",
+      "displayName": "dsh-defend",
+      "description": "Prompt-injection, jailbreak and secret-leak defense for DeepSeek Harness using Aho-Corasick/regex detection over messages, context, tool arguments, tool values, prompts and descriptions, with allow/ask/block interception and sanitized audit records",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-defend",
+      "url": "https://github.com/PerryLink/dsh-defend",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-deja",
       "displayName": "dsh-deja",
       "description": "Brings the session history of forty-two other coding agents into DeepSeek Harness: recall, session digest and per-file history tools over a local index, plus optional automatic recall",
@@ -35621,6 +37137,126 @@
       "owner": "vshulcz",
       "repo": "deja-vu",
       "url": "https://github.com/vshulcz/deja-vu",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-deliverables",
+      "displayName": "dsh-deliverables",
+      "description": "Deliverable skill pack for DeepSeek Harness that turns workpapers, sealed reports and preflight findings into editable XLSX, Word, PDF, HTML and PPT with traceable sources",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-deliverables",
+      "url": "https://github.com/PerryLink/dsh-deliverables",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-demurrage-ledger",
+      "displayName": "dsh-demurrage-ledger",
+      "description": "Checks demurrage ledger arithmetic for free-time periods and rates against overdue days and amounts for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-demurrage-ledger",
+      "url": "https://github.com/PerryLink/dsh-demurrage-ledger",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-dida",
+      "displayName": "dsh-dida",
+      "description": "TickTick (Dida365) task bridge for DeepSeek Harness with a session-header task panel, agent tools and a settings card over the official TickTick MCP endpoint",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-dida",
+      "url": "https://github.com/PerryLink/dsh-dida",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-dmp",
+      "displayName": "dsh-dmp",
+      "description": "Data-management-plan tooling for DeepSeek Harness with a ten-section scaffold, completeness and consistency checks and Markdown/JSON/SARIF export",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-dmp",
+      "url": "https://github.com/PerryLink/dsh-dmp",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-doc-anchor",
+      "displayName": "dsh-doc-anchor",
+      "description": "DeepSeek Harness plugin that snapshots PDF, HTML, LaTeX, and Markdown sources with page, section, paragraph, and character anchors plus table grids for locatable evidence records",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-doc-anchor",
+      "url": "https://github.com/PerryLink/dsh-doc-anchor",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-docx-redline",
+      "displayName": "dsh-docx-redline",
+      "description": "Inspects DOCX structure, performs byte-exact roundtrip checks and applies limited exact-run text replacements for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-docx-redline",
+      "url": "https://github.com/PerryLink/dsh-docx-redline",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-doublecheck",
+      "displayName": "dsh-doublecheck",
+      "description": "Delivery quality gate for DeepSeek Harness that grills requirements, tests the implementation, proves the delivery and gates handoff with a deliverable or rework decision",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-doublecheck",
+      "url": "https://github.com/PerryLink/dsh-doublecheck",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-draw",
+      "displayName": "dsh-draw",
+      "description": "Unified static-image generation router for DeepSeek Harness with OpenAI-compatible engine routing, health-aware fallback, quota accounting and durable workspace attachments",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-draw",
+      "url": "https://github.com/PerryLink/dsh-draw",
       "commercial_candidate": false
     },
     {
@@ -35639,6 +37275,231 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-drill-script-check",
+      "displayName": "dsh-drill-script-check",
+      "description": "Checks emergency-drill scripts for stage, response-level, command and resource completeness for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-drill-script-check",
+      "url": "https://github.com/PerryLink/dsh-drill-script-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-eia-guide-check",
+      "displayName": "dsh-eia-guide-check",
+      "description": "Checks environmental-impact-assessment guideline applicability and execution-standard consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-eia-guide-check",
+      "url": "https://github.com/PerryLink/dsh-eia-guide-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-einvoice",
+      "displayName": "dsh-einvoice",
+      "description": "File-level Chinese e-invoice OFD/XML ingest, parsing, deduplication and local archival for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-einvoice",
+      "url": "https://github.com/PerryLink/dsh-einvoice",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-emergency-plan",
+      "displayName": "dsh-emergency-plan",
+      "description": "Checks emergency-plan element completeness and clause-level page locators for DeepSeek Harness based on GB/T 29639-2020 and related public documents",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-emergency-plan",
+      "url": "https://github.com/PerryLink/dsh-emergency-plan",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-essay-rubric-check",
+      "displayName": "dsh-essay-rubric-check",
+      "description": "Checks essay-rubric scoring for consistency across rubric items, source locators and score arithmetic for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-essay-rubric-check",
+      "url": "https://github.com/PerryLink/dsh-essay-rubric-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-eval-pack",
+      "displayName": "dsh-eval-pack",
+      "description": "Lints public or synthetic eval packs and deterministically grades JSON results for DeepSeek Harness without claiming validated benchmark status",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-eval-pack",
+      "url": "https://github.com/PerryLink/dsh-eval-pack",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-evidence-check",
+      "displayName": "dsh-evidence-check",
+      "description": "Checks evidence-list completeness against facts to be proved and evidence elements for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-evidence-check",
+      "url": "https://github.com/PerryLink/dsh-evidence-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-excel-reconcile",
+      "displayName": "dsh-excel-reconcile",
+      "description": "Aligns two Excel/CSV tables by primary key, compares fields within tolerances and exports Markdown reports, JSON results and a difference workbook for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-excel-reconcile",
+      "url": "https://github.com/PerryLink/dsh-excel-reconcile",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-export-ctl-check",
+      "displayName": "dsh-export-ctl-check",
+      "description": "Checks export-control item ledgers against control lists, end-use and license requirements for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-export-ctl-check",
+      "url": "https://github.com/PerryLink/dsh-export-ctl-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-famling",
+      "displayName": "dsh-famling",
+      "description": "Famling sidebar-footer pixel pet for DeepSeek Harness with Tinglan, Ragdoll cat and Golden Retriever animations, region-aware interactions, chat personas, a settings popup and a content-pack contract",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-famling",
+      "url": "https://github.com/PerryLink/dsh-famling",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-fast",
+      "displayName": "dsh-fast",
+      "description": "Read-only performance diagnostics for DeepSeek Harness covering session load timing, spill hits, compaction, context-injection volume and LLM cache hit rate via `/fast` and `fast_report`",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-fast",
+      "url": "https://github.com/PerryLink/dsh-fast",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-fin-sources",
+      "displayName": "dsh-fin-sources",
+      "description": "Read-only finance source layer for DeepSeek Harness that registers bank, ERP, invoice and Zotero inputs plus CUA SOP boundaries while preferring official exports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-fin-sources",
+      "url": "https://github.com/PerryLink/dsh-fin-sources",
+      "commercial_candidate": true
+    },
+    {
+      "name": "dsh-fin-statement",
+      "displayName": "dsh-fin-statement",
+      "description": "Deterministic balance-sheet, income-statement and cash-flow tie-out workpapers for DeepSeek Harness with multi-period cash continuity and a SHA-256 evidence manifest",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-fin-statement",
+      "url": "https://github.com/PerryLink/dsh-fin-statement",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-finclose-workbench",
+      "displayName": "dsh-finclose-workbench",
+      "description": "Month-end finance-close workbench for DeepSeek Harness that orchestrates tie-out, bank and GL reconciliation, three-way AP matching and invoice checks through existing finance plugins",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-finclose-workbench",
+      "url": "https://github.com/PerryLink/dsh-finclose-workbench",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-finops-suite",
+      "displayName": "dsh-finops-suite",
+      "description": "One-command finance-ops suite for DeepSeek Harness that bundles invoice, bank-reconciliation, three-way AP and travel-reconciliation plugins",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-finops-suite",
+      "url": "https://github.com/PerryLink/dsh-finops-suite",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-flash-presets",
       "displayName": "dsh-flash-presets",
       "description": "DSH agent presets shipped as a `dsh.bundle` combo package that tune per-turn round budgets, tool-output folding, and task-completion criteria to cut token spend on DeepSeek V4.1 Flash",
@@ -35651,6 +37512,186 @@
       "owner": "LarryE135",
       "repo": "dsh-flash-presets",
       "url": "https://github.com/LarryE135/dsh-flash-presets",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-fmea-table-check",
+      "displayName": "dsh-fmea-table-check",
+      "description": "Checks FMEA worksheet completeness and risk-priority-number consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-fmea-table-check",
+      "url": "https://github.com/PerryLink/dsh-fmea-table-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-forecast-penalty",
+      "displayName": "dsh-forecast-penalty",
+      "description": "Checks forecast-accuracy assessment arithmetic for DeepSeek Harness against accuracy, threshold and unit-price inputs, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-forecast-penalty",
+      "url": "https://github.com/PerryLink/dsh-forecast-penalty",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-forge-azure",
+      "displayName": "dsh-forge-azure",
+      "description": "Azure DevOps Repos forge provider for the DeepSeek Harness 0.3.x forge registry, reading and updating pull requests through the Azure DevOps REST API with a personal access token",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-forge-azure",
+      "url": "https://github.com/PerryLink/dsh-forge-azure",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-forge-bitbucket",
+      "displayName": "dsh-forge-bitbucket",
+      "description": "Bitbucket Cloud provider for the DeepSeek Harness forge registry, reading pull requests through the Bitbucket Cloud REST API 2.0",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-forge-bitbucket",
+      "url": "https://github.com/PerryLink/dsh-forge-bitbucket",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-forge-gitee",
+      "displayName": "dsh-forge-gitee",
+      "description": "Gitee provider for the DeepSeek Harness forge registry, reading pull requests through Gitee API v5",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-forge-gitee",
+      "url": "https://github.com/PerryLink/dsh-forge-gitee",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-freight-audit",
+      "displayName": "dsh-freight-audit",
+      "description": "Freight rate-card versioning, carrier-bill auditing, recovery summaries and variance exports for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-freight-audit",
+      "url": "https://github.com/PerryLink/dsh-freight-audit",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-fund-research",
+      "displayName": "dsh-fund-research",
+      "description": "DeepSeek Harness plugin that turns a Chinese public mutual-fund code into a versioned, verifiable Markdown research report with code-computed metrics",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-fund-research",
+      "url": "https://github.com/PerryLink/dsh-fund-research",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-ghg",
+      "displayName": "dsh-ghg",
+      "description": "Electricity activity ingest, location-based GHG calculation, row verification, workpapers and a partial ESRS pack for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-ghg",
+      "url": "https://github.com/PerryLink/dsh-ghg",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-github-bot",
+      "displayName": "dsh-github-bot",
+      "description": "GitHub pull requests, reviews, issues and CI for DeepSeek Harness with approval-gated write tools, a CI composite action, a polling review bot and a status-check gate",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-github-bot",
+      "url": "https://github.com/PerryLink/dsh-github-bot",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-gongwen-flow-check",
+      "displayName": "dsh-gongwen-flow-check",
+      "description": "Checks official-document circulation completeness and handling deadlines for DeepSeek Harness against public document-processing rules, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-gongwen-flow-check",
+      "url": "https://github.com/PerryLink/dsh-gongwen-flow-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-gongwen-word-check",
+      "displayName": "dsh-gongwen-word-check",
+      "description": "Checks official-document format elements against public Chinese government document-format standards for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-gongwen-word-check",
+      "url": "https://github.com/PerryLink/dsh-gongwen-word-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-grant-cn",
+      "displayName": "dsh-grant-cn",
+      "description": "Chinese grant-application preflight for DeepSeek Harness with configurable checklists, section and placeholder checks, budget arithmetic, recursive material-package hashing and sealed REP evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-grant-cn",
+      "url": "https://github.com/PerryLink/dsh-grant-cn",
       "commercial_candidate": false
     },
     {
@@ -35669,6 +37710,126 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-guard-plan-qc",
+      "displayName": "dsh-guard-plan-qc",
+      "description": "Checks labor-protection and safety-equipment allocation tables for DeepSeek Harness against public staffing-equipment standards, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-guard-plan-qc",
+      "url": "https://github.com/PerryLink/dsh-guard-plan-qc",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-hazchem-check",
+      "displayName": "dsh-hazchem-check",
+      "description": "Checks hazardous-chemical quantities against storage thresholds and major-hazard records for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-hazchem-check",
+      "url": "https://github.com/PerryLink/dsh-hazchem-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-hazplan-check",
+      "displayName": "dsh-hazplan-check",
+      "description": "Checks HAZOP worksheet completeness and deviation-derivation consistency against published hazard-analysis guidance for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-hazplan-check",
+      "url": "https://github.com/PerryLink/dsh-hazplan-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-hidden-risk-map",
+      "displayName": "dsh-hidden-risk-map",
+      "description": "Maps hidden-safety-hazard ledgers to applicable clauses of the Chinese major industrial-accident hazard determination standard for DeepSeek Harness as advisory prompts only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-hidden-risk-map",
+      "url": "https://github.com/PerryLink/dsh-hidden-risk-map",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-hs-candidate",
+      "displayName": "dsh-hs-candidate",
+      "description": "HS Top-3 candidates, 12-element completeness, RVC checks and tariff-version gates for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-hs-candidate",
+      "url": "https://github.com/PerryLink/dsh-hs-candidate",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-hs-classify",
+      "displayName": "dsh-hs-classify",
+      "description": "Checks hierarchical consistency of commodity classification across chapters, headings, subheadings and codes for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-hs-classify",
+      "url": "https://github.com/PerryLink/dsh-hs-classify",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-icd-rule-check",
+      "displayName": "dsh-icd-rule-check",
+      "description": "Checks ICD combination-code and dagger/asterisk pairing consistency for DeepSeek Harness against GB/T 14396-2016 and public usage notes, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-icd-rule-check",
+      "url": "https://github.com/PerryLink/dsh-icd-rule-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-ifc-qto",
+      "displayName": "dsh-ifc-qto",
+      "description": "IFC element and quantity inventory with CSV takeoff for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-ifc-qto",
+      "url": "https://github.com/PerryLink/dsh-ifc-qto",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-im-companion",
       "displayName": "dsh-im-companion",
       "description": "Workspace presence companion for dsh-im: see which workspaces have an assistant on duty and whether they are online",
@@ -35681,6 +37842,21 @@
       "owner": "FeatherHunter",
       "repo": "dsh-im-companion",
       "url": "https://github.com/FeatherHunter/dsh-im-companion",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-image-integrity",
+      "displayName": "dsh-image-integrity",
+      "description": "Checks images for duplicated or mirrored regions within or across figures using zero-dependency PNG decoding, block fingerprints and NCC confirmation for DeepSeek Harness, plus REP and SARIF reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-image-integrity",
+      "url": "https://github.com/PerryLink/dsh-image-integrity",
       "commercial_candidate": false
     },
     {
@@ -35699,6 +37875,36 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-import-customs-check",
+      "displayName": "dsh-import-customs-check",
+      "description": "Cross-checks import documents (invoice, packing list, bill of lading, customs declaration) for field consistency and the 12 customs declaration elements",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-import-customs-check",
+      "url": "https://github.com/PerryLink/dsh-import-customs-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-industry-research",
+      "displayName": "dsh-industry-research",
+      "description": "Industry and company research domain pack for DeepSeek Harness with methodology skills, industry-chain modeling, source tracking, company cards and auditable reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-industry-research",
+      "url": "https://github.com/PerryLink/dsh-industry-research",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-infinite_canvas",
       "displayName": "dsh-infinite_canvas",
       "description": "A DeepSeek Harness plugin adding a node-based canvas studio for scripting, storyboarding, reference images and multi-shot video generation",
@@ -35711,6 +37917,186 @@
       "owner": "NINKCH",
       "repo": "dsh-infinite_canvas",
       "url": "https://github.com/NINKCH/dsh-infinite_canvas",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-insurance-claim",
+      "displayName": "dsh-insurance-claim",
+      "description": "Checks medical-insurance settlement and DRG-DIP arithmetic consistency for DeepSeek Harness, producing review workpapers and exception lists without grouping or clinical judgments",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-insurance-claim",
+      "url": "https://github.com/PerryLink/dsh-insurance-claim",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-intelligence-workbench",
+      "displayName": "dsh-intelligence-workbench",
+      "description": "Industry and investment research workbench for DeepSeek Harness with industry and investment skills that orchestrate existing research tools and evidence outputs",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-intelligence-workbench",
+      "url": "https://github.com/PerryLink/dsh-intelligence-workbench",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-invoice-ledger",
+      "displayName": "dsh-invoice-ledger",
+      "description": "Checks invoice ledgers for duplicate reimbursements, tax mismatches, header/date issues and template placeholders and exports an exception list plus a normalized ledger for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-invoice-ledger",
+      "url": "https://github.com/PerryLink/dsh-invoice-ledger",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-irb",
+      "displayName": "dsh-irb",
+      "description": "Ethics-application checklist for DeepSeek Harness with 18 keyword checks, advisory risk levels, required safeguards and structured flags",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-irb",
+      "url": "https://github.com/PerryLink/dsh-irb",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-labor-contract",
+      "displayName": "dsh-labor-contract",
+      "description": "Reviews labor-contract required clauses, probation limits and probation-pay ratios and batch-checks contract dates for DeepSeek Harness; local only and not legal advice",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-labor-contract",
+      "url": "https://github.com/PerryLink/dsh-labor-contract",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-lawcite-adapter",
+      "displayName": "dsh-lawcite-adapter",
+      "description": "Checks legal-citation verifiability and document-element completeness against names, article numbers, source text and validity status for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-lawcite-adapter",
+      "url": "https://github.com/PerryLink/dsh-lawcite-adapter",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-laya",
+      "displayName": "dsh-laya",
+      "description": "Laya typed local decisions (noul, choice and score) as a first-class Cordis service and model-visible tools for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-laya",
+      "url": "https://github.com/PerryLink/dsh-laya",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-lc-doc-check",
+      "displayName": "dsh-lc-doc-check",
+      "description": "Checks letters of credit for document-type, copy-count, deadline and discrepancy consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-lc-doc-check",
+      "url": "https://github.com/PerryLink/dsh-lc-doc-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-learning-gap-check",
+      "displayName": "dsh-learning-gap-check",
+      "description": "Checks competency-gap and development-plan ledgers for level gaps, actions and deadlines for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-learning-gap-check",
+      "url": "https://github.com/PerryLink/dsh-learning-gap-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-legal-clause",
+      "displayName": "dsh-legal-clause",
+      "description": "Maps legal clauses into a tree with a 12-key playbook and exports an unresolved-clause report for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-legal-clause",
+      "url": "https://github.com/PerryLink/dsh-legal-clause",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-legal-intake",
+      "displayName": "dsh-legal-intake",
+      "description": "Legal-request intake for DeepSeek Harness with EML ingestion, Message-ID deduplication and ledger export",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-legal-intake",
+      "url": "https://github.com/PerryLink/dsh-legal-intake",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-library",
+      "displayName": "dsh-library",
+      "description": "Local document knowledge base for DeepSeek Harness: imports Markdown, text, PDF, and Word files and supports hybrid semantic and keyword search, citation checks, and context injection",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-library",
+      "url": "https://github.com/PerryLink/dsh-library",
       "commercial_candidate": false
     },
     {
@@ -35729,6 +38115,81 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-lit-harvest",
+      "displayName": "dsh-lit-harvest",
+      "description": "Deterministic multi-source literature harvesting for DeepSeek Harness across OpenAlex, Crossref, arXiv and Europe PMC, with Unpaywall resolution, quota and sufficiency checks and bounded REP run records",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-lit-harvest",
+      "url": "https://github.com/PerryLink/dsh-lit-harvest",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-lit-watch",
+      "displayName": "dsh-lit-watch",
+      "description": "Saves named Crossref literature queries with time windows for DeepSeek Harness, tracks seen DOIs so repeated runs return only genuinely new items and renders Markdown digests plus SARIF",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-lit-watch",
+      "url": "https://github.com/PerryLink/dsh-lit-watch",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-local-ai",
+      "displayName": "dsh-local-ai",
+      "description": "Local Ollama model integration for DeepSeek Harness to discover, pull and inspect models, route requests by task type or keyword and fall back to the cloud",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-local-ai",
+      "url": "https://github.com/PerryLink/dsh-local-ai",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-locator",
+      "displayName": "dsh-locator",
+      "description": "Whole-disk millisecond file search for DeepSeek Harness on Windows, macOS and Linux, with a self-built index, Everything-style query language, agent tools and a Web search panel",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-locator",
+      "url": "https://github.com/PerryLink/dsh-locator",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-lsp-actions",
+      "displayName": "dsh-lsp-actions",
+      "description": "LSP action surface for DeepSeek Harness providing diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints and rename tools over language servers",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-lsp-actions",
+      "url": "https://github.com/PerryLink/dsh-lsp-actions",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-m",
       "displayName": "dsh-m",
       "description": "DeepSeek Harness plugin marketplace: searchable community and curated listings with install, update, toggle, and uninstall handled from one sidebar panel, plus eight agent tools and a standalone `dshm` CLI; install with `dsh plugin --profile web add dsh-m`",
@@ -35741,6 +38202,36 @@
       "owner": "iasiv5",
       "repo": "dsh-m",
       "url": "https://github.com/iasiv5/dsh-m",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-manuscript-check",
+      "displayName": "dsh-manuscript-check",
+      "description": "Pre-submission manuscript checklist for DeepSeek Harness covering structure, declarations, CONSORT/STROBE/PRISMA starter item coverage and submission-pack scans with JSON/Markdown reports",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-manuscript-check",
+      "url": "https://github.com/PerryLink/dsh-manuscript-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-mask",
+      "displayName": "dsh-mask",
+      "description": "PII masking middleware for DeepSeek Harness that replaces phones, emails, ID cards, bank cards, keys and optionally IPs with host-side-restorable placeholders before they reach the model",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-mask",
+      "url": "https://github.com/PerryLink/dsh-mask",
       "commercial_candidate": false
     },
     {
@@ -35759,6 +38250,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-mcp-extras",
+      "displayName": "dsh-mcp-extras",
+      "description": "Adds MCP prompt templates and resource subscriptions over an independent MCP client connection for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-mcp-extras",
+      "url": "https://github.com/PerryLink/dsh-mcp-extras",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-mcp-manager",
       "displayName": "dsh-mcp-manager",
       "description": "DeepSeek Harness plugin for managing OAuth PKCE and static-token HTTP MCP servers, local stdio processes, and per-workspace tool registration",
@@ -35774,6 +38280,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-mcp-panel",
+      "displayName": "dsh-mcp-panel",
+      "description": "MCP management console for the official DeepSeek Harness MCP client with server CRUD, health diagnostics, OAuth actions, tool trials, credential-safe previews and connection history",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-mcp-panel",
+      "url": "https://github.com/PerryLink/dsh-mcp-panel",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-mcp-tools",
       "displayName": "dsh-mcp-tools",
       "description": "MCP server manager for the DeepSeek Harness settings page: add streamable-HTTP or stdio MCP servers, paste Postman-style request headers, test connectivity, and toggle individual MCP tools so disabled ones never reach the model",
@@ -35786,6 +38307,51 @@
       "owner": "hxlog",
       "repo": "dsh-mcp-tools",
       "url": "https://github.com/hxlog/dsh-mcp-tools",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-medrec-qc",
+      "displayName": "dsh-medrec-qc",
+      "description": "Medical-record front-page quality checks for DeepSeek Harness that flag formal and logical contradictions from public documentation without issuing a verdict",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-medrec-qc",
+      "url": "https://github.com/PerryLink/dsh-medrec-qc",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-memento",
+      "displayName": "dsh-memento",
+      "description": "Bounded, layered, approval-gated cross-session memory for DeepSeek Harness with a ctx.memory service, local SQLite provider, memory tool and frozen snapshot injection",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-memento",
+      "url": "https://github.com/PerryLink/dsh-memento",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-meta-analysis",
+      "displayName": "dsh-meta-analysis",
+      "description": "Meta-analysis arithmetic for DeepSeek Harness with effect-size conversions, fixed-effect and DerSimonian-Laird pooling, heterogeneity statistics, forest-plot data and an Egger test",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-meta-analysis",
+      "url": "https://github.com/PerryLink/dsh-meta-analysis",
       "commercial_candidate": false
     },
     {
@@ -35834,6 +38400,66 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-notebook-capture",
+      "displayName": "dsh-notebook-capture",
+      "description": "Read-only notebook reproducibility capture for DeepSeek Harness that reports kernel, cell order, imports, seeds, absolute paths and output state, hashes notebook and environment declarations and writes REP evidence plus SARIF",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-notebook-capture",
+      "url": "https://github.com/PerryLink/dsh-notebook-capture",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-nsfc-form-check",
+      "displayName": "dsh-nsfc-form-check",
+      "description": "Reviews NSFC application forms and anonymization prompts for DeepSeek Harness against the applicant imported current guide, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-nsfc-form-check",
+      "url": "https://github.com/PerryLink/dsh-nsfc-form-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-nurse-record-check",
+      "displayName": "dsh-nurse-record-check",
+      "description": "Checks nursing-record timeliness, signatures and assessment-form completeness for DeepSeek Harness from public documentation",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-nurse-record-check",
+      "url": "https://github.com/PerryLink/dsh-nurse-record-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-observe",
+      "displayName": "dsh-observe",
+      "description": "OpenTelemetry and Langfuse observability exporter for DeepSeek Harness that turns session events into turn/step/tool/LLM spans, token and cost metrics and sanitized prompt/completion captures",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-observe",
+      "url": "https://github.com/PerryLink/dsh-observe",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-oh-my-claude",
       "displayName": "dsh-oh-my-claude",
       "description": "Claude Code CLI as a native DeepSeek Harness provider: the logged-in `claude` binary does the work on its own subscription with no API key, with a live model list, per-session resume, approval relay, images, a memory/rewind/changes panel, and workspaces on remote SSH boxes",
@@ -35864,6 +38490,66 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-origin-rvc-check",
+      "displayName": "dsh-origin-rvc-check",
+      "description": "Checks rules-of-origin regional-value-content calculations against definitions and thresholds for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-origin-rvc-check",
+      "url": "https://github.com/PerryLink/dsh-origin-rvc-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-ota-review-check",
+      "displayName": "dsh-ota-review-check",
+      "description": "Checks online-review response ledgers for response deadlines, issue categories and remediation status closure for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-ota-review-check",
+      "url": "https://github.com/PerryLink/dsh-ota-review-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-output-styles",
+      "displayName": "dsh-output-styles",
+      "description": "Runtime output-style switching for DeepSeek Harness with Claude Code outputStyles-equivalent behavior",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-output-styles",
+      "url": "https://github.com/PerryLink/dsh-output-styles",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-paper-doc-adapter",
+      "displayName": "dsh-paper-doc-adapter",
+      "description": "Checks exam-paper structure for consistency across question types, answers, scores and yotta markers, reporting discrepancies only for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-paper-doc-adapter",
+      "url": "https://github.com/PerryLink/dsh-paper-doc-adapter",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-paper-workbench",
       "displayName": "dsh-paper-workbench",
       "description": "Zero-dependency DSH paper workbench: millisecond PDF bilingual reader, 1\u2013100 concurrent translation, 120k adaptive explainer, rule+AI auto-classification, global dark theme, custom prompts, multi-source academic search (arXiv/OpenAlex/Crossref/PubMed/CNKI), bilingual PDF & Obsidian sync. Install with `dsh plugin --profile web add dsh-paper-workbench`",
@@ -35876,6 +38562,156 @@
       "owner": "qianxi-00",
       "repo": "dsh-paper-workbench",
       "url": "https://github.com/qianxi-00/dsh-paper-workbench",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-param-repair",
+      "displayName": "dsh-param-repair",
+      "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness, with `/translate` mappings across 11 vendors and a post-execute `fix_json` layer",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-param-repair",
+      "url": "https://github.com/PerryLink/dsh-param-repair",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-payroll-audit",
+      "displayName": "dsh-payroll-audit",
+      "description": "Checks payroll worksheets against verified social-insurance, housing-fund and individual-income-tax parameters for DeepSeek Harness, listing differences and their basis without filing",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-payroll-audit",
+      "url": "https://github.com/PerryLink/dsh-payroll-audit",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-pdf-table",
+      "displayName": "dsh-pdf-table",
+      "description": "Extracts text-layer tables from PDFs and exports CSV for DeepSeek Harness without OCR; scanned PDFs are not supported",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-pdf-table",
+      "url": "https://github.com/PerryLink/dsh-pdf-table",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-permission-rules",
+      "displayName": "dsh-permission-rules",
+      "description": "Declarative permission rules and process-level network policy for DeepSeek Harness with ordered allow/deny/ask matching, local proxy enforcement, audit logs and a rule editor",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-permission-rules",
+      "url": "https://github.com/PerryLink/dsh-permission-rules",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-permit-report-check",
+      "displayName": "dsh-permit-report-check",
+      "description": "Checks administrative-license application materials, statutory deadlines and decision records for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-permit-report-check",
+      "url": "https://github.com/PerryLink/dsh-permit-report-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-phocinae",
+      "displayName": "dsh-phocinae",
+      "description": "Local non-generative decision layer for DeepSeek Harness that turns tool calls into structured allow/ask/deny judgments with calibrated confidence and a fail-closed approval gate",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-phocinae",
+      "url": "https://github.com/PerryLink/dsh-phocinae",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-phone-inbox",
+      "displayName": "dsh-phone-inbox",
+      "description": "Lists inbound WeChat phone-bridge attachments for the current DeepSeek Harness session and lets the user adopt them into the workspace",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-phone-inbox",
+      "url": "https://github.com/PerryLink/dsh-phone-inbox",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-pim-lint",
+      "displayName": "dsh-pim-lint",
+      "description": "PIM catalog lint for DeepSeek Harness covering required fields, duplicate SKUs, GTIN check digits and prices",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-pim-lint",
+      "url": "https://github.com/PerryLink/dsh-pim-lint",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-pipeline-check",
+      "displayName": "dsh-pipeline-check",
+      "description": "Checks project end-to-end document chains for stage order and amount consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-pipeline-check",
+      "url": "https://github.com/PerryLink/dsh-pipeline-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-pleading-draft",
+      "displayName": "dsh-pleading-draft",
+      "description": "Checks civil-complaint completeness for DeepSeek Harness across claims, facts, evidence and statutory citations, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-pleading-draft",
+      "url": "https://github.com/PerryLink/dsh-pleading-draft",
       "commercial_candidate": false
     },
     {
@@ -35921,6 +38757,21 @@
       "owner": "Noob-stupid",
       "repo": "dsh-plugin-gating-hub",
       "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-plugin-guide",
+      "displayName": "dsh-plugin-guide",
+      "description": "Practical guide to DeepSeek Harness plugin and extension quality, covering ENTRY, FLOW, and BOOST checks, host-version deltas, and composition evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-plugin-guide",
+      "url": "https://github.com/PerryLink/dsh-plugin-guide",
       "commercial_candidate": false
     },
     {
@@ -36044,6 +38895,111 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-policy-brief-draft",
+      "displayName": "dsh-policy-brief-draft",
+      "description": "Checks policy-brief element completeness across viewpoint, evidence, sources and recommendations for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-policy-brief-draft",
+      "url": "https://github.com/PerryLink/dsh-policy-brief-draft",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-policy-ledger",
+      "displayName": "dsh-policy-ledger",
+      "description": "Read-only install doctor for DeepSeek Harness that snapshots package capabilities, assigns R0\u2013R3 risk and attributes install failures to a specific phase",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-policy-ledger",
+      "url": "https://github.com/PerryLink/dsh-policy-ledger",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-power-loss-split",
+      "displayName": "dsh-power-loss-split",
+      "description": "Checks line-loss electricity allocation and assessment tables against public calculation rules for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-power-loss-split",
+      "url": "https://github.com/PerryLink/dsh-power-loss-split",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-power-ticket-check",
+      "displayName": "dsh-power-ticket-check",
+      "description": "Checks electrical work-permit element completeness and issue and approval sequencing for DeepSeek Harness against current power-safety regulations, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-power-ticket-check",
+      "url": "https://github.com/PerryLink/dsh-power-ticket-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-ppap-check",
+      "displayName": "dsh-ppap-check",
+      "description": "Checks PPAP submission element completeness and version entries for DeepSeek Harness against public PPAP manuals and submission levels, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-ppap-check",
+      "url": "https://github.com/PerryLink/dsh-ppap-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-primer",
+      "displayName": "dsh-primer",
+      "description": "On-demand DSH plugin development skill for DeepSeek Harness with an official docs mirror, compatibility matrix, migration seams and measured pitfalls, plus scaffolder, checker and pack verifier CLIs",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-primer",
+      "url": "https://github.com/PerryLink/dsh-primer",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-progress-payment",
+      "displayName": "dsh-progress-payment",
+      "description": "Audits construction progress-payment declarations against the contract baseline and exports a review worksheet for DeepSeek Harness with integer-cent amounts",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-progress-payment",
+      "url": "https://github.com/PerryLink/dsh-progress-payment",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-prompt",
       "displayName": "dsh-prompt",
       "description": "Prompt toolbox for DeepSeek Harness: preset and custom prompt templates with one-click insert into the conversation",
@@ -36056,6 +39012,36 @@
       "owner": "FeatherHunter",
       "repo": "dsh-prompt",
       "url": "https://github.com/FeatherHunter/dsh-prompt",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-protest-deadline",
+      "displayName": "dsh-protest-deadline",
+      "description": "Checks procurement challenge and complaint deadlines and ledger consistency against published rules for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-protest-deadline",
+      "url": "https://github.com/PerryLink/dsh-protest-deadline",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-provider-params",
+      "displayName": "dsh-provider-params",
+      "description": "Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness, with tools for temperature, top_p, max_tokens, stop and system fields across 11 vendors plus fix_json",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-provider-params",
+      "url": "https://github.com/PerryLink/dsh-provider-params",
       "commercial_candidate": false
     },
     {
@@ -36074,6 +39060,381 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-qms-capa",
+      "displayName": "dsh-qms-capa",
+      "description": "QMS NCR ingest, batch alias resolution, impact evaluation, CAPA and 8D state tracking for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-qms-capa",
+      "url": "https://github.com/PerryLink/dsh-qms-capa",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-railway-window",
+      "displayName": "dsh-railway-window",
+      "description": "Checks railway construction maintenance-window ledgers for time-window arithmetic and command-number consistency for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-railway-window",
+      "url": "https://github.com/PerryLink/dsh-railway-window",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-reach",
+      "displayName": "dsh-reach",
+      "description": "Multi-channel decision and remote-control bridge for DeepSeek Harness that pushes approval and question cards to IM channels such as WeChat iLink and answers them from chat",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-reach",
+      "url": "https://github.com/PerryLink/dsh-reach",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-repair-order-qc",
+      "displayName": "dsh-repair-order-qc",
+      "description": "Checks repair-order settlement arithmetic across line items, parts and labor totals and settlement totals for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-repair-order-qc",
+      "url": "https://github.com/PerryLink/dsh-repair-order-qc",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-repro-audit",
+      "displayName": "dsh-repro-audit",
+      "description": "Bounded read-only reproducibility audit for DeepSeek Harness that records git, dependency, environment and input-data state, derives gap severities and captures rerun commands",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-repro-audit",
+      "url": "https://github.com/PerryLink/dsh-repro-audit",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-research-core",
+      "displayName": "dsh-research-core",
+      "description": "Shared Research Evidence Protocol (REP v1) schemas and TypeScript types for DeepSeek Harness research plugins, plus a content-addressed evidence store, canonical hashing, SARIF export and verifier CLI",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-research-core",
+      "url": "https://github.com/PerryLink/dsh-research-core",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-research-pack",
+      "displayName": "dsh-research-pack",
+      "description": "One-command research suite for DeepSeek Harness that installs evidence, verification, systematic-review and report plugins as one bundle layer and adds a `research_doctor` health check",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-research-pack",
+      "url": "https://github.com/PerryLink/dsh-research-pack",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-research-report",
+      "displayName": "dsh-research-report",
+      "description": "Verifiable research-report engine for DeepSeek Harness with a content-addressed evidence ledger, sealed report manifests, per-claim verdicts and optional Ed25519 signatures",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-research-report",
+      "url": "https://github.com/PerryLink/dsh-research-report",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-research-skills",
+      "displayName": "dsh-research-skills",
+      "description": "Seven research SOP skills for DeepSeek Harness covering literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response, reproducibility audit and data-management planning",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-research-skills",
+      "url": "https://github.com/PerryLink/dsh-research-skills",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-response-letter",
+      "displayName": "dsh-response-letter",
+      "description": "Parses reviewer comments into locators, checks point-by-point response coverage and exports a Markdown response letter for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-response-letter",
+      "url": "https://github.com/PerryLink/dsh-response-letter",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-retraction-watch",
+      "displayName": "dsh-retraction-watch",
+      "description": "Monitors retractions and corrections for DeepSeek Harness through Crossref records, per-DOI status tracking, append-only timelines and REP evidence snapshots",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-retraction-watch",
+      "url": "https://github.com/PerryLink/dsh-retraction-watch",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-review-inbox",
+      "displayName": "dsh-review-inbox",
+      "description": "Narrow local human-exception inbox for DeepSeek Harness auto-review fallbacks and permission-rule asks that stores no raw tool arguments",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-review-inbox",
+      "url": "https://github.com/PerryLink/dsh-review-inbox",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-review-lenses",
+      "displayName": "dsh-review-lenses",
+      "description": "Review lenses for DeepSeek Harness adding Host-side ForgeLens filters for SQL migration hazards and leaked secrets",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-review-lenses",
+      "url": "https://github.com/PerryLink/dsh-review-lenses",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-review-reply-check",
+      "displayName": "dsh-review-reply-check",
+      "description": "Checks point-by-point coverage of reviewer comments by response items for DeepSeek Harness, reporting gaps only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-review-reply-check",
+      "url": "https://github.com/PerryLink/dsh-review-reply-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-rfq-compare",
+      "displayName": "dsh-rfq-compare",
+      "description": "Ingests supplier quotes, compares them per material, flags below-cost, over-budget and expired quotes and exports a comparison CSV for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-rfq-compare",
+      "url": "https://github.com/PerryLink/dsh-rfq-compare",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-rulefile-check",
+      "displayName": "dsh-rulefile-check",
+      "description": "Self-checks rule-library files for clause-citation discipline and authority limits for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-rulefile-check",
+      "url": "https://github.com/PerryLink/dsh-rulefile-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-safety-brief-check",
+      "displayName": "dsh-safety-brief-check",
+      "description": "Checks safety technical-briefing record completeness and signature closure for DeepSeek Harness against public safety regulations, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-safety-brief-check",
+      "url": "https://github.com/PerryLink/dsh-safety-brief-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-safety-ledger-check",
+      "displayName": "dsh-safety-ledger-check",
+      "description": "Checks construction safety qualification ledgers for three-level training hours, training-record fields, special-operation certificates, validity and job matching for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-safety-ledger-check",
+      "url": "https://github.com/PerryLink/dsh-safety-ledger-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-sanctions",
+      "displayName": "dsh-sanctions",
+      "description": "Offline sanctions and restricted-list name-screening precheck for DeepSeek Harness using user-provided lists, normalized matching and false-positive review hints without issuing compliance conclusions",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-sanctions",
+      "url": "https://github.com/PerryLink/dsh-sanctions",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-scaffold",
+      "displayName": "dsh-scaffold",
+      "description": "Shared zero-runtime-dependency toolkit for DSH plugins with a provider registry, fail-closed approval and session-event gates, verify scripts, sanitization/pricing utilities and a new-plugin skeleton",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-scaffold",
+      "url": "https://github.com/PerryLink/dsh-scaffold",
+      "commercial_candidate": true
+    },
+    {
+      "name": "dsh-score",
+      "displayName": "dsh-score",
+      "description": "Multi-dimensional quality scoring for DeepSeek Harness plugins across install success, maintenance, documentation, security scans and protocol compliance",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-score",
+      "url": "https://github.com/PerryLink/dsh-score",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-session-sync",
+      "displayName": "dsh-session-sync",
+      "description": "Cross-device session sync for DeepSeek Harness using a dedicated git mirror, append-only three-way merges with keep-both/fork conflict resolution and manual or automatic push/pull tools",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-session-sync",
+      "url": "https://github.com/PerryLink/dsh-session-sync",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-settlement-docs",
+      "displayName": "dsh-settlement-docs",
+      "description": "Checks a construction final-settlement document checklist against submitted materials for missing documents, short copies and missing signatures or stamps, and exports a review worksheet CSV",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-settlement-docs",
+      "url": "https://github.com/PerryLink/dsh-settlement-docs",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-sherlock",
+      "displayName": "dsh-sherlock",
+      "description": "Temporal evidence workbench for DeepSeek Harness that freezes source snapshots, records date assertions and reports deterministic conflicts, gaps and coverage without issuing true/false verdicts",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-sherlock",
+      "url": "https://github.com/PerryLink/dsh-sherlock",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-site-log-check",
+      "displayName": "dsh-site-log-check",
+      "description": "Checks cross-day supervision-log continuity and on-site witness coverage for DeepSeek Harness based on GB/T 50319-2013 and related public standards",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-site-log-check",
+      "url": "https://github.com/PerryLink/dsh-site-log-check",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-skills-tools",
       "displayName": "dsh-skills-tools",
       "description": "Skills manager for the DeepSeek Harness settings page: import Agent Skills from Git repositories, group them by repository, toggle each skill on or off, and expand SKILL.md content; disabled skills never reach the model",
@@ -36086,6 +39447,81 @@
       "owner": "hxlog",
       "repo": "dsh-skills-tools",
       "url": "https://github.com/hxlog/dsh-skills-tools",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-soe-decision-check",
+      "displayName": "dsh-soe-decision-check",
+      "description": "Checks records of major decisions for procedure completeness across pre-study, meeting review and resolution records for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-soe-decision-check",
+      "url": "https://github.com/PerryLink/dsh-soe-decision-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-soilwater-check",
+      "displayName": "dsh-soilwater-check",
+      "description": "Checks soil and groundwater monitoring ledgers for monitoring points, analytes, limits and exceedance determinations for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-soilwater-check",
+      "url": "https://github.com/PerryLink/dsh-soilwater-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-sop-sync-check",
+      "displayName": "dsh-sop-sync-check",
+      "description": "Checks cross-document sync of operating procedures, FMEA and control plans by number and version for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-sop-sync-check",
+      "url": "https://github.com/PerryLink/dsh-sop-sync-check",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-source-cnki",
+      "displayName": "dsh-source-cnki",
+      "description": "Chinese-literature tooling for DeepSeek Harness that imports RIS, EndNote or labeled exports, formats GB/T 7714-2015 or APA 7 citations and validates metadata without scraping",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-source-cnki",
+      "url": "https://github.com/PerryLink/dsh-source-cnki",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-spc-gbt-adapter",
+      "displayName": "dsh-spc-gbt-adapter",
+      "description": "Checks control-chart constants and process-capability indices against GB/T 17989.2-2020 for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-spc-gbt-adapter",
+      "url": "https://github.com/PerryLink/dsh-spc-gbt-adapter",
       "commercial_candidate": false
     },
     {
@@ -36104,6 +39540,51 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-sr-ledger",
+      "displayName": "dsh-sr-ledger",
+      "description": "Systematic-review ledger for DeepSeek Harness with PRISMA 2020 protocol revisions, dual screening, conflict adjudication, RoB 2/ROBINS-I/GRADE assessments and export bundles",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-sr-ledger",
+      "url": "https://github.com/PerryLink/dsh-sr-ledger",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-statcheck",
+      "displayName": "dsh-statcheck",
+      "description": "Recomputes reported manuscript statistics for DeepSeek Harness, flags self-inconsistent p values and CI-versus-p discrepancies and locates them by character",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-statcheck",
+      "url": "https://github.com/PerryLink/dsh-statcheck",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-store-replenish",
+      "displayName": "dsh-store-replenish",
+      "description": "Store-SKU replenishment suggestions, per-store plans and replenishment CSV exports for DeepSeek Harness from local files",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-store-replenish",
+      "url": "https://github.com/PerryLink/dsh-store-replenish",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-synthidx",
       "displayName": "dsh-synthidx",
       "description": "DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP",
@@ -36116,6 +39597,126 @@
       "owner": "synthidx",
       "repo": "dsh-synthidx",
       "url": "https://github.com/synthidx/dsh-synthidx",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-table-ingest",
+      "displayName": "dsh-table-ingest",
+      "description": "Converts DOCX, XLSX and CSV files into table JSON with candidate tables, header detection, previews and confidence scores for DeepSeek Harness rule checkers",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-table-ingest",
+      "url": "https://github.com/PerryLink/dsh-table-ingest",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-talk",
+      "displayName": "dsh-talk",
+      "description": "Voice-first session loop for DeepSeek Harness with microphone speech-to-text, text-to-speech reply tools, event announcements and speak-to-interrupt",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-talk",
+      "url": "https://github.com/PerryLink/dsh-talk",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-tender-extract",
+      "displayName": "dsh-tender-extract",
+      "description": "Checks tender-document clause extraction verbatim against source text for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-tender-extract",
+      "url": "https://github.com/PerryLink/dsh-tender-extract",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-tender-matrix",
+      "displayName": "dsh-tender-matrix",
+      "description": "Checks bid-evaluation scoring matrices against score caps and totals for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-tender-matrix",
+      "url": "https://github.com/PerryLink/dsh-tender-matrix",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-tender-requirements",
+      "displayName": "dsh-tender-requirements",
+      "description": "Extracts key tender requirements such as schedule, bid security, submission components and copy counts for DeepSeek Harness and reports each as found or missing",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-tender-requirements",
+      "url": "https://github.com/PerryLink/dsh-tender-requirements",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-test-drive",
+      "displayName": "dsh-test-drive",
+      "description": "Runs isolated install-and-smoke test drives for DeepSeek Harness plugins, verifying bundle patch layers and boot logs and recording structured pass/fail matrices",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-test-drive",
+      "url": "https://github.com/PerryLink/dsh-test-drive",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-translate",
+      "displayName": "dsh-translate",
+      "description": "Full-page translation for the DeepSeek Harness web GUI using your own model route while preserving code, paths, commands, identifiers, numbers and product names",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-translate",
+      "url": "https://github.com/PerryLink/dsh-translate",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-travel-recon",
+      "displayName": "dsh-travel-recon",
+      "description": "Travel-order, invoice and card ingest with deduplication, three-way matching, read-only policy checks and ledger export for DeepSeek Harness",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-travel-recon",
+      "url": "https://github.com/PerryLink/dsh-travel-recon",
       "commercial_candidate": false
     },
     {
@@ -36179,6 +39780,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "dsh-warranty-calc",
+      "displayName": "dsh-warranty-calc",
+      "description": "Checks warranty periods and claims amounts against month and mileage terms and arithmetic for DeepSeek Harness, reporting discrepancies only",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-warranty-calc",
+      "url": "https://github.com/PerryLink/dsh-warranty-calc",
+      "commercial_candidate": false
+    },
+    {
       "name": "dsh-whale-girl-pet",
       "displayName": "dsh-whale-girl-pet",
       "description": "Desktop pet plugin for the DeepSeek Harness web UI that reports task token usage, session and per-turn cost pills, and hourly spend dashboards",
@@ -36221,6 +39837,21 @@
       "owner": "Vncntvx",
       "repo": "dsh-zotero",
       "url": "https://github.com/Vncntvx/dsh-zotero",
+      "commercial_candidate": false
+    },
+    {
+      "name": "dsh-zotero-bridge",
+      "displayName": "dsh-zotero-bridge",
+      "description": "Read-only Zotero bridge for DeepSeek Harness that searches and reads the local library through the Local API or a copied SQLite database and registers items as REP evidence",
+      "category": "DeepSeek Harness Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "deepseek-harness",
+      "ecosystems": [
+        "deepseek-harness"
+      ],
+      "owner": "PerryLink",
+      "repo": "dsh-zotero-bridge",
+      "url": "https://github.com/PerryLink/dsh-zotero-bridge",
       "commercial_candidate": false
     },
     {
@@ -36499,6 +40130,22 @@
       "repo": "opencode-ducksay",
       "url": "https://github.com/zhek/opencode-ducksay",
       "installation_url": "https://github.com/zhek/opencode-ducksay#readme",
+      "commercial_candidate": false
+    },
+    {
+      "name": "FewerOC",
+      "displayName": "FewerOC",
+      "description": "OpenCode V2 plugin that deterministically trims redundant old tool results (logs, superseded file reads, bulky JSON) before each request and keeps digest-verified recovery handles, with no dependencies, config, telemetry, or auxiliary model calls",
+      "category": "OpenCode Plugins",
+      "source": "awesome-ai-plugins",
+      "platform": "opencode",
+      "ecosystems": [
+        "opencode"
+      ],
+      "owner": "RUBRIC2013",
+      "repo": "FewerOC",
+      "url": "https://github.com/RUBRIC2013/FewerOC",
+      "installation_url": "https://github.com/RUBRIC2013/FewerOC#readme",
       "commercial_candidate": false
     },
     {
