@@ -1,7 +1,5 @@
 ## Listing
 
-- [ ] I have starred this repository. This is required before the pull request can merge.
-
 Project repository:
 
 Category and description:
@@ -17,9 +15,6 @@ own contribution PR. Local Guard protection is free and needs no account;
 contributed profiles stay off until users enable them.
 
 - [ ] Send me the optional HOL Guard extension contribution guide. <!-- guard-extension-guide:v1 -->
-
-When this is checked, the guide arrives as a comment on this pull request,
-usually within a few minutes. You can check it now or later.
 
 This request is independent of your listing review, scanner requirements,
 Registry trust score, and backlink. Leaving it unchecked changes none of those.
