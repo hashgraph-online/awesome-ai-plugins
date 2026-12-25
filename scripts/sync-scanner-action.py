@@ -16,15 +16,16 @@ ACTION_REPOSITORY = "hashgraph-online/ai-plugin-scanner-action"
 API_ROOT = f"https://api.github.com/repos/{ACTION_REPOSITORY}"
 USER_AGENT = "awesome-ai-plugins-action-sync"
 REQUEST_TIMEOUT_SECONDS = 30
+# Text people copy. Dependabot updates this repository's own workflows.
 PINNED_FILES = (
+    REPO_ROOT / "README.md",
     REPO_ROOT / "SCANNER_GUIDE.md",
-    REPO_ROOT / ".github/workflows/validate-contribution.yml",
-    REPO_ROOT / ".github/workflows/sweep-open-prs.yml",
     REPO_ROOT / "templates/hol-plugin-scanner.yml",
 )
+# A full commit with or without its version, or a movable tag such as v1.
 ACTION_PATTERN = re.compile(
-    r"(hashgraph-online/ai-plugin-scanner-action@)([0-9a-f]{40})"
-    r"(?:\s+#\s+(v\d+\.\d+\.\d+))?"
+    r"(hashgraph-online/ai-plugin-scanner-action@)"
+    r"(?:[0-9a-f]{40}(?:[ \t]+#[ \t]+v\d+\.\d+\.\d+)?|v\d+(?:\.\d+){0,2})(?![\w.])"
 )
 
 
