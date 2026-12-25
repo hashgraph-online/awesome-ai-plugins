@@ -1,7 +1,9 @@
 import importlib.util
+import io
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
@@ -114,10 +116,26 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         responses = [
             {"jobs": []},
             {"jobs": [{"id": 7, "run_attempt": 1, "name": "Scan PR (411, owner, plugin)", "conclusion": "success"}]},
+            {"state": "open"},
         ]
         with patch.dict(MODULE.os.environ, env, clear=True), patch.object(MODULE, "github_api", side_effect=responses), patch.object(MODULE, "publish_check") as publish, patch("time.sleep"):
             self.assertEqual(MODULE.main(), 0)
         self.assertEqual(publish.call_args.args[2], {411: ["success"]})
+
+    def test_publisher_skips_pull_request_closed_during_the_sweep(self):
+        result = {"pr_number": 411, "state": "success", "contributions": []}
+        env = {
+            "GITHUB_REPOSITORY": "example/repo",
+            "GITHUB_TOKEN": "test-token",
+            "GITHUB_RUN_ID": "1",
+            "SWEEP_RUN_URL": "https://github.com/example/repo/actions/runs/1",
+            "OPEN_PR_RESULTS": json.dumps([result]),
+        }
+        responses = [{"jobs": []}, {"state": "closed", "merged": False, "merged_at": None}]
+        with patch.dict(MODULE.os.environ, env, clear=True), patch.object(MODULE, "github_api", side_effect=responses), patch.object(MODULE, "publish_check") as publish, redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(MODULE.main(), 0)
+        publish.assert_not_called()
+        self.assertIn("Skipped PR #411", output.getvalue())
 
     def test_waits_for_scanner_job_to_appear(self):
         responses = [
@@ -325,6 +343,36 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertIn("/new/main?", body)
         self.assertTrue(body.endswith("\n" + MODULE.COMMENT_MARKER))
 
+    def test_scan_comment_surfaces_advisory_guard_opportunity(self):
+        body = MODULE.remediation_comment(
+            self.scan_result(),
+            "success",
+            "title",
+            "summary",
+            "https://github.com/example/repo/actions/runs/1",
+            reports=[self.scan_report(score=88, findings=[])],
+            guard_candidates=[{"owner": "owner", "repo": "plugin", "signals": ("write-verification", "receipts")}],
+        )
+        self.assertIn("Optional HOL Guard opportunity", body)
+        self.assertIn("`write-verification`", body)
+        self.assertIn("`receipts`", body)
+        self.assertIn("does not affect the scanner score or merge decision", body)
+
+    def test_guard_detector_reads_only_public_readme_signals(self):
+        encoded = MODULE.base64.b64encode(b"Writes use reconciliation and produce signed receipts.").decode()
+        with patch.object(MODULE, "github_api", return_value={"content": encoded}) as api:
+            candidates = MODULE.guard_candidates_for_items([{"owner": "owner", "repo": "plugin"}], "token")
+        self.assertEqual(candidates[0]["signals"], ("receipts", "reconciliation"))
+        self.assertEqual(api.call_args.args[:2], ("owner/plugin", "/readme"))
+
+    def test_guard_detector_prefers_validator_metadata(self):
+        with patch.object(MODULE, "github_api", side_effect=AssertionError("metadata should avoid another API read")):
+            candidates = MODULE.guard_candidates_for_items(
+                [{"owner": "owner", "repo": "plugin", "guard_signals": ["approval-controls"]}],
+                "token",
+            )
+        self.assertEqual(candidates[0]["signals"], ("approval-controls",))
+
     def test_merged_and_closed_comments_do_not_ask_for_a_push(self):
         merged = self.render({**self.scan_result(), "pr_state": "merged"}, "success",
                              [self.scan_report(score=88, findings=[])])
@@ -445,6 +493,39 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertNotIn(MODULE.COMMENT_MARKER, output["summary"])
         upsert.assert_called_once()
 
+    def test_oversized_scan_report_still_publishes_check_and_comment(self):
+        calls = {}
+
+        def fake_github_api(_repository, path, _token, *, method="GET", payload=None):
+            if method == "POST":
+                calls[path] = payload
+            return {"check_runs": []} if path.startswith("/commits/") else []
+
+        result = self.scan_result()
+        result.update({"head_sha": "a" * 40, "title": "Add example plugin", "author_login": "builder"})
+        run_url = "https://github.com/example/repo/actions/runs/1"
+        oversized = "📍" * 20_000
+        with patch.object(MODULE, "github_api", side_effect=fake_github_api), patch.object(
+            MODULE, "scan_report_comment", return_value=oversized
+        ):
+            MODULE.publish_check(
+                "example/repo", result, {411: ["failure"]}, run_url, "token", reports={411: [self.scan_report()]}
+            )
+
+        check = calls["/check-runs"]
+        self.assertEqual(check["conclusion"], "failure")
+        self.assertEqual(check["output"]["title"], "Scan score 63 / 100 (needs 75)")
+        summary = check["output"]["summary"]
+        comment = calls["/issues/411/comments"]["body"]
+        for body in (summary, comment):
+            self.assertLessEqual(len(body.encode("utf-8")), MODULE.GITHUB_MARKDOWN_LIMIT)
+            self.assertIn("scan score 63 / 100 (needs 75)", body.lower())
+            self.assertIn(run_url, body)
+            self.assertIn("scan-findings-pr-411-", body)
+        self.assertNotIn(MODULE.COMMENT_MARKER, summary)
+        self.assertIn("@builder", comment)
+        self.assertTrue(comment.endswith(MODULE.COMMENT_MARKER))
+
     def test_open_listing_comment_hands_owner_next_steps_to_agents(self):
         body = self.render(self.scan_result(), "success", [self.scan_report(score=88, findings=[])])
 
@@ -516,12 +597,39 @@ class PublishOpenPrChecksTests(unittest.TestCase):
 
     def test_contributor_docs_carry_the_same_handoff(self):
         root = Path(__file__).resolve().parents[1]
-        for name in ("AGENTS.md", "CONTRIBUTING.md"):
+        for name in ("AGENTS.md", "CONTRIBUTING.md", ".agents/skills/list-my-plugin/SKILL.md"):
             with self.subTest(name=name):
                 text = (root / name).read_text(encoding="utf-8")
                 self.assertIn(MODULE.HANDOFF_HEADING, text)
                 self.assertIn(MODULE.HANDOFF_PAID_NOTE, text)
                 self.assertIn("utm_campaign=agent_handoff", text)
+
+class PullRequestStillOpenTests(unittest.TestCase):
+    def check(self, pull: object) -> tuple[bool, dict[str, object]]:
+        result: dict[str, object] = {"pr_number": 7, "state": "scan"}
+        side_effect = pull if isinstance(pull, Exception) else None
+        with patch.object(MODULE, "github_api", return_value=pull, side_effect=side_effect):
+            return MODULE.pull_request_still_open("hashgraph-online/awesome-ai-plugins", result, "token"), result
+
+    def test_open_pull_request_is_published_unchanged(self) -> None:
+        self.assertEqual(self.check({"state": "open"}), (True, {"pr_number": 7, "state": "scan"}))
+
+    def test_pull_request_merged_since_discovery_is_published_as_merged(self) -> None:
+        published, result = self.check({"state": "closed", "merged": True, "merged_at": "2026-11-04T17:55:42Z"})
+        self.assertTrue(published)
+        self.assertEqual(result["pr_state"], "merged")
+
+    def test_pull_request_closed_since_discovery_is_skipped(self) -> None:
+        with redirect_stdout(io.StringIO()):
+            published, result = self.check({"state": "closed", "merged": False, "merged_at": None})
+        self.assertFalse(published)
+        self.assertNotIn("pr_state", result)
+
+    def test_failed_lookup_keeps_publishing_and_says_so(self) -> None:
+        with redirect_stderr(io.StringIO()) as errors:
+            self.assertTrue(self.check(RuntimeError("GitHub API GET failed"))[0])
+        self.assertIn("Could not re-check PR #7", errors.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()
