@@ -1033,6 +1033,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Portable Agent Layer](https://github.com/kovrichard/portable-agent-layer) - Cross-agent extension collection providing shared memory, skills, hooks and rules for Claude Code, opencode, Cursor, Copilot, Codex and Antigravity CLI.
 - [PR Storyteller](./plugins/mturac/pr-storyteller) - PR title + body + test plan from commits and diff vs base branch.
 - [Praxis](https://github.com/ouonet/praxis) - Intent-driven workflow skills for coding agents: describe what done looks like, not the steps. Triage-first design keeps token costs low across design, TDD, debug, review, and release.
+- [prd-maker](https://github.com/jcmaker/prd-maker) - Claude Code and Codex plugin that interviews you about a product idea and writes a linted PRD.md for AI coding agents, plus a skill that renders it as HTML.
 - [Professor](https://github.com/rezzminator/professor) - LLM-harness fleet framework for Claude Code, Codex, and OpenCode with a Go fleet CLI/TUI, cross-chat messaging, and a discipline layer of agents, commands, and hooks compiled across all three runtimes.
 - [Project Autopilot](https://github.com/AlexMi64/codex-project-autopilot) - Turn an idea into a structured project workflow with planning, execution, verification, and handoff.
 - [Promptiff](https://github.com/BrantonLiu/promptiff) - Compares AI responses against original user prompts to surface possible omissions and unsourced additions; local CLI and Skill with a comparison canvas.
