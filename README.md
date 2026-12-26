@@ -471,6 +471,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [YouTube Transcript Skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Agent Skill for Claude Code, Cursor, Codex and OpenClaw that fetches YouTube transcripts and browses search results, channels and playlists.
 - [Zebracat](https://github.com/zebracatai/skills) - Ten Agent Skills and a hosted MCP server for Claude Code, Codex, Cursor and Gemini CLI that turn ideas, scripts, links or product pages into finished AI videos with voiceover and captions, quoting the exact price before anything is generated.
 - [Zitieku Print](https://github.com/bryancat/zitieku-print) - Open-source Agent Skill (`SKILL.md`, `agents/openai.yaml`, Python 3 stdlib) and companion zero-auth remote MCP server (`https://www.zitieku.com/mcp`) for generating printable 300 dpi A4 PDF Chinese and English handwriting practice worksheets across 24 templates.
+- [neougc/agent-skills](https://github.com/neougc/agent-skills) - Open-source MIT Agent Skills (`clone-video-ad`, `price-check`, `ad-formula-finder`) and remote MCP (`https://neougc.com/mcp`) for multi-model AI UGC video ad production.
 
 <details>
 <summary>Related Pixi’VN Agent Skills</summary>
