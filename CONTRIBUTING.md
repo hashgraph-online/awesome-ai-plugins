@@ -218,10 +218,11 @@ trust-score benefit. Missing scanner CI does not replace or waive the required
 centralized scan.
 Reruns update the existing bot comment and check in place.
 
-Every author of a pull request opened at or after 17:30 UTC on December 26,
-2026 must star [HOL Guard](https://github.com/hashgraph-online/hol-guard)
-before their pull request can merge. Pull requests opened before that rollout
-boundary retain a legacy exemption. The trusted
+Every author of a pull request opened at or after the default-branch rollout
+commit recorded by `.github/hol-guard-star-gate-activation` must star
+[HOL Guard](https://github.com/hashgraph-online/hol-guard) before their pull
+request can merge. Pull requests opened before that rollout commit retain a
+legacy exemption. The trusted
 `.github/workflows/require-repo-star.yml` workflow publishes the `Repository
 Star Requirement` status on the pull request head; the status name is retained
 for ruleset compatibility. The workflow reads only pull request metadata and
