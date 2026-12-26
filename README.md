@@ -1048,6 +1048,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Redfox Agent Plugins](https://github.com/redfox-data/redfox-agent-plugins) - Ten cross-platform agent skills (video download, transcripts, image gen, trend search) installable on Claude Code, Codex, Cursor, and Gemini CLI from a single repo.
 - [reevesagents](https://github.com/mertkayacs/reevesagents-skill) - Skill and MCP server that let one coding agent start, prompt, read and stop other AI coding CLIs (Claude Code, Codex, Kimi, Qwen, OpenCode), each in its own tmux window, packaged for Claude Code, Codex, Kimi Code and Gemini CLI.
 - [Registry Broker](https://github.com/hashgraph-online/registry-broker-codex-plugin) - Delegate tasks to specialist AI agents via the HOL Registry, plan, find, summon, and recover sessions.
+- [Rehearse](https://github.com/dennisgbay22-rgb/rehearse-plugin) - Plugin for Claude Code that holds back every change the AI makes to files, databases, web APIs and email until you have read it in one list and approved it; free for personal use, with paid plans for companies.
 - [Rel.AI MCP](https://github.com/Kyne0328/rel-ai-mcp) - Brings Codex-style coding workflows to ChatGPT Web, connecting it to local development workspaces through MCP while using ChatGPT Web quota instead of Codex quota.
 - [Relay](https://github.com/myk-d/relay) - Open-source workflow for coding agents that plans a feature once, then runs one task per session in its own worktree behind a test gate, each ending in a reviewable PR, for Claude Code, Codex, Gemini CLI, Cursor, Copilot and Antigravity.
 - [Releases Index](https://github.com/buildinternet/releases) - Open release-notes registry with MCP and CLI so agents can search and fetch product changelogs.
@@ -2141,6 +2142,7 @@ before submitting.
 - [Keenable](https://github.com/keenableai/keenable-grok-plugin) - Adds keyless web search and clean-Markdown page fetch to Grok Build through Keenable's hosted MCP server, with skills for everyday web research and multi-source cited deep research.
 - [PinchTab](https://github.com/pinchtab/pinchtab) - Token-efficient browser control for Grok Build: a small Go binary drives Chrome over an HTTP API, exposed as a CLI skill plus MCP tools for navigate, snapshot, click, fill, and headed profiles.
 - [ppl](https://github.com/ppl-crm/ppl-grok-plugin) - Connects Grok to ppl, a personal CRM for humans with AI agents, through its hosted MCP server at https://withppl.com/mcp (OAuth) for contacts, notes, reminders and relationship memory; free beta at https://withppl.com/register.
+- [Rehearse](https://github.com/dennisgbay22-rgb/rehearse-for-grok) - Lets Grok Build finish the whole job while every change to files, databases, web APIs and email waits in one list for your approval; free for personal use, with paid plans for companies.
 - [Skycloak MCP](https://github.com/sky-cloak/skycloak-mcp) - Manage Skycloak managed Keycloak clusters, realms, applications, SSO, and users from Grok via https://mcp.skycloak.io.
 
 ### Kimi Plugins
