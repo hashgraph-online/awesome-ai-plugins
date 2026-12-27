@@ -455,6 +455,11 @@ def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -
     for path, surface in KNOWN_MANIFESTS.items():
         if path in paths:
             surfaces.add(surface)
+    if ".claude-plugin/marketplace.json" in paths and any(
+        re.fullmatch(r"plugins/[^/]+/\.claude-plugin/plugin\.json", path)
+        for path in paths
+    ):
+        surfaces.add("claude-code")
     if any(
         path.endswith("/SKILL.md")
         and not path.startswith(("docs/", "examples/"))
