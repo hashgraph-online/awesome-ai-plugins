@@ -119,7 +119,7 @@ Scanner CI is the fastest path through catalog review: every push gets a score, 
 
 **One-step install:** when the catalog scan comments on your listing PR, it includes an **Add scanner workflow** link. The link opens GitHub's new-file editor in your repository with [`templates/hol-plugin-scanner.yml`](templates/hol-plugin-scanner.yml) pre-filled at `.github/workflows/hol-plugin-scanner.yml`. Review the file and commit it; nothing is written until you do. Without write access, GitHub offers to propose the file from a fork.
 
-To add it by hand, copy the template (kept pinned to the current scanner release) or this equivalent:
+To add it by hand, copy the template or this equivalent. Both pin a published scanner release by commit SHA.
 
 ```yaml
 name: Plugin Security Scan
@@ -133,7 +133,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-      - uses: hashgraph-online/ai-plugin-scanner-action@c96833de5070fab4e564010b5ab6e3c3d7e07a3e # v1.2.806
+      - uses: hashgraph-online/ai-plugin-scanner-action@03e3ce845dda231f2da28b0ce7e46ef660956d22 # v1.2.831
         with:
           plugin_dir: "."
           min_score: 75
