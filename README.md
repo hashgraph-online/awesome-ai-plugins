@@ -261,6 +261,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [File Access](https://github.com/thepodemail-lgtm/openclaw-hardened-file-access) - Hardened OpenClaw skill that lets an agent read, list, and copy files only inside allowlisted folders, with size caps, a credential ban, and a full audit log.
 - [Find Hiring Manager](https://github.com/johnisanerd/claude-skill-find-hiring-manager) - Agent skill for Claude Code, Cursor and other skills-compatible agents that takes one job posting and finds the hiring manager, recruiter and likely referral contacts, with evidence for each person and outreach drafts.
 - [Find Similar Jobs](https://github.com/johnisanerd/claude-skill-find-similar-jobs) - Agent skill for Claude Code, Cursor and other skills-compatible agents that takes one job posting you like and finds about ten similar jobs that are still open, checking each against the employer's own careers board.
+- [Firmable MCP GTM Skills](https://github.com/Firmable/firmable-mcp-gtm-skills) - 22 GTM Agent Skills for Claude Code and other MCP clients, built on the Firmable MCP: account briefs, lookalikes, CRM checks and market sizing.
 - [FMXER](https://github.com/andrea-magni/FMXER) - Agent skill teaching AI coding agents the FMXER declarative UI framework for Delphi FireMonkey: screens composed in code with named routes, a scaffold, layouts and Skia elements.
 - [formosa-humanizer](https://github.com/nagameTW/formosa-humanizer) - Agent skill that rewrites AI-generated Traditional Chinese prose, removing AI phrasing and mainland China terms across 49 patterns.
 - [fstack](https://github.com/Scino/fstack) - Cross-harness agent skill collection with 59 user-facing skills spanning founder operations and engineering, installable into Cursor, Claude Code, Codex, OpenCode, and more.
@@ -483,7 +484,6 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [YouTube Transcript Skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Agent Skill for Claude Code, Cursor, Codex and OpenClaw that fetches YouTube transcripts and browses search results, channels and playlists.
 - [Zebracat](https://github.com/zebracatai/skills) - Ten Agent Skills and a hosted MCP server for Claude Code, Codex, Cursor and Gemini CLI that turn ideas, scripts, links or product pages into finished AI videos with voiceover and captions, quoting the exact price before anything is generated.
 - [Zitieku Print](https://github.com/bryancat/zitieku-print) - Open-source Agent Skill (`SKILL.md`, `agents/openai.yaml`, Python 3 stdlib) and companion zero-auth remote MCP server (`https://www.zitieku.com/mcp`) for generating printable 300 dpi A4 PDF Chinese and English handwriting practice worksheets across 24 templates.
-- [Firmable MCP GTM Skills](https://github.com/Firmable/firmable-mcp-gtm-skills) - 22 GTM Agent Skills for Claude Code and other MCP clients, built on the Firmable MCP: account briefs, lookalikes, CRM checks and market sizing.
 
 <details>
 <summary>Related Pixi’VN Agent Skills</summary>
