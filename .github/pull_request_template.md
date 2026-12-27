@@ -1,6 +1,6 @@
 ## Listing
 
-- [ ] I have starred this repository. This is required before the pull request can merge.
+- [ ] I have starred [HOL Guard](https://github.com/hashgraph-online/hol-guard). New pull requests require a visible HOL Guard star before merge.
 
 Project repository:
 
