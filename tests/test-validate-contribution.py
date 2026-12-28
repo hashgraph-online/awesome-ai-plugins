@@ -176,6 +176,38 @@ class ValidateContributionTests(unittest.TestCase):
                 with self.assertRaisesRegex(MODULE.ValidationError, "recognized AI extension surface"):
                     MODULE.validate_ecosystem_entry(contribution(), "main")
 
+    def test_ecosystem_validation_accepts_documented_pi_roam_plugin_install(self) -> None:
+        tree = {"tree": [{"path": "README.md"}]}
+        for readme in (
+            "```sh\npi-roam plugin install git:github.com/example/example-plugin\n```",
+            "Run `pi-roam plugin install npm:example-plugin` to install.",
+            "$ pi-roam plugin install git:github.com/example/example-plugin@v1.2",
+            "pi-roam plugin install git:github.com/example/example-plugin --yes",
+        ):
+            with self.subTest(readme=readme), patch.object(
+                MODULE, "github_json", return_value=tree
+            ), patch.object(MODULE, "content_file", return_value=readme):
+                evidence = MODULE.validate_ecosystem_entry(contribution(), "main")
+                self.assertEqual(evidence.surfaces, ("documented-install",))
+
+    def test_ecosystem_validation_rejects_non_install_pi_roam_examples(self) -> None:
+        tree = {"tree": [{"path": "README.md"}]}
+        for readme in (
+            "A Pi Roam plugin for developers.",
+            "pi-roam plugin remove git:github.com/example/example-plugin",
+            "pi-roam plugin install",
+            "pi-roam plugin install git:example-plugin",
+            "pi-roam plugin install git:github.com/example",
+            "other-pi-roam plugin install git:github.com/example/example-plugin",
+            "echo pi-roam plugin install git:github.com/example/example-plugin",
+            "pi-roam plugin install\ngit:github.com/example/example-plugin",
+        ):
+            with self.subTest(readme=readme), patch.object(
+                MODULE, "github_json", return_value=tree
+            ), patch.object(MODULE, "content_file", return_value=readme):
+                with self.assertRaisesRegex(MODULE.ValidationError, "recognized AI extension surface"):
+                    MODULE.validate_ecosystem_entry(contribution(), "main")
+
     def test_large_recursive_tree_keeps_nested_skill_discovery(self) -> None:
         tree = (
             b'{"tree":[{"path":"plugins/example/skills/review/SKILL.md"}],"extra":"'

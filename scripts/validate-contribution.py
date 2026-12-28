@@ -416,7 +416,11 @@ INSTALL_EVIDENCE_RE = re.compile(
     r"(?m:^[ \t]*(?:\$[ \t]+)?|`)hermes[ \t]+plugins[ \t]+enable[ \t]+"
     r"[a-z0-9][a-z0-9_-]*(?=`|[ \t]*\r?(?:\n|$))|"
     r"(?m:^[ \t]*(?:\$[ \t]+)?|`)omp[ \t]+plugin[ \t]+install[ \t]+"
-    r"[a-z0-9][a-z0-9._-]*@[a-z0-9][a-z0-9._-]*(?=`|[ \t]*\r?(?:\n|$)))"
+    r"[a-z0-9][a-z0-9._-]*@[a-z0-9][a-z0-9._-]*(?=`|[ \t]*\r?(?:\n|$))|"
+    r"(?m:^[ \t]*(?:\$[ \t]+)?|`)pi-roam[ \t]+plugin[ \t]+install[ \t]+"
+    r"(?:npm:[a-z0-9][a-z0-9._/@^-]*|"
+    r"git:github\.com/[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._-]*(?:@[A-Za-z0-9._/-]+)?)"
+    r"(?:[ \t]+--yes)?(?=`|[ \t]*\r?(?:\n|$)))"
 )
 GUARD_SIGNAL_PATTERNS = (
     ("system-of-record", re.compile(r"\bsystem of record\b", re.I)),
