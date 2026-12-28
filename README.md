@@ -799,6 +799,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [forgecat-agent-profiles](https://github.com/nota-america/forgecat-agent-profiles) - Catalog of 191 cross-platform agent profiles installable via the ForgeCat CLI into Claude Code, Cursor, Codex, OpenClaw, and Hermes Agent.
 - [FoxSwarm](https://github.com/YanisYK/foxswarm) - Google Antigravity plugin that reframes prompts, orchestrates 2 to 50+ parallel specialists with a 0-token preflight and 3-judge Jury, and provides a live 4-tab Sidecar and MCP App monitor.
 - [Frappe Agent](https://github.com/Dkm0315/frappe-agent) - Frappe and ERPNext coding, customization, bench, and review intelligence for Codex.
+- [frugal](https://github.com/ThomasLangbroek/frugal) - Claude Code plugin that routes sub-tasks to the cheapest capable model tier, escalating only on verified failure.
 - [ga4-gsc-clarity-mcp-server](https://github.com/rakoo04/ga4-gsc-clarity-mcp-server) - Read-only MCP server for Google Analytics 4, Google Search Console, and Microsoft Clarity with named OAuth/token connections reusable across any project.
 - [Game Development Studio](https://github.com/theisegoria/game-development-studio) - CLI, skills, and MCP server for game asset production, vendoring, visual debugging, and performance analysis.
 - [Gangsta Agents](https://github.com/kucherenko/gangsta) - Agent skills providing a spec-driven development pipeline with reconnaissance, adversarial debate, TDD execution, and verification phases for Claude Code, Codex, Cursor, OpenCode, and Gemini CLI.
