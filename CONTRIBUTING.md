@@ -152,9 +152,9 @@ these optional steps. Do not claim, sign up, or buy anything on their behalf.
    the owner-verified badge and opens the plugin dashboard.
 2. **From the dashboard:** add the verified badge to the README (HOL opens the
    pull request, the owner merges it) and publish a short story about the plugin.
-3. **Optional, paid:** [HOL Blue or HOL Gold](https://hol.org/checkmark?utm_source=github&utm_medium=docs&utm_campaign=agent_handoff&utm_content=contributing)
-   adds a checkmark beside the listing name and full owner insights.
-   Paid plans and sponsored placements do not change trust score or ranking.
+3. **Optional, free:** [download HOL Guard](https://hol.org/guard/download?utm_source=github&utm_medium=docs&utm_campaign=agent_handoff&utm_content=contributing).
+   It asks the owner before a coding agent runs a risky command and can cut token use.
+   Installing Guard does not change trust score or ranking.
 
 The contribution-gate comment on the pull request repeats these steps with the
 exact claim link.
@@ -218,16 +218,21 @@ trust-score benefit. Missing scanner CI does not replace or waive the required
 centralized scan.
 Reruns update the existing bot comment and check in place.
 
-Every pull request author must star this repository before their pull request
-can merge. The trusted `.github/workflows/require-repo-star.yml` workflow
-publishes the `Repository Star Requirement` status on the pull request head. It
-reads only pull request metadata and GitHub star state; it does not execute
-fork code. The status runs on pull request activity, when a repository star is
-created, every 15 minutes, and through manual workflow dispatch. If the status
-fails, star the repository and wait for the automatic refresh. Removing the
-star returns the status to failure during the next reconciliation. Pull requests
-authored by GitHub automation accounts are exempt because those accounts cannot
-star repositories.
+Every author of a pull request opened at or after the default-branch rollout
+commit recorded by `.github/hol-guard-star-gate-activation` must star
+[HOL Guard](https://github.com/hashgraph-online/hol-guard) before their pull
+request can merge. Pull requests opened before that rollout commit retain a
+legacy exemption. The trusted
+`.github/workflows/require-repo-star.yml` workflow publishes the `Repository
+Star Requirement` status on the pull request head; the status name is retained
+for ruleset compatibility. The workflow reads only pull request metadata and
+public HOL Guard star state. It does not execute fork code. Because GitHub does
+not send this repository an event when HOL Guard is starred, the status
+refreshes on pull request activity, every 15 minutes, and through manual
+workflow dispatch. If the status fails, star HOL Guard and wait for the
+automatic refresh. Removing the star returns the status to failure during the
+next reconciliation. Pull requests authored by GitHub automation accounts are
+exempt because those accounts cannot star repositories.
 
 The scheduled `.github/workflows/audit-catalog.yml` workflow rechecks every
 Community Plugins listing, including entries added before ecosystem-surface
