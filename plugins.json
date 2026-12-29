@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-29",
-  "total": 2751,
+  "total": 2754,
   "platforms": [
     "codex",
     "grok",
@@ -10232,6 +10232,21 @@
       ]
     },
     {
+      "name": "AskPull",
+      "url": "https://github.com/askpull/askpull-plugin",
+      "owner": "askpull",
+      "repo": "askpull-plugin",
+      "description": "Four Agent Skills and a hosted OAuth MCP server for Claude Code, Codex and Cursor that ask Doubao, DeepSeek, Yuanbao, Qwen, ChatGPT, Gemini, Perplexity and other AI platforms, then return their answers with cited sources, search queries and brand mention rates; paid per answer, with the price quoted first",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/askpull/askpull-plugin#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "AtAt Skills",
       "url": "https://github.com/xinyao27/atat-skill",
       "owner": "xinyao27",
@@ -14320,10 +14335,10 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
-      "install_url": "https://raw.githubusercontent.com/ayoubben18/ab-method/HEAD/.codex-plugin/plugin.json",
-      "platform": "codex",
+      "install_url": "https://raw.githubusercontent.com/ayoubben18/ab-method/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
       "ecosystems": [
-        "codex"
+        "claude-code"
       ]
     },
     {
@@ -15820,6 +15835,17 @@
       ]
     },
     {
+      "name": "BurnClamp",
+      "url": "https://github.com/NGrey9/burnclamp",
+      "owner": "NGrey9",
+      "repo": "burnclamp",
+      "description": "Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redactor, and SHA-256 SQLite WAL ledger",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/NGrey9/burnclamp#readme",
+      "commercial_candidate": false
+    },
+    {
       "name": "bury-bench",
       "url": "https://github.com/Onur45500/bury-bench",
       "owner": "Onur45500",
@@ -15941,6 +15967,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/skymanbp/cc-tree/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "cc10x",
+      "url": "https://github.com/romiluz13/cc10x",
+      "owner": "romiluz13",
+      "repo": "cc10x",
+      "description": "Claude Code plugin that routes a request to a build, debug, review, plan or QA workflow run by specialist subagents, and writes each run's intent, evidence and verdicts to files so it can resume after compaction",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/romiluz13/cc10x/HEAD/plugins/cc10x/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
