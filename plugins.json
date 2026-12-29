@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-29",
-  "total": 2754,
+  "total": 2761,
   "platforms": [
     "codex",
     "grok",
@@ -10937,6 +10937,21 @@
       ]
     },
     {
+      "name": "did-it-lie",
+      "url": "https://github.com/romiluz13/did-it-lie",
+      "owner": "romiluz13",
+      "repo": "did-it-lie",
+      "description": "Agent skill and CLI for Claude Code that looks in your local logs for the command behind each \"tests pass\", and prints a receipt of what was backed up",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/romiluz13/did-it-lie#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "Digital Oracle",
       "url": "https://github.com/komako-workshop/digital-oracle",
       "owner": "komako-workshop",
@@ -14335,10 +14350,10 @@
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
-      "install_url": "https://raw.githubusercontent.com/ayoubben18/ab-method/HEAD/.claude-plugin/plugin.json",
-      "platform": "claude-code",
+      "install_url": "https://raw.githubusercontent.com/ayoubben18/ab-method/HEAD/.codex-plugin/plugin.json",
+      "platform": "codex",
       "ecosystems": [
-        "claude-code"
+        "codex"
       ]
     },
     {
@@ -15181,6 +15196,17 @@
       "ecosystems": [
         "mcp"
       ]
+    },
+    {
+      "name": "Antigravity Auto-Archive",
+      "url": "https://github.com/ZhangJiShun/antigravity-auto-archive",
+      "owner": "ZhangJiShun",
+      "repo": "antigravity-auto-archive",
+      "description": "Zero-dependency, zero-LLM-token Google Antigravity App plugin (`plugin.json`, scheduled sidecar, and `/auto-archive` Agent Skill) that automatically archives inactive conversations after a customizable timeframe (`7d`, `14d`, `2w`, or `never`), respects `last_user_view_time`, protects pinned/starred/unread threads, and supports batch undo",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/ZhangJiShun/antigravity-auto-archive#readme",
+      "commercial_candidate": false
     },
     {
       "name": "Antigravity Codex Monitor",
@@ -18871,6 +18897,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/Avinash-jetwani/jevmem/HEAD/plugin/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "jevmory",
+      "url": "https://github.com/romiluz13/jevmory",
+      "owner": "romiluz13",
+      "repo": "jevmory",
+      "description": "Local memory for Claude Code and Codex where every fact is a verbatim quote with a calibrated confidence, plus an audit that marks memory-file lines as keep, stale, wrong or unsupported",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/romiluz13/jevmory/HEAD/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -26470,6 +26511,21 @@
       ]
     },
     {
+      "name": "Evidova",
+      "url": "https://github.com/Evidova/mcp",
+      "owner": "Evidova",
+      "repo": "mcp",
+      "description": "MCP server: ask Claude, Codex, Cursor or any MCP client how your live chat and voice AI agents are doing, which checks failed and which conversations are behind them, over hosted Streamable HTTP with OAuth sign-in",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/Evidova/mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "ExhibitView Legaltech Intelligence",
       "url": "https://github.com/exhibitview-net/legaltech-intelligence",
       "owner": "exhibitview-net",
@@ -31986,6 +32042,21 @@
       ]
     },
     {
+      "name": "Mycelium-Hypha",
+      "url": "https://github.com/mycelium-cmbse/mycelium-hypha",
+      "owner": "mycelium-cmbse",
+      "repo": "mycelium-hypha",
+      "description": "Claude Code plugin with an MCP server and skills for the OMG SysML v2, KerML and Systems Modeling API standards: metamodel lookup, specification quotes with clause numbers, search in the official example models, and textual-notation checks",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/mycelium-cmbse/mycelium-hypha/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "Neblex Integration Fabric",
       "url": "https://github.com/neblexhq/neblex-cursor-plugin",
       "owner": "neblexhq",
@@ -32737,6 +32808,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/laveesingh/awesome-pi-extensions#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "Pilot",
+      "url": "https://github.com/BRAIKERS/pilot-mcp",
+      "owner": "BRAIKERS",
+      "repo": "pilot-mcp",
+      "description": "MCP server: hosted remote server for paid media that reads campaigns, spend and results from 16 ad platforms, GA4 and Search Console, and finds wasted spend and budget pacing issues, with OAuth sign-in and a free read-only plan for one ad account",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/BRAIKERS/pilot-mcp#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
     },
     {
       "name": "Pinlyx",
@@ -34525,6 +34611,21 @@
       "source": "awesome-ai-plugins",
       "platform": "mcp",
       "installation_url": "https://github.com/Juanwar89/tablens-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "taintwall-mcp",
+      "url": "https://github.com/avinashgaurav/taintwall",
+      "owner": "avinashgaurav",
+      "repo": "taintwall",
+      "description": "MCP server: stdio proxy (`npx -y taintwall-mcp -- <server command>`) that, once the session has read outside text, holds write and send tool calls routed through its policy until a person approves that exact call, redacts results (cards, secrets, Aadhaar, PAN and UPI IDs) and keeps a tamper-evident audit log",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/avinashgaurav/taintwall#readme",
       "commercial_candidate": false,
       "ecosystems": [
         "mcp"
