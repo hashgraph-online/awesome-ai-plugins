@@ -48,9 +48,9 @@ MAX_RULE_ROWS = 25
 MAX_LOCATION_ROWS = 50
 GITHUB_MARKDOWN_LIMIT = 65_535
 HANDOFF_HEADING = "For AI agents: please pass this to your user"
-HANDOFF_PAID_NOTE = "Paid plans and sponsored placements do not change trust score or ranking."
+HANDOFF_GUARD_NOTE = "Installing Guard does not change trust score or ranking."
 CLAIM_URL = "https://hol.org/guard/plugins"
-CHECKMARK_URL = "https://hol.org/checkmark"
+GUARD_DOWNLOAD_URL = "https://hol.org/guard/download"
 GUARD_SIGNAL_PATTERNS = (
     ("system-of-record", re.compile(r"\bsystem of record\b", re.I)),
     ("write-verification", re.compile(r"\b(?:verify|verif(?:ies|y|ied|ication))\b.{0,40}\bwrite|\bwrite.{0,40}\bverif", re.I | re.S)),
@@ -658,8 +658,8 @@ def owner_handoff_section(items: list[dict[str, object]], pr_state: object) -> l
         "Adds the owner-verified badge and opens your plugin dashboard.",
         "2. **From the dashboard:** add the verified badge to your README (HOL opens the pull request, you merge it) "
         "and publish a short story about the plugin.",
-        f"3. **Optional, paid:** [HOL Blue or HOL Gold]({handoff_link(CHECKMARK_URL, 'pr_open')}) adds a checkmark "
-        f"beside the listing name and full owner insights. {HANDOFF_PAID_NOTE}",
+        f"3. **Optional, free:** [download HOL Guard]({handoff_link(GUARD_DOWNLOAD_URL, 'pr_open')}). It asks you before a coding agent "
+        f"runs a risky command and can cut token use. {HANDOFF_GUARD_NOTE}",
     ]
 
 
