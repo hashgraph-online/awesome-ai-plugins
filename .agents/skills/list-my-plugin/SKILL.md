@@ -43,7 +43,11 @@ Under `## Community Plugins` in `README.md`:
 | Everything else: MCP servers, connectors, data and service tools | `### Tools & Integrations` |
 
 `CONTRIBUTING.md` has the extra rules for native skills, MCP servers and each
-client's submissions. Read the matching part before writing the line.
+client's submissions (including Claude Code `.claude-plugin/plugin.json` and
+`.claude-plugin/marketplace.json` repositories, which go under
+`### Development & Workflow` or `### Tools & Integrations` and must match
+marketplace plugin names when listing multiple plugins from one repository).
+Read the matching part before writing the line.
 
 ## 4. Place it alphabetically and check
 
@@ -84,6 +88,6 @@ in the claim link.
 2. **From the dashboard:** add the verified badge to the README (HOL opens the
    pull request, the owner merges it) and publish a short story about the
    plugin.
-3. **Optional, paid:** [HOL Blue or HOL Gold](https://hol.org/checkmark?utm_source=github&utm_medium=skill&utm_campaign=agent_handoff&utm_content=skill)
-   adds a checkmark beside the listing name and full owner insights.
-   Paid plans and sponsored placements do not change trust score or ranking.
+3. **Optional, free:** [download HOL Guard](https://hol.org/guard/download?utm_source=github&utm_medium=skill&utm_campaign=agent_handoff&utm_content=skill).
+   It asks the owner before a coding agent runs a risky command and can cut token use.
+   Installing Guard does not change trust score or ranking.
