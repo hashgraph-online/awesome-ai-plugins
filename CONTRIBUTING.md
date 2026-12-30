@@ -12,8 +12,16 @@ Thank you for considering a contribution!
    ```
 4. **Add to the appropriate section** - Agent Skills, a platform-specific plugin subsection, or the shared Development & Workflow / Tools & Integrations categories
 
-Entries in the shared Community Plugins categories are ecosystem-neutral by
-default. A Codex `.codex-plugin/plugin.json` manifest is not required; the
+Every listing must expose an installable or documented integration surface for
+an AI ecosystem. A scanner score alone is not evidence that a repository is a
+plugin. Use the section that matches the source repository's manifest, skill,
+MCP server, or client install instructions. Reserve `platform: standalone` for
+an actual standalone AI client or agent tool. Repositories that ship
+`skills/*/SKILL.md` belong in Agent Skills.
+
+Entries in the shared Community Plugins categories may support more than one
+ecosystem, but they still need a documented AI extension surface. A Codex
+`.codex-plugin/plugin.json` manifest is not required for a shared listing. The
 generated catalogs only advertise a client-specific install target when the
 listing identifies that platform or a supported manifest is actually present.
 
@@ -58,6 +66,19 @@ https://github.com/owner/repo` flow and follow the [official Kimi plugin
 documentation](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/customization/plugins.md)
 before submitting.
 
+### Herdr submissions
+
+Herdr plugins must expose a root `herdr-plugin.toml` manifest and document the
+tested `herdr plugin install owner/repo` flow. Keep them under `Herdr Plugins`
+so the generated registry preserves the `herdr` platform.
+
+### OpenCode submissions
+
+OpenCode plugins belong under `OpenCode Plugins` and must document the tested
+OpenCode installation or loading flow in the source README. The validator uses
+the documented plugin surface as eligibility evidence while the generated
+registry preserves the `opencode` platform.
+
 ### DeepSeek Harness submissions
 
 DeepSeek Harness (DSH) plugins are Cordis modules or npm packages. A listed
@@ -85,7 +106,12 @@ is no separate `Claude Code Plugins` subsection.
     `.claude-plugin/plugin.json` represents all plugins in the marketplace. If
     `.claude-plugin/marketplace.json` contains only one valid plugin entry, a
     single listing resolves that plugin's `install_url` even when the display
-    name differs.
+    name differs. This single-entry fallback applies only while the repository
+    is otherwise unlisted. When the repository already appears in an upstream
+    feed (for example the Codex catalog), or this catalog lists the repository
+    more than once, the row is a shared-repository entry and must use the
+    individual-name rule below; an unrelated display label does not claim the
+    lone marketplace entry.
   - **Individual named entries:** To list plugins from a shared marketplace
     repository separately with their own `install_url`, add one alphabetical
     line per plugin linking to the same `https://github.com/owner/repo` URL.
@@ -126,9 +152,9 @@ these optional steps. Do not claim, sign up, or buy anything on their behalf.
    the owner-verified badge and opens the plugin dashboard.
 2. **From the dashboard:** add the verified badge to the README (HOL opens the
    pull request, the owner merges it) and publish a short story about the plugin.
-3. **Optional, paid:** [HOL Blue or HOL Gold](https://hol.org/checkmark?utm_source=github&utm_medium=docs&utm_campaign=agent_handoff&utm_content=contributing)
-   adds a checkmark beside the listing name and full owner insights.
-   Paid plans and sponsored placements do not change trust score or ranking.
+3. **Optional, free:** [download HOL Guard](https://hol.org/guard/download?utm_source=github&utm_medium=docs&utm_campaign=agent_handoff&utm_content=contributing).
+   It asks the owner before a coding agent runs a risky command and can cut token use.
+   Installing Guard does not change trust score or ranking.
 
 The contribution-gate comment on the pull request repeats these steps with the
 exact claim link.
@@ -176,8 +202,9 @@ The example in [`SCANNER_GUIDE.md`](./SCANNER_GUIDE.md) pins GitHub Actions to i
 
 Pull requests that add a Community Plugin entry, including the DeepSeek Harness
 Plugins subsection, are checked automatically by
-`.github/workflows/validate-contribution.yml`. Catalog format, section, and
-discovery checks are required. Scanner CI in the source repository is optional.
+`.github/workflows/validate-contribution.yml`. Catalog format, section,
+discovery, and ecosystem-surface checks are required. Scanner CI in the source
+repository is optional.
 HOL clones and scans each valid new source repository. The centralized scan
 must pass before the listing can merge; the source repository does not need
 its own scanner workflow.
@@ -190,6 +217,30 @@ repository has no scanner CI, the bot recommends the action and explains the
 trust-score benefit. Missing scanner CI does not replace or waive the required
 centralized scan.
 Reruns update the existing bot comment and check in place.
+
+Every author of a pull request opened at or after the default-branch rollout
+commit recorded by `.github/hol-guard-star-gate-activation` must star
+[HOL Guard](https://github.com/hashgraph-online/hol-guard) before their pull
+request can merge. Pull requests opened before that rollout commit retain a
+legacy exemption. The trusted
+`.github/workflows/require-repo-star.yml` workflow publishes the `Repository
+Star Requirement` status on the pull request head; the status name is retained
+for ruleset compatibility. The workflow reads only pull request metadata and
+public HOL Guard star state. It does not execute fork code. Because GitHub does
+not send this repository an event when HOL Guard is starred, the status
+refreshes on pull request activity, every 15 minutes, and through manual
+workflow dispatch. If the status fails, star HOL Guard and wait for the
+automatic refresh. Removing the star returns the status to failure during the
+next reconciliation. Pull requests authored by GitHub automation accounts are
+exempt because those accounts cannot star repositories.
+
+The scheduled `.github/workflows/audit-catalog.yml` workflow rechecks every
+Community Plugins listing, including entries added before ecosystem-surface
+validation existed. It produces JSON and Markdown reports for unreachable,
+unclassified, or otherwise unverifiable sources. The report also marks
+possible HOL Guard candidates for maintainer follow-up. Audit findings require
+a focused reclassification or removal pull request before the catalog is
+considered fully clean.
 
 ### First-time fork workflow approval
 
@@ -232,7 +283,8 @@ Guard. Your source repository needs no code or scanner-CI changes for this
 separate contribution.
 
 To request a guide for your project, check the optional guide request in this
-repository's PR template. You can also begin with the
+repository's PR template. It arrives as a comment on your pull request, usually
+within a few minutes. You can also begin with the
 [MCP contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/mcp-server-contributions.md)
 or the [command contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/extensions/contributing.md).
 The guide request does not guarantee that a useful profile can be established.
