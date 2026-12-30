@@ -2295,6 +2295,7 @@ before submitting.
 - [Keenable](https://github.com/keenableai/keenable-grok-plugin) - Adds keyless web search and clean-Markdown page fetch to Grok Build through Keenable's hosted MCP server, with skills for everyday web research and multi-source cited deep research.
 - [PinchTab](https://github.com/pinchtab/pinchtab) - Token-efficient browser control for Grok Build: a small Go binary drives Chrome over an HTTP API, exposed as a CLI skill plus MCP tools for navigate, snapshot, click, fill, and headed profiles.
 - [ppl](https://github.com/ppl-crm/ppl-grok-plugin) - Connects Grok to ppl, a personal CRM for humans with AI agents, through its hosted MCP server at https://withppl.com/mcp (OAuth) for contacts, notes, reminders and relationship memory; free beta at https://withppl.com/register.
+- [RA Legal](https://github.com/Ralegal/ralegal-grok) - Turkish citizenship by investment: cost calculator, route comparison, document checklist and timeline check, with programme rules and guides from an Istanbul law firm.
 - [Rehearse](https://github.com/dennisgbay22-rgb/rehearse-for-grok) - Lets Grok Build finish the whole job while every change to files, databases, web APIs and email waits in one list for your approval; free for personal use, with paid plans for companies.
 - [Skycloak MCP](https://github.com/sky-cloak/skycloak-mcp) - Manage Skycloak managed Keycloak clusters, realms, applications, SSO, and users from Grok via https://mcp.skycloak.io.
 
