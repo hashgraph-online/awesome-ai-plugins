@@ -52,18 +52,39 @@ class SyncScannerActionTests(unittest.TestCase):
             with patch.object(MODULE, "PINNED_FILES", (path,)):
                 self.assertEqual(MODULE.update_files("v1.1.0", commit, check=False), [])
 
-    def test_update_files_rejects_inconsistent_existing_pins(self) -> None:
+    def test_update_files_reconciles_templates_after_workflow_update(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
-            paths = [Path(directory) / f"file-{index}.yml" for index in range(2)]
-            paths[0].write_text(
-                f"uses: hashgraph-online/ai-plugin-scanner-action@{'a' * 40}\n"
-            )
-            paths[1].write_text(
-                f"uses: hashgraph-online/ai-plugin-scanner-action@{'b' * 40}\n"
-            )
-            with patch.object(MODULE, "PINNED_FILES", tuple(paths)):
-                with self.assertRaisesRegex(RuntimeError, "inconsistent"):
-                    MODULE.update_files("v1.1.0", "c" * 40, check=False)
+            workflow = Path(directory) / "workflow.yml"
+            template = Path(directory) / "template.yml"
+            current = f"uses: hashgraph-online/ai-plugin-scanner-action@{'b' * 40} # v1.1.0\n"
+            stale = f"uses: hashgraph-online/ai-plugin-scanner-action@{'a' * 40} # v1.0.0\n"
+            workflow.write_text(current)
+            template.write_text(stale)
+            with patch.object(MODULE, "PINNED_FILES", (workflow, template)):
+                self.assertEqual(MODULE.update_files("v1.1.0", "b" * 40, check=True), [template])
+                self.assertEqual(template.read_text(), stale)
+                self.assertEqual(MODULE.update_files("v1.1.0", "b" * 40, check=False), [template])
+            self.assertEqual(template.read_text(), current)
+
+    def test_update_files_pins_movable_tags_and_nothing_else(self) -> None:
+        action = "hashgraph-online/ai-plugin-scanner-action"
+        pin = f"{action}@{'b' * 40} # v1.1.0"
+        cases = {
+            f"- uses: {action}@v1\n": f"- uses: {pin}\n",
+            f"add `uses: {action}@v1` to CI\n": f"add `uses: {pin}` to CI\n",
+            f"- uses: {action}@v1.0.3\n": f"- uses: {pin}\n",
+            f"- uses: {action}@{'a' * 40}\n": f"- uses: {pin}\n",
+            f"- uses: {action}@{'a' * 40}  # v1.0.0\n": f"- uses: {pin}\n",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "guide.md"
+            for old, new in cases.items():
+                other = f"{action}@<full-commit-sha>\nactions/checkout@v1\n"
+                path.write_text(old + other)
+                with patch.object(MODULE, "PINNED_FILES", (path,)):
+                    MODULE.update_files("v1.1.0", "b" * 40, check=False)
+                    self.assertEqual(path.read_text(), new + other)
+                    self.assertEqual(MODULE.update_files("v1.1.0", "b" * 40, check=False), [])
 
 
 if __name__ == "__main__":
