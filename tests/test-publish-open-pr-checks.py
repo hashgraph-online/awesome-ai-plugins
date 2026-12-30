@@ -533,9 +533,9 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertIn("once this pull request merges", body)
         self.assertIn("https://hol.org/guard/plugins?claim=owner%2Fplugin&utm_source=github&utm_medium=pr_comment"
                       "&utm_campaign=agent_handoff&utm_content=pr_open", body)
-        self.assertIn("https://hol.org/checkmark?utm_source=github", body)
-        self.assertIn("**Optional, paid:**", body)
-        self.assertIn(MODULE.HANDOFF_PAID_NOTE, body)
+        self.assertIn("**Optional, free:** [download HOL Guard](https://hol.org/guard/download?utm_source=github", body)
+        self.assertNotIn("HOL Gold", body)
+        self.assertIn(MODULE.HANDOFF_GUARD_NOTE, body)
         self.assertLess(body.index(MODULE.HANDOFF_HEADING), body.index(MODULE.COMMENT_MARKER))
 
     def test_failed_listing_still_hands_off_after_fix_instructions(self):
@@ -601,7 +601,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
             with self.subTest(name=name):
                 text = (root / name).read_text(encoding="utf-8")
                 self.assertIn(MODULE.HANDOFF_HEADING, text)
-                self.assertIn(MODULE.HANDOFF_PAID_NOTE, text)
+                self.assertIn(MODULE.HANDOFF_GUARD_NOTE, text)
                 self.assertIn("utm_campaign=agent_handoff", text)
 
 class PullRequestStillOpenTests(unittest.TestCase):
