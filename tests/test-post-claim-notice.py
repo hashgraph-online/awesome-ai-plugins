@@ -356,15 +356,12 @@ class NoticeEvidenceTests(unittest.TestCase):
         self.assertIn("pipx install hol-guard", body)
         self.assertNotIn("?claim=", body)
 
-    def test_claim_notice_lists_free_claim_and_guard_trial_benefits(self):
+    def test_claim_notice_lists_free_claim_benefits_without_a_trial(self):
         body = MODULE.build_comment_body("author", ["owner/plugin"])
         self.assertIn("- **Owner-verified badge** on the HOL Registry listing", body)
         self.assertIn("- **One-click README trust badge PR** from the dashboard", body)
-        self.assertIn(
-            "- **Free local safety checks** with HOL Guard (`pipx install hol-guard`) "
-            "and a **7-day free HOL Guard Pro contributor trial** once you run your first local check",
-            body,
-        )
+        self.assertIn("- **Free local safety checks** with HOL Guard (`pipx install hol-guard`)\n", body)
+        self.assertNotIn("trial", body.lower())
         self.assertNotIn("track installs", body.lower())
         self.assertNotIn("install analytics", body.lower())
         match = re.search(r"https://hol\.org/guard/plugins\?[^)]+", body)

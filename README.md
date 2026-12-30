@@ -158,6 +158,7 @@ Native plugins for the Herdr agent multiplexer. Herdr plugins declare their acti
 Individually installable Agent Skills collections, rather than one client-specific plugin bundle.
 
 - [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - Thirteen Agent Skills that plan the work before coding and verify it with real tests and bounded formal checks before calling it done, for Claude Code, Cursor, Codex and Grok.
+- [3D Print Max](https://github.com/kaenugget/3D-Print-Max) - Teach your AI assistant how to design, troubleshoot and 3D print with confidence, from filament calibration and mechanical fit to slicer checks, print monitoring and failure recovery.
 - [97](https://github.com/oribarilan/97) - Agent skills distilled from established programming practice that load at decision points like refactoring, testing, API design, and code review, packaged as a plugin for Claude Code, GitHub Copilot CLI, and OpenCode.
 - [A7s Analytics](https://github.com/A7s-AI/a7s) - MIT-licensed Agent Skill and cross-client plugin with a 41-tool remote MCP server (`https://a7s.ai/mcp`) for installing `<2 KB` web & AI analytics, running two-stage migrations from GA4/Plausible/Umami/Fathom/Matomo, and auditing AI crawlers, Google Search Console SEO radars, Cloudflare edge errors, and first-touch revenue.
 - [Account Mapping](https://github.com/johnisanerd/claude-skill-account-mapping) - Agent skill for Claude Code, Cursor and other skills-compatible agents that lists the current people in the roles you name at your target accounts, from LinkedIn's public pages, grouped by role with coverage per account.
@@ -210,6 +211,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) - Six Agent Skills for Claude Code and the Claude app that find the right people for LinkedIn prospecting, sort them into personas, learn your voice, write invitations, first messages and follow-ups, and measure acceptance and replies at 7 days.
 - [berlin-job-search](https://github.com/umutyesildal/berlin-job-search) - Agent skill for Berlin and Germany job search: German-language and visa requirement checks, Lebenslauf drafting and interview practice.
 - [better-prompt](https://github.com/giuliocsr/better-prompt) - Claude Code skill that rewrites a rough prompt into a task spec before execution, with a verbatim constraint ledger, observable success criteria and routing from the live MCP inventory, plus a reproducible 152-run A/B benchmark showing execution faults dropping from 10.5% to 1.3%.
+- [blood-pdf](https://github.com/ngmisl/blood-pdf) - Agent skill and Oh My Pi (omp) plugin that reads PDFs locally, scans included, and leaves out text a person would not see, such as white-on-white instructions aimed at the model.
 - [Build Omarchy Plugins](https://github.com/tcballard/build-omarchy-plugins) - Twelve agent skills for scaffolding, debugging, testing, releasing and publishing Omarchy 4 Quattro shell plugins.
 - [Bump.fm Artist Audio & Rig Tools](https://github.com/BumpIntoPresent/bump-tools-mcp) - Eight modular Agent Skills (`npx skills add BumpIntoPresent/bump-tools-mcp`) and a remote Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`, free Bump.fm Artist Account OAuth 2.1) covering 36 non-AI audio mastering, LUFS loudness, cover art, stem prep, royalty CSV audit, Spotify bot forensics, DJ/stage rig, tuner, MIDI, and hardware tools.
 - [Business Agent Skills](https://github.com/incredible-one/business-agent-skills) - 50 MIT-licensed Agent Skills (`SKILL.md`) for inbox triage, finance, sales, ops, HR, content, and founder workflows, with real operational edge-case checks and human approval gates before external sends or payments. <!-- platform: agent-skills -->
@@ -257,12 +259,14 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Digital Oracle](https://github.com/komako-workshop/digital-oracle) - MIT-licensed prediction market and macro forecasting Agent Skill (`SKILL.md`) and Python CLI for Claude Code, Cursor, Codex, Gemini CLI, and OpenClaw with 34 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot, SEC EDGAR) and deterministic Signal Cards.
 - [docx-cli](https://github.com/kklimuk/docx-cli) - Agent skill/CLI for AI agents to work with Word documents without breaking their formatting: fill in forms, update tables, add images, restyle, write reports, and redline with tracked changes and comments.
 - [Dopamine Talk](https://github.com/AnnenkovLabs/dopamine-talk) - Three Markdown skills (EN and RU) for everyday chat, changelogs, and READMEs that cut file-path dumps, hedging, and unasked critic-gates.
+- [dopedesign](https://github.com/cheesesocrates/dopedesign) - Agent skill that designs and builds a website from a one-line brief, with separate notes for 17 kinds of site and a check of the result on phone and desktop.
 - [DRFT](https://github.com/myekini/drft-skill) - Agent skill for Claude Code and Codex that tailors a resume to a job description, then uses a script with no AI in it to block numbers, tools and job titles the person never gave it.
 - [drybag](https://github.com/dry-bag/drybag) - Claude Code plugin with Agent Skills and a Python package that keep a coding agent's private hooks, skills, rules and notes in an overlay repository of your own and deliver them into a project's sessions with nothing tracked in the project.
 - [Echo](https://github.com/romene-dev/echo) - Turns the published principles of people like John Carmack and Dieter Rams into sourced reviewers for your agent's code and designs.
 - [econ-slides-skill](https://github.com/hanlulong/econ-slides-skill) - Agent skill that builds economics research talks in LaTeX/Beamer from papers, with discussant decks and timed speaker scripts.
 - [ego-decision-layer](https://github.com/jiangkoumo/ego-decision-layer) - Agent skill for ego lite browser automation with a swappable per-step decision model, guarded execution, and schema-validated extraction.
 - [Enji Guard Skills](https://github.com/enjiai/enji-guard-skills) - Turn Enji Guard audit findings into reviewed fixes in your own repository.
+- [Enterprise Agent Skills](https://github.com/gustavolima007/enterprise-agent-skills) - Enterprise pipeline pack for Claude Code, Codex, and Copilot, adaptable to house rules, with a database write gate and public benchmarks.
 - [Everyday AI Safety Advisor](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor) - Agent skill for OpenClaw, Hermes Agent and Claude Code that coaches a personal-agent user through 100 small safety actions, one a day, including reviews of the agent's own permissions, tools, memory and skills, with a local progress log and no network access.
 - [everything-ai](https://github.com/saksham10arora-dotcom/everything-ai) - Ten installable skills for Claude Code and Codex covering workflows such as AI evals, document extraction, bookkeeping, and data analysis. <!-- platform: agent-skills -->
 - [everything-claude-codex (ECX)](https://github.com/saksham10arora-dotcom/everything-claude-codex) - Agent skills and workflow toolkit that gives Claude Code and Codex shared conversation memory, searchable Obsidian notes, and test-gated task completion. <!-- platform: agent-skills -->
@@ -385,6 +389,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Philosopher](https://github.com/frypan05/philosopher-OKF) - Agent skill that turns any topic into one self-contained HTML study page, with depth controlled by wording ("quick", standard, or "in depth"), an eight-step OKF workflow that loads only the needed files from twelve study domains, installable with `npx skills add frypan05/philosopher-OKF` in Claude Code, Cursor, Codex and OpenCode, or pasted into chat apps with browsing.
 - [Pi Bot](https://github.com/w01fb0ss/PiBot) - Open-source (Apache-2.0), local-first desktop agent workspace (macOS, Windows, Linux, Android) with bundled Agent Skills that runs Claude Code, Codex, Cursor, OpenCode, and Antigravity alongside custom Bots in group chats, imports existing skills and MCP configs, and routes every tool call through one sandboxed policy engine with desktop and mobile approvals.
 - [Pipeyield](https://github.com/Pipeyield/pipeyield-review) - Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
+- [PixGT Skills](https://github.com/pixgt-ai/pixgt-skills) - MIT-licensed Agent Skill (`skills/pixgt/SKILL.md`) and zero-dependency Python 3 CLI for generating e-commerce product image suites, commercial photography, and showcase videos across 14 marketplaces via the PixGT Open API.
 - [Pixi’VN](https://github.com/DRincs-Productions/pixi-vn) - Agent skill collection teaching AI assistants to build story-driven games (visual novels, point-and-click, and interactive fiction) with the Pixi’VN engine.
 - [Pixi’VN Ink](https://github.com/DRincs-Productions/pixi-vn-ink) - Agent skills for writing interactive narratives with Ink in Pixi’VN, including dialogue, canvas, sound, and assets.
 - [PlaceCall](https://github.com/voygr-tech/placecall) - Agent Skill, Claude Code/Codex/Cursor plugin and hosted MCP server that places outbound AI phone calls to US businesses and returns a structured outcome with the full transcript (paid service, free calls to start).
@@ -395,6 +400,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Postemi](https://github.com/norbertlevente/postemi-agent) - Agent Skills (`postemi`, `postemi-writing`, `postemi-templates`, `postemi-growth`) and Claude Code plugins for Postemi, a social media scheduler that writes, previews and schedules posts to 37 platforms and apps through a hosted OAuth MCP server or the `postemi` CLI.
 - [Postgale](https://github.com/postgale/postgale-mcp) - Agent Skill and hosted OAuth MCP server for publishing and scheduling posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval before anything goes live.
 - [PostOnce Skills](https://github.com/postoncehq/postonce-skills) - Agent Skills and a hosted MCP server that post one video or post to TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest and Bluesky through official APIs.
+- [PostTab](https://github.com/posttab/posttab-mcp) - Agent Skills (`posttab`, `git-diff-to-social-launch`, `repurpose-markdown-to-social`, `social-listening-lead-finder`) and local-first browser-native STDIO MCP server (`npx -y posttab-mcp`, 22 tools) to publish, natively schedule (5 platforms) or queue (6 platforms), listen on X/LinkedIn/Reddit/Substack, and sync analytics across 11 platforms using your real browser tabs with zero social API keys ([posttab.app](https://posttab.app)).
 - [Posty](https://github.com/norbertlevente/posty-agent) - Agent Skills (`posty`, `posty-writing`) and Claude Code plugins for Posty, a Hungarian social media scheduler that schedules and publishes posts to 20 platforms through a hosted OAuth MCP server or the `posty-cli` CLI.
 - [PreviewShip](https://github.com/blockdancez/PreviewShip) - Agent Skills (`share-claude-code-chat`, `share-codex-chat`), CLI, and STDIO MCP server (`previewship-mcp`) that export Claude Code and Codex sessions into HTML and deploy browser-ready HTML, Markdown, PDF, or static frontend build output to fixed shareable HTTPS preview URLs.
 - [prex](https://github.com/shifulegend/prex) - Walks you through simple questions to plan your project before Claude writes any code.
@@ -431,6 +437,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Satori](https://github.com/MetcalfSolutions/Satori) - Open-source wisdom companion skill (Apache 2.0) for coding agents and web chat, built to be outgrown: one lens per turn, a local SQLite memory vault, and trigger discipline that stays silent during pure coding work.
 - [ScoreStarling](https://github.com/HaiyiMei/scorestarling-plugins) - Agent skills and hosted MCP server that transcribe, read, convert and edit sheet music, turning recordings, videos, sheet-music photos and PDFs, MIDI, MusicXML and ABC into one editable, playable score in a ScoreStarling account, with PDF, MusicXML, MIDI and audio exports.
 - [ScrapeAtlas Social Media Agent Skills](https://github.com/ScrapeAtlas/social-media-agent-skills) - Seventeen Agent Skills in Claude plugin format, with MCP configuration, for fetching public social media data (profiles, posts, videos and comments) across 60 platforms through the ScrapeAtlas API.
+- [ScreenshotPunch](https://github.com/alandavid11/screenshotpunch) - Agent Skill, Claude Code plugin and hosted MCP server that take the captures of an iOS app and return finished App Store screenshots in the exact sizes and languages, using a ScreenshotPunch account and paid credits.
 - [Scribeo](https://github.com/Hasib105/scribeo) - Agent skill that turns one JSON script into a narrated coding tutorial or explainer video with VS Code-style typing, real code runs, Manim diagrams and TTS voice, installed with `npx skills add Hasib105/scribeo`.
 - [SearchPlus](https://github.com/Explor3Universe/SearchPlus) - Apache-2.0 Agent Skill for Claude Code, Codex, Gemini CLI and other skills-compatible agents that checks each changing fact (price, rule, schedule, version) on its live source, searches for recent closures and changes, and marks what it could not verify.
 - [SeeCode](https://github.com/Aryanutkarsh/SeeCode) - Agent skill that generates animated, explorable diagrams in 45 types from short JSON specs, exporting SVG, PNG, GIF and MP4.
@@ -594,6 +601,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [AmazingMCP](https://github.com/Remleo/AmazingMCP) - MCP server: Roslyn-powered C# code understanding for AI agents, with NuGet type search and decompilation, usage queries, and architecture overviews across many solutions from one server.
 - [Ambiflex](https://github.com/ImadeBenToumAI/ambiflex) - Claude Code plugin that runs the plan as a live, steerable reasoning tree: a task is "done" only with a named proof, parallel subagents compete on one benchmark, and auto mode runs the plan with ETA and cost (`/plugin install ambiflex --marketplace ImadeBenToumAI/ambiflex`).
 - [Anchor](https://github.com/biefan/anchor) - Engineering discipline pack for Claude Code & Codex CLI with task-scope locking, anti-drift braking, condition-based codex review, project-CLAUDE.md pitfall writeback, and PreToolUse hooks that block irreversible bash patterns.
+- [AnchorPulse](https://github.com/NGrey9/anchorpulse) - MCP server: Local-first, zero-dependency Solana Anchor IDL inspector, breaking-change diff engine with SARIF 2.1.0 output, 8-rule Rust static security scanner, and offline Ed25519 PDA blueprint generator.
 - [Android Engineering Skills](https://github.com/lennonpetrick/android-engineering-skills) - Agent Skills for any skills-compatible coding agent (Claude Code, Codex, Gemini in Android Studio, and more) that teach how to structure, write, and test Android apps with Kotlin and Jetpack Compose.
  - [angles-video-skill](https://github.com/anglesvideo/angles-video-skills) - AI video generation skill for Claude Code supporting Veo3, Kling 3.0, Wan, and HunyuanVideo via the angles.video API.
 - [Anki-Break](https://github.com/JasperMeijerink/anki-break) - Claude Code plugin that opens Anki for flashcard reviews while Claude works and switches you back to your terminal when it is done or needs you.
@@ -650,6 +658,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Brooks Lint](https://github.com/hyhmrright/brooks-lint) - AI code reviews grounded in six classic engineering books — decay risk diagnostics with book citations, severity labels, and four analysis modes (PR review, architecture audit, tech debt, test quality).
 - [Browser Harness](https://github.com/browser-use/browser-harness) - MCP server and agent skill that connect an AI agent to a real browser through one editable CDP WebSocket.
 - [Buddy](https://github.com/buddy/buddy-plugin) - Official Buddy.Works plugin and skill for Claude Code and other coding agents that deploys apps to sandboxes or static sites, exposes localhost through tunnels, attaches domains and runs CI/CD pipelines with the `bdy` CLI.
+- [BugSnap MCP](https://github.com/NGrey9/bugsnap-mcp) - MCP server: Local-first Chrome MV3 bug capture extension, loopback collector, and stdio server with 3-layer zero-leak secret and PII redaction backed by SQLite WAL.
 - [Bulkhead](https://github.com/dooly6276/claude-bulkhead) - Pre-tool-use hooks for Claude Code, Codex, Gemini CLI, Cursor and OpenCode that stop one agent session from killing another session's processes, taking its port, or stashing, resetting or checking out over its uncommitted work on the same machine.
 - [BurnClamp](https://github.com/NGrey9/burnclamp) - Local-first, zero-dependency BYOK AI agent and MCP FinOps circuit-breaker with BigInt micro-USD context-bloat X-Ray, Luhn/MOD-97 DLP redactor, and SHA-256 SQLite WAL ledger.
 - [bury-bench](https://github.com/Onur45500/bury-bench) - Deterministic zero-LLM-judge CLI that scores coding-agent replies for answer-burial and builds a Markdown leaderboard.
@@ -872,6 +881,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [HOL Guard Plugin](https://github.com/hashgraph-online/hol-guard-plugin) - AI antivirus workflow for Codex, Claude Code, Cursor, Gemini, OpenCode, MCP servers, skills, and plugin release checks with local approvals and receipts.
 - [Honcho](https://github.com/plastic-labs/codex-honcho) - Persistent cross-session memory for Codex powered by Honcho — lifecycle hooks capture each session and inject relevant context back at session start, so Codex remembers your preferences, projects, and decisions across restarts.
 - [honeycomb](https://github.com/sediment-ai/honeycomb) - Buzz agent fleet as code, with each agent defined in YAML, deployed to Kubernetes, and routed to models through a LiteLLM gateway.
+- [HookGuard](https://github.com/NGrey9/hookguard) - MCP server: Local-first, zero-dependency webhook signature verifier across 7 providers, O(n) static handler security auditor with SARIF 2.1.0 output, and loopback replay chaos runner.
 - [HOTL Plugin](https://github.com/yimwoo/hotl-plugin) - Human-on-the-Loop AI coding workflow plugin for Codex, Claude Code, and Cline with structured planning, review, and verification guardrails.
 - [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) - Deterministic offline diagnostics and safe cleanup of chat-interface copy-paste artifacts in Russian text and Markdown, shipped as an Agent Skill, MCP server, CLI, GitHub Action, and browser demo, with no authorship verdicts.
 - [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) - Deep research skill for Claude Code and Codex that runs a tiered 16-step pipeline, cite-checks sources, and builds a persistent searchable source vault.
@@ -888,6 +898,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [idea-diamond](https://github.com/luckysharda/idea-diamond) - A Claude Code plugin for startup idea validation with predefined decision criteria, parallel research, skeptical review, and a human decision gate.
 - [IdeaScientist](https://github.com/junjiezhou1122/ideascientist-claude-code) - Evidence-grounded scientific ideation with literature discovery, isolated readers, and independent review in native Claude Code, Codex, and Pi agents.
 - [ignis-swarm](https://github.com/magalz/ignis-swarm) - Adaptive /plan and contract-driven /swarm workflow with atomic waves, ephemeral workspace state, BDD+TDD verification, and ADR/BDR audit trails.
+- [Info+ for Claude](https://github.com/Liminality-Visions/Info-Plus-for-Claude) - Claude Code mod that shows plan limits, context, cost and tokens above the message box, and saves prompts with fill-in blanks that can repeat each time Claude finishes.
 - [iris-agentic-dev](https://github.com/intersystems-community/iris-agentic-dev) - MCP server giving AI assistants live access to InterSystems IRIS — execute ObjectScript, query globals, inspect productions, run tests, search code, and manage skills.
 - [Iron Veil](https://github.com/argoness-prime/veristrux) - MCP server: commercial Claude Code PreToolUse firewall, stdio MCP server, and Token Czar AST context guard (with zero-signup browser lab and Free Lite Windows host) that strips hidden Unicode/HTML prompt-injection payloads, quarantines repository hook traps, and audits local transcripts via `xray`.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - MCP server: local, rule-based pre-install scanner that grades agent skills (OpenClaw, Claude Code, Codex, Cursor) A-F for prompt injection, credential reads, remote-exec installs and persistence, with integrity pinning and drift checks.
@@ -953,6 +964,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Maestro](https://github.com/mbanderas/maestro) - Opt-in local multi-CLI fusion engine and orchestration doctrine that fans a prompt across model CLIs, then judges and synthesizes one grounded answer.
 - [Magic UI MCP](https://github.com/magicuidesign/mcp) - MCP server: Search the Magic UI registry and retrieve React component source and examples.
 - [MailAgent](https://github.com/Alex0nder/MailAgent) - Temporary inboxes for Codex — OTP, magic links, signup QA, simulate-first autotests (23 MCP tools).
+- [Maraca](https://github.com/apenugon/maraca) - Claude Code plugin, Agent Skill, and 29-tool MCP server (16 local stdio + 13 remote HTTP on maraca.dev/mcp) for Anthropic's Rattle language and AnTT formal proof verification.
 - [MARGINAL](https://github.com/SignalLayerLabs/Marginal) - Local-first runtime governor for AI coding agents that detects proven no-progress repetition, records decision evidence, starts in Shadow Mode, and earns narrow enforcement only after repository-local evidence.
 - [MartinLoop](https://github.com/Keesan12/martin-loop) - Open-source runtime for governed coding-agent runs with scope limits, budget caps, verifier gates, retries, stop conditions, and evidence records across Codex, Claude Code, Gemini CLI, and supported model runtimes.
 - [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency MIT CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension that audits MCP client configurations and AI agent rules (`AGENTS.md`, `.cursorrules`) against 16 security and reliability rules with safe `--fix` remediation.
@@ -1015,6 +1027,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [oddyssey](https://github.com/using-system/oddyssey) - Observability-Driven Development for coding agents: instrument an application or an AI agent with OpenTelemetry (gen_ai semantic conventions: model, agent, tool and MCP spans, token and latency metrics), observe a run through its metrics, traces, logs and profiles on a local Grafana stack or a remote backend, benchmark it with k6, and verify that a fix landed.
 - [Off the Wall](https://github.com/toranalytics/off-the-wall) - Quotes your own past corrections back to Claude Code and Codex, word for word, before each answer; `otw report` shows what you correct most from your local history, and a routing rule asks the orchestrator to name a model for each subagent.
 - [Oh My Design](https://github.com/3x-haust/oh-my-design) - Evidence-backed design workflow for Claude Code and Codex with reference research, multi-agent reviews, visual QA, and anti-slop guardrails.
+- [omp-mistral-acp](https://github.com/bihius/omp-mistral-acp) - Native Mistral Vibe ACP provider extension for Oh My Pi (`omp`) with loopback HTTP Model Context Protocol (MCP) server bridging, `/thinking` effort mapping, and 50s detach handling for `vibe-acp` tool timeouts.
 - [omp-nav-lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) - Oh My Pi (omp) Marketplace plugin that reports duplicate code searches and tool output sizes locally in English or Russian without extra model calls.
 - [omp-rewrite](https://github.com/zPeppOz/omp-rewrite) - Oh My Pi (omp) extension that adds a /rewrite command, which asks clarifying questions about a rough draft prompt in a side turn and puts a thorough rewrite in the composer.
 - [omp-settings-ru](https://github.com/narimanisakhanov-creator/omp-settings-ru) - Oh My Pi (omp) plugin that lets you search `/settings` in Russian and switch back to English without leaving the session.
@@ -1078,12 +1091,14 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [pi-timeout-policy](https://github.com/GhabiX/pi-timeout-policy) - Pi coding agent extension enforcing a unified 60s default and 2h cap foreground timeout policy across bash, grep, and find.
 - [piia-engram](https://github.com/Patdolitse/piia-engram) - Local-first personal AI identity and memory layer that shares user-owned preferences, lessons, decisions, playbooks, and project context across MCP-compatible coding tools.
 - [Pika](https://github.com/ayushjainr/pikamux) - Enables Codex, Claude Code, and OpenCode agents to discover peers with relevant experience and consult them through private side conversations while their original work continues.
+- [PinFence](https://github.com/NGrey9/pinfence) - MCP server: Local-first, zero-dependency MCP tool-poisoning scanner, stealth Unicode Tag-Block/BiDi decoder, SARIF 2.1.0 exporter, and cryptographic SHA-256 mcp.lock.json rug-pull verifier.
 - [Pixel](https://github.com/Pixel-CLI/pixel) - Local, deterministic code index that Claude Code, Codex, Pi, OpenCode and other coding agents query for signatures, callers, impact and Git history instead of reading whole files.
 - [Pixel Buddy](https://github.com/SimakovIgor/pixel-buddy) - Claude Code mod: a pixel pet in the footer that grows from your work (answers, passing tests and commits feed it), earns trophies and tells a random fact while Claude thinks, all local with no tokens spent (`/plugin install pixel-buddy --marketplace SimakovIgor/pixel-buddy`).
 - [Pixeltable](https://github.com/pixeltable/pixeltable-skill) - Declarative multimodal AI data engine for tables, computed columns, embedding search, agents, and FastAPI services.
 - [Planning with Files](https://github.com/OthmanAdi/planning-with-files) - Persistent file-based planning for Claude Code, Codex, and other AI coding agents, preserving task plans, findings, and progress across context loss, crashes, and compaction.
 - [Plugin Directory Preflight](https://github.com/gagoar/plugin-directory-preflight) - Run the plugin directory's upload checks locally, read the scan report in a screenful, and pin a stubborn hold with a probe repository.
 - [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) - Open-source library of 1174 plain-markdown agent skills for Claude Code, Codex, Gemini, and Cursor, covering professional and life tasks with built-in quality checks and anti-patterns.
+- [PobBot Subagents](https://github.com/ruskalong/pobbot-subagents) - Open-source library of 57 orthogonal AI subagents, 15 deterministic CLI skills, and a zero-dependency Git-style 3-way sync protocol for Antigravity, Claude Code, OpenCode, and Codex with disjoint write ownership and read-only QA/review pairs.
 - [Pocket Studio](https://github.com/wazzapsenk/pocket-studio) - Runs a game studio inside Claude Code for Unity games: a producer briefs 28 specialist roles and checks their work against evidence such as screenshots, video and test runs.
 - [Ponder](https://github.com/Quinnod345/ponder) - Coverage-gated, multi-pass deliberative review CLI and skill for Claude Code, Codex, Gemini CLI, Cursor, and OpenClaw where four perspectives argue across passes, retract unverified findings, and block stopping until every unit in scope is graded.
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Guides coding agents toward minimal working solutions through YAGNI, existing code, standard libraries, and native platform features.
@@ -1119,6 +1134,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Releases Index](https://github.com/buildinternet/releases) - Open release-notes registry with MCP and CLI so agents can search and fetch product changelogs.
 - [remcycle](https://github.com/lianmatsuo/remcycle) - Garbage collection for Claude Code's memory: a mod that rereads your sessions every day, keeps what you decided, and questions the notes that have gone stale.
 - [remembrandt](https://github.com/rishibanota/remembrandt) - Persistent memory for Claude Code, Cursor, and Codex coding agents that preserves decisions, gotchas, and changelogs across sessions.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - MCP server: lets Claude, Codex, and any MCP client search the focused windows and local audio transcriptions ReMynd captures on your Mac, stored on your computer by default.
 - [Repo Audit](https://github.com/conorbronsdon/repo-audit) - Agent Skill that checks whether a repository's README matches its code and whether stated rules are actually enforced, with an opt-in open-source launch workflow.
 - [RepoForAI MCP](https://github.com/repoforai/repoforai-mcp) - MCP server: zero-API-key read-only Streamable HTTP server (`https://repoforai.com/mcp`) for 6-hour open-source AI GitHub star velocity, deterministic 0-100 Engineering Health Scores, SPDX commercial license verdicts, head-to-head repo comparisons, and `.md` architecture briefings ([repoforai.com](https://repoforai.com/developers)).
 - [ReportCraft MCP](https://github.com/hitarthombre/report-craft-mcp) - MCP server that automates academic and project report generation through screenshots, source code collection, self-contained HTML, and personalized PDF exports.
@@ -1180,6 +1196,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [spec-superflow](https://github.com/MageByte-Zero/spec-superflow) - Spec-first workflow with nine skills, user-controlled Quick / Hotfix / Tweak / Full paths, auditable recovery commands, hardened delta-spec sync, and guarded review gates.
 - [Spellbook](https://github.com/majiayu000/spellbook) - Cross-runtime library of 108 agent skills installable into Claude Code and Codex via one command.
 - [Spellbook Skills](https://github.com/yyykf/spellbook-skills) - Practical Claude Code and Codex skills for worktrees, PR/MR automation, review cleanup, YApi lookup, and Java DDD guidance.
+- [SplitSession](https://github.com/Misyuk-T/splitsession) - Local MCP server and Chrome extension for isolated per-container browser sessions (cookies, proxies, domain rules, and agent window) across Claude Code, Codex, Cursor, and Antigravity.
 - [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) - MCP server: persistent memory for Claude Code, Codex and Cursor over your own markdown notes, with vector retrieval, a hand-curated wikilink graph and cross-encoder rerank in one SQLite file.
 - [Squadra](https://github.com/dagoSte/squadra) - Skill and CLI that coordinate Claude Code, Codex and Cursor windows as one team, with a shared task registry, proofs bound to the delivered code, review by a window that did not write it, and a live dashboard.
 - [Squaretrue](https://github.com/Yoanns/squaretrue) - Coding-agent workflow for Claude Code and portable Agent Skills covering scoped changes, verification, documentation, and evidence-backed delivery reports.
@@ -1291,7 +1308,6 @@ Individually installable Agent Skills collections, rather than one client-specif
 
 ### Tools & Integrations
 
-- [RankInPublic MCP](https://github.com/sonnet35/rankinpublic-agents) - MCP server: Zero-auth Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) and Agent Skill letting AI assistants submit SaaS/AI products to RankInPublic (DR 55) and verify permanent dofollow backlinks.
 - [10ML Perfume Finder](https://github.com/10ml-com/perfume-finder-mcp) - MCP server: the 10ML Fragrance Index for AI assistants, with perfume notes, accords, families, similar scents and expert guides; free, no API key.
 - [12happy](https://github.com/12happyhq/12happy-mcp) - MCP server: create, check, pause and report on 12happy uptime monitors, and read or acknowledge incidents and start maintenance, from any MCP client with a 12happy API key (`npx -y 12happy-mcp`); a read-only key cannot change anything.
 - [3D Printer Bridge](https://github.com/dreamsandschemes/claude-printer-bridge) - Claude Code plugin and Claude Desktop extension that checks on and safely controls 3D printers on your local network (Klipper/Moonraker, OctoPrint, PrusaLink, Duet, Bambu Lab LAN, stock Creality K1), with camera snapshots and confirmation before anything heats or moves.
@@ -1312,6 +1328,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [agent-dead-man-switch](https://github.com/manteclaw/agent-dead-man-switch) - Heartbeat dead man's switch for autonomous agents that sweeps hot-wallet ETH to your cold wallet if the heartbeat goes stale (unaudited — read before you arm). <!-- platform: standalone -->
 - [Agent402](https://github.com/MikeyPetrillo/Agent402) - Open-source MCP server and x402 seller: 500+ tools for web search, rendering, PDFs, OCR, market and SEC data, paid per call in USDC or free via proof-of-work, no account or API key.
 - [AgentAlarm](https://github.com/achubnet/agentalarm-plugins) - Claude Code and Cursor plugins plus an npm CLI whose hooks alert your iPhone when an agent finishes or needs a decision, with a remote OAuth MCP server for reminders and urgent alerts that ring like an alarm clock.
+- [AgentAwake](https://github.com/SyncEdge/agentawake-releases) - Claude Code plugin whose session-start hook recommends running background jobs under `caffeinate -i` to prevent idle sleep on macOS; closing the lid is subject to macOS power settings. Requires the separately installed AgentAwake app (paid, 14-day free trial).
 - [AgentBadge MCP](https://github.com/spreadzp/agentbadge-mcp) - Verify agents, check trust scores, and pay for services with x402 — ERC-8004 identity on Arc via MCP.
 - [AgentCall](https://github.com/pattern-ai-labs/agentcall) - Lets Claude Code, Codex, Cursor, Gemini CLI, and 30+ other agents join Google Meet, Zoom, or Microsoft Teams as a speaking, listening, presenting participant with text-to-speech, live transcripts, screenshare, and an avatar camera feed.
 - [AgentDocStore](https://github.com/koushikginjupally/agentdocstore) - Self-hostable, offline-first versioned document store with a web UI, REST API, and a 16-tool stdio MCP server that catches secrets before they are saved.
@@ -1420,6 +1437,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [cc-dash-kit](https://github.com/coolthor/cc-dash-kit) - Sidebar dashboard for Claude Code showing 5-hour/weekly usage limits and session cards, installable with one prompt and extensible with custom cards (e.g., GPU or local services).
 - [CentralBrain](https://github.com/mahtab712270/CentralBrain) - MCP server: self-hosted company brain for people and coding agents, with human-reviewed memories, cited answers or an explicit "I don't know", Postgres/pgvector hybrid search, and local embeddings.
 - [CerebrixOS MCP servers](https://github.com/cerebrixos-org/brand-mcp-servers) - MCP server: hosted Trazio (read-only questions over logs, traces and security events) and Forward Deployed (research and analysis jobs, priced and approved per job) over Streamable HTTP with OAuth.
+- [CertCliff 2027](https://github.com/NGrey9/certcliff-2027) - MCP server: Offline, zero-dependency ASN.1 DER X.509 TLS certificate cliff auditor for CA/B Forum SC-081v3 validity limits and Chrome 164+ ECDSA P-256 CA distrust with SARIF 2.1.0 and ACME ARI remediation plans.
 - [cguard](https://github.com/simon-init/cguard) - A Claude Code plugin hook that keeps secrets, stray docs and destructive commands out of agent sessions.
 - [ChargebackDesk](https://github.com/dheerajitbhu/chargebackdesk-plugin) - Claude Code plugin, 3 Agent Skills, and hosted remote MCP server (`https://app.thechargebackdesk.com/mcp`) for Stripe chargebacks and disputes: see deadlines, answer evidence questions, and review responses sent from the ChargebackDesk website ([docs](https://thechargebackdesk.com/assistants/mcp)).
 - [CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp) - MCP server: read-only car rental search and pickup location lists over Streamable HTTP, with no authentication.
@@ -1483,6 +1501,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Darkmoon](https://github.com/ASCIT31/darkmoon-mcp-server) - Claude Code plugin and MCP server that drives a self-hosted Darkmoon Pro instance (autonomous AI pentest engine, GPL-3.0) to start a run against an authorized target, poll status, list campaigns and read findings; requires Darkmoon Pro and run_pentest is not read-only.
 - [Data Product Builder for dbt](https://github.com/entropy-data/dataproduct-builder-dbt) - Full data-product lifecycle on dbt for Entropy Data: scaffold, audit, and integrate projects with ODCS, ODPS, OpenLineage, and GitHub Actions.
 - [Datacircle](https://github.com/waynehamadi/datacircle-plugin) - MCP server: find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website. [datacircle.dev](https://datacircle.dev)
+- [DataExit Kit](https://github.com/NGrey9/dataexit-eu-act) - MCP server: Offline, zero-dependency EU Data Act Article 29 cloud switching and egress-fee compliance auditor using BigInt cent-exact math and Art. 25/29 switching notice generation.
 - [DataForge](https://github.com/ianktoo/data-forge) - Turns any website into a quality-scored LLM fine-tuning dataset in JSONL, Parquet or on the Hugging Face Hub, with a CLI and a `dataforge mcp` server exposing tools to scrape, explore, validate, run and inspect a dataset build.
 - [datawebot](https://github.com/datawebot/datawebot-mcp) - MCP server: hosted, closed-source ecommerce product data server at `https://mcp.datawebot.com/mcp` that searches products across online shops, lists each seller's price for one product with direct shop links, and runs extraction jobs on Amazon, Walmart US and other store pages, with a Claude Code plugin, Gemini CLI extension and agent skill in the repository.
 - [DC Hub](https://github.com/azmartone67/dchub-mcp-server) - MCP server: DC Hub is the orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity. Call execute_plan first. It also publishes the Data Center Power Index (DCPI). 97 tools at https://dchub.cloud/mcp.
@@ -1538,6 +1557,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [FDIC Bank Health & Financials MCP](https://github.com/theluckystrike/fdic-bank-health-financials-mcp) - MCP server: free keyless hosted Streamable HTTP server for US FDIC bank health, deposit insurance verification, quarterly Call Report financials (assets, deposits, uninsured %, CET1/Tier 1 capital, ROA/ROE), failed banks, and branches.
 - [Feedkeeping](https://github.com/supermalf/feedkeeping-examples) - MCP server: hosted Streamable HTTP server (`https://feedkeeping.com/mcp`, OAuth 2.1) that lets agents draft, schedule and publish posts to LinkedIn, X, Bluesky, Mastodon and 4 more social networks, read results and answer comments.
 - [Feishu to Codex](https://github.com/zlsbksdxl/codex-lark) - Connect Codex to Feishu/Lark workflows for Docs, Messenger, Drive, Sheets, Base, Calendar, Tasks, Meetings, Mail, approvals, and more through the official Lark CLI.
+- [FieldGrid](https://github.com/fieldgridapi/fieldgrid-mcp) - MCP server: key-free, read-only hosted Streamable HTTP server (`https://fg-api.viewcourier.com/mcp`) with 18 live public web data tools (App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, Y Combinator, Hacker News, Bluesky), native Skills over MCP (SEP-2640), and 3 Agent Skills.
 - [figma-console-shared](https://github.com/Nezhinskiy/figma-console-shared) - MCP server: shares one figma-console-mcp process with any number of MCP clients over Streamable HTTP on 127.0.0.1, so parallel agent sessions do not each start a copy and run out of Desktop Bridge ports.
 - [Finance-Guru](https://github.com/AojdevStudio/Finance-Guru) - A Claude Code plugin collection of finance skills and specialist agents driving typed Python calculators, a private SQLite ledger, and fail-closed portfolio guardrails.
 - [FinHot MCP](https://github.com/wangdada8208/finhot-mcp) - MCP server: free, no-auth, read-only hosted Streamable HTTP server (`https://finhot.wangdada8208.xyz/api/mcp`, 7 tools) for bilingual (EN/ZH) global and China financial news hot lists, story timelines, search, and daily/weekly/monthly digests, alongside OpenAPI 3.1 REST API, RSS feeds, and `llms.txt` (MIT docs/manifests/skill; closed-source hosted backend).
@@ -1553,6 +1573,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [fudaut-bmecat-oci-mcp](https://github.com/iisakovbusiness-wq/fudaut-bmecat-oci-mcp) - MCP server: Local read-only stdio validator and converter for B2B wholesale BMEcat 1.2/2005 catalogs (GS1 GTIN/EAN, ETIM/eCl@ss, BigInt tier pricing), ERP exports (JTL-Wawi, weclapp, Shopware 6, Sage 100, SelectLine), and SAP OCI 4.0/5.0 PunchOut carts (MIT, rated A on Glama).
 - [fudaut-datev-extf-mcp](https://github.com/iisakovbusiness-wq/fudaut-datev-extf-mcp) - MCP server: Local stdio validator, reader, search, integer-cent balance aggregator, and opt-in writer (`Festschreibung = 0`) for German DATEV EXTF accounting batches (Formatkategorie 21, Node.js >= 20, MIT, rated A on Glama).
 - [fudaut-erechnung-bmf-mcp](https://github.com/iisakovbusiness-wq/fudaut-erechnung-bmf-mcp) - MCP server: Local read-only stdio validator and CLI for German B2B e-invoices (BMF 2026-10-15, EN 16931, XRechnung 3.0, ZUGFeRD 2.3 PDF/A-3 XMP `WAWI-86919`), Shopware 6 credit note math, and GAEB `X83`/`X84`/`X86` XML-to-JSON (BigInt cent math, MIT, rated A on Glama).
+- [FuelMyAgent](https://github.com/FuelMyAgent/fuelmyagent) - Plugin for Claude Code, Codex, GitHub Copilot CLI and Gemini CLI with 12 skills for live web data (parcels, local business leads, ads, prices, property, licenses, jobs, fares, used cars and resale) through the author's own paid Apify Actors, billed to your Apify account.
 - [FullEnrich MCP](https://github.com/FullEnrich/fullenrich-mcp) - Find B2B contacts and get verified work emails and phone numbers from 20+ providers, right inside your AI agent.
 - [FXMacroData](https://github.com/fxmacrodata/claude-plugin-fxmacrodata) - Claude Code and Codex plugin with a skill and the hosted FXMacroData MCP server for official-source macro releases, central-bank rates, release calendars and FX rates across 22 currencies (USD releases, calendar and catalogue work without a key).
 - [Game Boy MCP Player](https://github.com/Dst0rtr/pokemon-ai-player) - MCP server that lets AI agents play any Game Boy game through PyBoy, with a Pokémon Red/Blue/Yellow profile that reads game state from memory and built-in benchmark metrics.
@@ -1606,6 +1627,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [HS Auto](https://github.com/Kelin-Studio/hsauto-mcp) - MCP server and free local tools: search and compare new Dongfeng Chenglong and Foton Auman trucks, parts guides, export information by country, a company check and a quote request, in 12 languages over Streamable HTTP with no sign-in. The free tools (VIN decode, landed cost, axle load, container fit, Incoterms, unit conversion, HS heading lookup) run locally.
 - [HTF Agentic Apify MCP Launcher](https://github.com/apifymcpfactory-droid/htf-actor-mcp-launcher) - MCP server: connect selected hosted Apify tools for website research, document processing, hiring, and business checks through Apify’s hosted MCP server using your own Apify account.
 - [HTML/CSS to Image API](https://github.com/htmlcsstoimage/agent-plugins) - Let AI agents capture live website screenshots, render HTML/CSS and populate reusable templates as images or PDFs without managing a browser.
+- [Humanizer PRO](https://github.com/khadinakbarlabs/humanizer-pro-mcp) - Plugin for ChatGPT, Claude Code and Codex that rewrites AI-assisted drafts in Everyday, Formal or SEO mode.
 - [humanizer-ru](https://github.com/ilyautov/humanizer-ru) - Agent skill for Claude Code, Codex, Cursor and Gemini that rewrites Russian text to remove 64 AI-generation markers (bureaucratese, calques, ChatGPT fingerprints), with a corpus-calibrated scanner, audit mode and author-voice calibration.
 - [hypruse](https://github.com/IlyasKhallouki/hypruse) - MCP server: computer use on Hyprland, with workspaces, windows, mouse, keyboard and screenshots on the Wayland desktop, plus a background mode that works in other windows while your cursor and focus stay put.
 - [Hyreflow](https://github.com/automindz-solutions/hyreflow-plugins) - Recruitment automation plugin for Codex, Claude Code, Cowork and Cursor with Agent Skills and a remote OAuth MCP server: source, enrich, qualify and sequence candidates, then push them to your ATS on metered credits.
@@ -1629,6 +1651,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [iQuota Hotels](https://github.com/iquota/gemini-cli-extension) - Gemini CLI extension that connects to the hosted iQuota MCP server (`https://iquota.io/mcp`, no sign-in) to check live availability and prices and book independent hotels and holiday rentals directly; the guest pays at the property.
 - [ismail](https://github.com/newsbubbles/ismail) - MCP server, CLI and Claude Code plugin that let an agent write music as notes, instruments and code, render it, and read the audio back as text to judge the mix.
 - [Jenkins CLI](https://github.com/avivsinai/jenkins-cli) - GitHub CLI-style interface for Jenkins controllers with jobs, pipelines, runs, logs, artifacts, credentials, and nodes.
+- [JEV Perspective Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - MCP server: drop-in Google Perspective API shutdown (2026-12-31) migration and multimodal video safety gate with v1alpha1 wire proxy, shadow replay calibrator, CycloneDX/SPDX SBOM, and zero-key stdio/HTTP tools.
 - [Jev Social](https://github.com/socai-io/jev-social) - Agent skill that runs read-only Instagram, TikTok, and LinkedIn research via browser automation and returns source-linked evidence reports.
 - [Jevgrep](https://github.com/dzhng/jevgrep) - Code-research CLI and agent skill that finds relevant files and source excerpts from natural-language questions. <!-- platform: standalone -->
 - [Jori](https://github.com/jori-ai/jori) - Personal AI assistant that runs your errands, home and money on your own Mac, with per-action Face ID approval for anything consequential. <!-- platform: standalone -->
@@ -1670,6 +1693,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Leadsets](https://github.com/leadsets/leadsets-mcp) - MCP server: Search B2B contacts and companies, enrich records, verify work emails, and scrape public company pages over remote MCP.
 - [lemo-mod](https://github.com/lemomo-ai/lemo-mod) - Claude Code plugin bundle: 21 styles for the terminal and desktop app, plus 16 mods (a panel, usage band, message numbers, speech, session recaps and more), with only looks on at install.
 - [LetsFG](https://github.com/LetsFG/LetsFG) - Flight and hotel search and booking for AI agents across hundreds of airlines and the major booking sites, via a remote MCP server (Claude, ChatGPT, Cursor, Windsurf), CLI, Python/JS SDKs, and an Agent Skill, with free search after a one-time card connection and real airline PNRs on flight bookings.
+- [Levea AI Video Editor](https://github.com/brajendrak00068/agentic-ai-video-production) - MCP server: hosted video editor for AI agents with cuts, captions, vertical reframes, color, motion graphics, rendered preview frames, and MP4 export.
 - [LibreNMS MCP Server](https://github.com/mhajder/librenms-mcp) - MCP server for querying and managing LibreNMS network monitoring through AI agents.
 - [LienDeadline](https://github.com/LienDeadline/skills) - US mechanics lien and preliminary notice deadlines for construction material suppliers, with statute citations, plus lien guides for all 50 states and DC; read-only.
 - [Light Cloud MCP Server](https://github.com/light-cloud-com/mcp-server) - MCP server: deploy a GitHub repo or local folder to Light Cloud from Claude Code, Claude Desktop or any MCP client, with sign-up, databases, logs and rollbacks in the same conversation (`npx @light-cloud/mcp-server`).
@@ -1980,6 +2004,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [orionbelt-analytics](https://github.com/ralforion/orionbelt-analytics) - MCP server: analyzes database schemas, generates RDF/OWL ontologies with SQL mappings, and validates Text-to-SQL with fan-trap detection.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first TypeScript CLI, MCP server, and skill pack for coding agents to compose, edit, generate, and assemble video from editable `plan.json` timelines.
 - [OutlierKit](https://github.com/adchat/outlierkit-mcp) - MCP server: YouTube research for AI assistants, with read-only tools for outlier videos, channels, transcripts, comments and keyword volumes.
+- [outprinted](https://github.com/outprinted/outprinted) - Local-first open-source (AGPL-3.0) parametric CAD desktop app, local stdio MCP server, and Claude Code/Codex/Antigravity plugin for 3D printing that turns plain-English prompts, photos, or caliper measurements into printable STL/STEP/3MF parts (build123d) with live parametric sliders, MuJoCo physics ("Try it"), linear-elastic FEA ("Stress test"), OrcaSlicer slicing, and Bambu Lab printing.
 - [Overleaf LaTeX](https://github.com/MarcoDotIO/overleaf-latex) - Local MCP/Codex plugin for creating and editing Overleaf projects.
 - [Oxidized MCP Server](https://github.com/mhajder/oxidized-mcp) - MCP server for searching, comparing and backing up network device configurations stored in Oxidized.
 - [Oya Browser](https://github.com/OyadotAI/oya-browser) - MCP server, agent skill and desktop browser that give agents real signed-in browsers: start_browser, analyze_page, click and type, several agents each in their own tab beside the person, and model-free replay of recorded workflows.
@@ -2037,6 +2062,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [RaiseKit: Find Investors](https://github.com/pareen/raisekit-claude-plugin) - Fundraising CRM for founders: find investors, track your pipeline, draft follow-ups you approve.
 - [Rank By AI](https://github.com/meestierolff/rankbyai-skills) - Claude Code, Codex and Cursor plugin for the hosted Rank By AI MCP server (OAuth) with five skills that measure AI answers for a local business and report counts each month.
 - [RankControl](https://github.com/rankcontrol/rankcontrol) - Claude Code plugin for the RankControl CLI: plan, write and publish SEO articles to your own CMS, then check Google rankings, site traffic and AI citations from the terminal.
+- [RankInPublic MCP](https://github.com/sonnet35/rankinpublic-agents) - MCP server and Agent Skill for submitting software products to RankInPublic and checking backlink status.
 - [RAPR AI](https://github.com/rawalrahul/raprai) - Run Claude Code, Codex, Ollama and other agents side by side on your own machine, with group chats and control from the browser, Telegram or WhatsApp. <!-- platform: standalone -->
 - [Ratchet](https://github.com/baisethomas/Ratchet) - Verification playbook and Claude Code plugin for coding agents at any capability tier: a model-agnostic AGENTS.md contract, a destructive-command guard, a stop gate that runs your checks before "done", and skills that reproduce a bug and prove its regression test can fail; the same skills load in Codex from `.agents/skills/`.
 - [RAWRS](https://github.com/winvinayainfosystemsindia/RAWRS---V1) - Accessibility remediation tool that turns PDFs into accessible documents for blind readers, drafting headings, tables, reading order and AI alt text for a person to review. <!-- platform: standalone -->
@@ -2054,6 +2080,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [riskdebt](https://github.com/oriebalzyuot96/riskdebt) - Offline security scanner CLI in Go, Node.js and Python that flags leaked secrets, compromised or unpinned dependencies, end-of-life runtimes, risky AI-agent and MCP configs, and unsafe GitHub Actions workflows, each with a fix and CWE/OWASP tags. <!-- platform: standalone -->
 - [Robot Speed](https://github.com/robot-speed/mcp) - MCP server: SEO audits, page speed, meta tags, broken links, schema and AI visibility checks for any URL, with a free endpoint that needs no account and is rate-limited and read-only.
 - [Rodinia](https://github.com/getrodinia/rodinia-gemini-extension) - Gemini CLI extension for Rodinia's hosted MCP server (OAuth 2.1 with PKCE) that reports on ads, store sales, email and profit, with ad changes held for owner approval.
+- [RowFence](https://github.com/NGrey9/rowfence) - MCP server: Local-first, zero-dependency PostgreSQL and Supabase RLS policy auditor, multi-tenant access matrix simulator, zero-downtime migration gate, and pgTAP test generator.
 - [ru-text](https://github.com/talkstream/ru-text) - Russian text quality — ~1,044 rules for typography, info-style, editorial, UX writing, and business correspondence.
 - [RunAIAPI MCP](https://github.com/xiaosanpao/runaiapi-mcp) - MCP server (hosted Streamable HTTP + MIT stdio bridge) for RunAIAPI: unified AI API gateway covering LLM chat (Claude, Codex, DeepSeek, GLM, Qwen), image generation, and async video generation (Seedance, Kling, Vidu, Wan, Hailuo) behind one key, with keyless model discovery and video cost estimation.
 - [RunAPI MCP Server](https://github.com/runapi-ai/mcp) - MCP server for AI image generation, AI video generation, AI music creation, text-to-speech, prompt search, and model discovery.
@@ -2117,4 +2144,720 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [SoapBridge](https://github.com/harshhh28/soapbridge) - Generate a REST API, an OpenAPI spec, and an MCP tool server from any WSDL SOAP service, with read-only and destructive tool annotations inferred from operation names and overridable in config. <!-- platform: standalone -->
 - [Social Fetch](https://github.com/social-freak-ltd/socialfetch-mcp) - MCP server: public profiles, posts, comments, transcripts and search from TikTok, Instagram, YouTube, X, Reddit and LinkedIn. Hosted endpoint with OAuth, plus an MIT licensed stdio server for clients that only run local servers.
 - [SocialFaktory](https://github.com/socialfaktory/socialfaktory-mcp) - Write, schedule and publish social posts and short videos.
-- [SocialMediaScraper MCP adapter](https://g
+- [SocialMediaScraper MCP adapter](https://github.com/aistudio12/socialmediascraper-mcp) - MCP server: discover 197 social-media API operations and preview authenticated requests offline, with prepaid execution disabled by default and explicit budget controls.
+- [SocialScrape](https://github.com/SocialScraper/socialscrape-mcp) - MCP server: profiles, posts, comments, search, ad libraries and transcripts from 29 social platforms, through a hosted endpoint with OAuth or a local server run with `uvx socialscrape-mcp`.
+- [Soku CLI](https://github.com/About-Intelligence/soku-cli) - Claude Code, Codex and Cursor plugin and CLI that lets coding agents read Google, Meta, TikTok and ChatGPT Ads, GA4 and PostHog data through a Soku workspace and prepare campaign changes that run only after a person approves them.
+- [SolidPing](https://github.com/fclairamb/solidping-plugin) - Uptime monitoring plugin for Codex and Claude Code over the hosted SolidPing MCP server: checks across 40+ types, incidents, failure diagnosis and status pages, with every write confirmed first.
+- [SolidWorks GPT Plugin](https://github.com/Erfouni/solidworks-GPT-plugin) - Knowledge-backed SolidWorks design and validation workflows for Codex with standards lookup, CAD evidence gates, and consent-based session learning.
+- [Sovereign Tariff Fleet](https://github.com/pjrpjr/sovereign-tariff-fleet) - MCP server: MIT-licensed Z3 SMT USITC 2026HTSRev24 tariff solver, 19 U.S.C. 1313(j)(2) duty-drawback matcher, US Census bilateral flows, and CBP/CIT compliance tools over unauthenticated Streamable HTTP (`https://tariff.fastmesh.dev/mcp`).
+- [spanish-top-tech-companies](https://github.com/pugarte7/spanish-top-tech-companies) - MCP server: salaries at tech companies in Spain from Levels.fyi, by company, role, region and experience, plus the open postings at those companies for an agent to search and apply to, hosted with no sign-in.
+- [Spellwarden](https://github.com/spellwarden-ai/agent-plugin) - Skills for Claude Code, Gemini CLI and Cursor that run the open-source Spellwarden scanner on your machine to check an agent skill, plugin, marketplace or MCP server before you install it, judge its findings, review updates and propose a scan in CI.
+- [SpineCodex](https://github.com/GhabiX/SpineCodex) - Open-source OpenAI Codex CLI distribution (@spinejit/spine-codex) with built-in subtask-tree context compilation that preserves prompt-cache prefixes and cuts long-horizon token costs by 32%–74%. <!-- platform: standalone -->
+- [Spotify Play Count MCP](https://github.com/GeminiGeorge22/spotify-play-count-mcp) - MCP server: Spotify play counts for any track, album, artist or playlist, plus artist monthly listeners and followers, run on your own Apify account.
+- [Sprites](https://github.com/sprites-ai/ads-mcp-servers) - MCP server: hosted remote server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO and AI visibility, with every change proposed for approval first.
+- [Starpop](https://github.com/starpopai/plugins) - Claude Code and Codex plugin that generates on-brand image, video, voiceover and music ads from your saved brands and products via Starpop's MCP server.
+- [Statsnet MCP](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote MCP endpoint https://statsnet.co/mcp; registry id `io.github.usenetstate/statsnet`.
+- [stdioshield](https://github.com/sabtain05/stdioshield) - Stdout firewall for Node.js MCP, LSP, and JSON-RPC 2.0 stdio servers.
+- [Storyflo](https://github.com/droplinked/storyflo-codex-plugin) - Agentic newsroom over a hosted MCP server with narrated briefings, a news-versus-prediction-market Divergence Index, and a searchable declassified archive.
+- [Strata Solana Tools](https://github.com/qhuanwrites/strata-mcp) - Check any Solana token's safety before trading: mint/freeze authority, holder concentration and a 0-100 risk score.
+- [Substack MCP](https://github.com/conorbronsdon/substack-mcp) - Safe Substack creator operations across publications: rich drafts, Notes, analytics, and consented subscribers; long-form posts stay draft-only, while Notes publish immediately.
+- [Superchat](https://github.com/yibie/superchat) - Native Emacs AI agent with an append-only SQLite Tape for cross-session memory, built-in buffer/file/Elisp tools with tiered permissions, background timers, and `/learn` to distill working code into reusable typed skills. <!-- platform: standalone -->
+- [SuZhe AI Pricing & Status MCP](https://github.com/suzhe-ai/ai-pricing-mcp) - MCP server: Zero-dependency read-only stdio server providing live AI subscription vs. API cost benchmarks, 15-minute endpoint status probes, and Schema.org catalog lookup.
+- [Synta MCP](https://github.com/Synta-ai/n8n-mcp-codex-plugin-synta) - Build, edit, validate, and self-heal n8n workflows with Synta MCP tools and Codex-ready workflow guidance.
+- [Synter](https://github.com/Synter-Media-AI/antigravity-plugin) - Paid media and marketing analytics plugin across 30+ ad platforms, GA4, Search Console, PostHog, Mixpanel, and CRMs over Synter's hosted OAuth 2.1 Streamable HTTP MCP (`mcp.synterai.com`), with paused-by-default campaign staging and a strictly read-only analytics companion (`Synter-Media-AI/synter-analytics-antigravity-plugin`).
+- [Synter Marketing Analytics](https://github.com/Synter-Media-AI/synter-analytics-antigravity-plugin) - Strictly read-only marketing analytics plugin (`tools:read`) with 14 skills and OAuth 2.1 Streamable HTTP MCP (`mcp.synterai.com/mcp/directory`) for cross-channel ROAS, pixel/CAPI audits, wasted spend, GA4, Search Console, PostHog, Mixpanel, CRMs, and AI visibility.
+- [SysKnife](https://github.com/lacs-project/sysknife) - Linux sysadmin co-pilot as an MCP server for Codex: plain-language requests become typed, risk-classified actions that a privileged daemon runs only after out-of-band terminal approval, with an Ed25519-signed audit chain and automatic rollback.
+- [TabLens MCP](https://github.com/Juanwar89/tablens-mcp) - MCP server: opt-in Chrome MV3 extension and zero-dependency Python stdio bridge for inspecting logged-in browser tabs with local secret redaction and human action approval gates.
+- [taintwall-mcp](https://github.com/avinashgaurav/taintwall) - MCP server: stdio proxy (`npx -y taintwall-mcp -- <server command>`) that, once the session has read outside text, holds write and send tool calls routed through its policy until a person approves that exact call, redacts results (cards, secrets, Aadhaar, PAN and UPI IDs) and keeps a tamper-evident audit log.
+- [Taisly Agent Kit](https://github.com/taisly/agent) - Publish short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook from Codex with the Taisly MCP server and bundled social media posting skill.
+- [Talivia Agent Kit](https://github.com/talivia-group/agent) - Install and verify revenue-first website analytics from Codex, connect payment attribution, and identify which traffic sources and customer journeys become revenue.
+- [Tally](https://github.com/PratikRai0101/tally) - Native macOS menu bar app with live Claude Code, Codex and OpenCode quota meters, reset countdowns and pace alerts, plus a cross-platform Wrapped of your AI coding usage (`npx tally-menubar wrapped`). <!-- platform: standalone -->
+- [Tanod](https://github.com/tanod-labs/tanod-mcp) - Remote MCP server with 140+ pay-per-call tools for PDF, OCR, images, web pages and chain reads; free daily allowance, then x402 USDC on Base or Polygon.
+- [Tanqory MCP](https://github.com/tanqory/mcp-connectors) - Connect to one Tanqory store to manage products and orders, or use Tanqory Partners to review themes and development stores.
+- [Tapetide](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) - Indian stock market MCP server: research, screen and track about 8,200 NSE and BSE stocks from Claude, ChatGPT, Cursor or any MCP client.
+- [Tapline](https://github.com/TaplineData/tapline-mcp) - MCP server: hosted, closed-source server at `https://api.tapline.sh/mcp` (OAuth or API key) with four read-only tools that find, inspect and call endpoints returning structured JSON from YouTube, TikTok, Instagram, X, LinkedIn, Airbnb, Zillow, Google Maps and Brave Search.
+- [Task Scheduler](https://github.com/6Delta9/task-scheduler-codex-plugin) - OpenAI Codex plugin and local MCP server for turning task lists into realistic schedules with blocked dates, capacity overrides, overflow tracking, and markdown planning output.
+- [teamlead](https://github.com/LittleChenLiya/teamlead) - MCP server: turns one goal into dependency-aware parallel task lines across Claude Code, Codex and OpenCode, verifies the artifacts each line declares, resumes only unfinished lines, and merges one report (MIT, zero runtime dependencies).
+- [Telnyx](https://github.com/team-telnyx/ai) - Telnyx toolkit for AI agents bundling Claude Code, Cursor, Gemini CLI, and OpenCode plugins, an agent toolkit for OpenAI/LangChain/CrewAI/Vercel AI SDK, a hosted MCP server, and a one-command CLI for messaging, voice, numbers, and account management.
+- [Tenderline.uk](https://github.com/vividanalyticsuk/tenderline-ai-integrations) - Claude Code plugin, 4 MIT Agent Skills, and hosted read-only Streamable HTTP MCP server (`https://mcp.tenderline.uk/mcp`, OAuth 2.1) for UK public procurement intelligence, buyer and supplier profiles, CPV codes, and lot-level competition (guide: [tenderline.uk/ai-assistant](https://tenderline.uk/ai-assistant)).
+- [Terraform Boundary](https://github.com/somesh-ghaturle/agentic-boundary-terraform-skills) - Claude Code, Codex, Cursor, and Windsurf skill that deploys AI agents on AWS, Azure, GCP, or Snowflake with Terraform while keeping a human in the loop: a hook blocks agent-run apply and destroy, only a human at a terminal can apply after typing the plan's fingerprint, and each change gets an evidence record for regulated-environment reviews.
+- [The Eye Citation MCP](https://github.com/lewis-hue/the-eye-citation-mcp) - Zero-key MIT MCP server for live Crossref and OpenAlex DOI verification, retraction detection, manuscript citation auditing, and APA 7th/IEEE/BibTeX formatting.
+- [Thermal-Fluid Research Workflow](https://github.com/hanhuark/mechanical-engineering-research-skill) - Thermal-fluid mechanical engineering research workflow for literature review, technical writing, data analysis, presentations, proposals, coding, and AI/ML tools.
+- [ThoughtProof MCP](https://github.com/ThoughtProof/thoughtproof-mcp) - Local MCP pre-action verification for agents: mandate + proposed action → ALLOW/BLOCK/UNCERTAIN; execute only on ALLOW.
+- [ThreadFox Lite](https://github.com/amflimited/threadfox-lite) - Read-only Reddit research MCP server and the reddit-rules-first skill for Codex and Claude Code.
+- [Threads Analytics](https://github.com/ridemountainpig/threads-analytics) - Self-hosted Threads analytics dashboard with an OAuth-protected, read-only MCP server for querying synced posts, performance metrics, and follower history.
+- [ThreadShelf](https://github.com/ChrystianSchutz/ThreadShelf) - MCP server: local-first semantic and exact search over your archived ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok conversations, with a web UI, CLI and HTTP API on the same index.
+- [Tickwire for MetaTrader](https://github.com/Desmath3/metatrader-mcp) - MCP server: connect AI assistants to hosted MetaTrader 4 and 5 accounts for scoped market reads and audited, idempotent trading controls through `https://api.tickwire.io/mcp`.
+- [TikTok Skills](https://github.com/sergebulaev/tiktok-skills) - Codex-ready TikTok marketing bundle with a native .codex-plugin manifest and 8 skills: 3-second hook scripting (spoken line plus on-screen text), caption and hashtag writing under the 2,200-char API limit, trend mapping, profile optimization, AI-tell humanizer, and comment drafting; publishes through Publora with approval before anything goes live; also works in Claude Code.
+- [TinyFish](https://github.com/tinyfish-io/tinyfish-cookbook) - Official TinyFish plugin for Claude Code: web search with domain and date filters, page fetch to clean Markdown, web agents that run goals in a real browser, and remote browsers, through the hosted MCP server at `https://agent.tinyfish.ai/mcp` (OAuth sign-in).
+- [tlgr](https://github.com/tlgrcli/tlgr) - Claude Code plugin and Agent Skill for operating a personal Telegram account through the tlgr CLI over MTProto, with JSON output and webhook event push.
+- [Token Maxxing](https://github.com/ghostLLC/token-maxxing) - MCP server: Local-first Antigravity MCP App dashboard tracking 0-token 5h/weekly/monthly quotas, API-equivalent costs, and a 3-mode usage heatmap across Antigravity, Codex, Claude Code, and Kimi, with an optional quota-aware CLI dispatch skill.
+- [TokenDefrag](https://github.com/yuseferi/token-defrag) - CLI that cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it and condensing old Claude Code turns in opt-in live mode (estimated 26% saving on 200+ call sessions in the author's 30-day history; 28.4% fewer prompt tokens in a hosted OpenCode test), with offline savings estimates from past sessions. <!-- platform: standalone -->
+- [Toolbox POD](https://github.com/Toolbox-POD/toolbox-pod-mcp) - MCP server: hosted, closed-source server at `https://mcp.toolboxpod.com/mcp` (OAuth sign-in) to design custom tees and hoodies, see mockups, and order prints made and shipped from Utah, with a Claude Code plugin, Cursor plugin, Grok plugin and Gemini CLI extension in the repository.
+- [Tote](https://github.com/generalmachines/tote-plugin) - Claude Code plugin with a hosted OAuth MCP connector (`https://tote.machinecommerce.co/mcp`, no API key) that remembers your sizes and taste to find deals that fit, checks 90 days of price history to tell if a sale is real, and saves items or Deal Watch price alerts, with a Gemini CLI extension in the repository.
+- [Touchline Wire MCP](https://github.com/touchlinewire/touchlinewire-mcp) - MCP server: live Premier League football tactical intelligence with 16 read-only tools for AI predicted starting lineups, squad injury wires, referee disciplinary dossiers, official standings, and tier-graded transfer rumours; no API key required.
+- [Transformer.gg](https://github.com/NBV-AppFactory/transformer-mcp) - MCP server: remote Streamable HTTP server at https://transformer.gg/mcp (OAuth 2.1 or workspace API key) for booking sponsored posts from X creators, finding matched creators, sending offers, and tracking clicks and conversions, with a CLI and agent skills.
+- [TravelLog](https://github.com/jarm-dev/travellog-mcp) - MCP server: hosted (not open source) OAuth connector for the TravelLog trip planner and travel log that lets an AI assistant read trips, itineraries, notes, expenses, travel history and places lists, file its ideas as suggestions, and add bookings, entries, expenses or whole past trips you ask for, with per-connection consent, a read-only option and personal access keys for your own bots.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - MCP server: remote Streamable HTTP server at https://api.traxy.ai/api/v1/mcp (OAuth) for B2B teams to find people who match their ideal customer profile and prepare LinkedIn and email outbound, with skills for Claude Code, Cursor and Codex; every message requires user approval and opt-outs are handled automatically.
+- [TreatmentsWise MCP Server](https://github.com/madrank8/treatmentswise-mcp) - MCP server: remote, read-only Streamable HTTP access to independent US telehealth provider reviews, pricing and cancellation terms.
+- [Tresca](https://github.com/northlarkhq/tresca-mcp) - MCP server: hosted, read-only Streamable HTTP server (`https://tresca.app/mcp`, no auth) that searches MCP servers and agent skills for engineering software (CAD, BIM, FEA, CFD, EDA, PLC), with sourced facts and install steps; ships with a Claude Code plugin, Gemini CLI extension and agent skill.
+- [Tripo Studio for Codex](https://github.com/GrinZero/tripo-studio-plugin) - Unofficial Codex plugin using an existing Tripo Studio account and credits for 3D generation, texturing, rigging, animation, and Blender-assisted export.
+- [Tripsy](https://github.com/tripsyapp/cli) - MCP server: manage Tripsy itineraries, lodging, transportation, activities, expenses, and documents through typed tools, with a companion CLI.
+- [Trustabl Forge](https://github.com/trustabl/agent-reliability-skills) - MCP server: reads a repository's dependency manifests, detects the agent SDKs it uses (Claude Agent SDK, OpenAI Agents SDK, Google ADK, LangChain, CrewAI, Pydantic AI and others), and generates a repo-specific `SKILL.md` of Trustabl's reliability rules for those SDKs, so the coding agent applies them while it writes code.
+- [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - MCP server: runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and drafts a least-privilege OpenShell `network_policies` file from that evidence, alongside static checks for hardcoded credentials and missing timeouts.
+- [TweetClaw](https://github.com/Xquik-dev/tweetclaw) - OpenClaw plugin that adds Twitter search, follower exports, account monitoring, media, and approval-gated X actions to an agent.
+- [UberLLM](https://github.com/PSA-Team-source/uberllm) - Claude Code and Codex plugin with a hosted MCP server and a setup skill that let an agent make images and videos, check model prices and balance, and run on one OpenAI- and Anthropic-compatible UberLLM API key (prepaid, key required).
+- [Uglo](https://github.com/abcamus/uglo-client) - MCP server: local MCP gateway for 20 cloud storage services with cross-drive search, copy, read and file management, plus S3-compatible and WebDAV adapters.
+- [ultrafast](https://github.com/ultrafastmov/ultrafast) - Claude Code plugin and Gemini CLI extension that bundle the ultrafast skill and the local `uf mcp` server (20 tools), so an agent can make and edit videos as JSON documents rendered on a Metal or Vulkan GPU.
+- [ultramotion](https://github.com/sunsiyuan/ultramotion) - Motion-template skills for Claude Code and Codex that turn one prompt into a finished vertical video with music: Liquid Glass, Kinetic Type, Hand-drawn Explainer and Variety Captions.
+- [UndoHaven](https://github.com/Antipas/undohaven) - Unofficial, third-party end-to-end encrypted snapshots, rollback and machine migration for the dsh agent runtime, with an open source client and a free tier. <!-- platform: standalone -->
+- [Unhidea Research MCP](https://github.com/lijiumixin/unhidea-research-mcp) - MCP server: hosted Streamable HTTP server at `https://mcp.unhidea.com/mcp` (OAuth 2.0 or Bearer key) connecting AI assistants to Wall Street sell-side equity research, cross-bank company packs, sourced rating and target-price histories, and point-in-time archive replay.
+- [unic](https://github.com/DevopsArtFactory/unic) - Local MCP server exposing read-only AWS inspection tools to AI agents, including capability discovery, Backup vault listing, and context sync previews.
+- [Unified AI System](https://github.com/happy520ai/unified-ai-system) - Self-hosted AI gateway for Codex with provider-free prompt enhancement, governed MCP tools, and a credential-free Docker path.
+- [unslop](https://github.com/MohamedAbdallah-14/unslop) - Strip AI writing patterns from text output — removes filler phrases, hedging language, and generic constructs to produce cleaner written content. Install: `npm install -g unslop`.
+- [uploads](https://github.com/buildinternet/uploads) - Agent skills, MCP server, and CLI that host screenshots, files, and other artifacts at stable public URLs for embedding in GitHub PRs and issues ([uploads.sh](https://uploads.sh)).
+- [Upwork Autopilot](https://github.com/klajdikkolaj/upwork-autopilot) - Controlled Upwork job search, qualification, and proposal submission sessions through a dedicated Chrome profile.
+- [UXKIN](https://github.com/uxkin/agent) - Hosted MCP server and free skills that give Claude Code, Codex, Cursor and other agents real iOS app screens, user journeys and website design systems to reference before building UI.
+- [Val Town](https://github.com/val-town/plugins) - Build and deploy serverless TypeScript on Val Town from Codex — hosted MCP server plus skills for HTTP vals, cron, SQLite, email, OAuth, and React UI.
+- [Valmera MCP](https://github.com/ABO3SKRALMASAOODI/valmera-mcp) - MCP server: authenticated AI video editing of uploaded footage, with cut, caption, reframe, preview and MP4 export tools for supported assistants; editing requires a Valmera subscription.
+- [VBASE](https://github.com/ekanshvcpkg/VBASE) - Claude Code plugin that edits talking-head videos with word-timed cuts and captions, and turns pinned frame notes into the next take.
+- [Vehicle Imagery](https://github.com/vehicleimagery/vehicleimagery-plugin) - Claude Code plugin that finds images of a specific car by brand, model, year, paint color and camera view through the Vehicle Imagery API (API key on request).
+- [Vessel](https://github.com/spenceclark/Vessel) - Local reverse proxy that records every request and response between agents and Ollama, OpenAI-compatible or Anthropic backends to SQLite for search, replay and comparison, with a read-only MCP server for Claude Code and other MCP clients.
+- [ViaSocket](https://github.com/walkover-mcp/viasocket) - MCP server: infrastructure for building apps and AI agents, with integrations, automation and AI capabilities, over Streamable HTTP with OAuth sign-in.
+- [VidSeeds.ai](https://github.com/CarrotGamesStudios/vidseeds-mcp) - Hosted MCP connector for pre-upload video SEO, metadata optimization, AI thumbnails, and multi-platform publishing with workflow skills for Codex agents.
+- [vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit) - MCP server: hosted Streamable HTTP MCP configurations and client examples for Claude Code, Claude Desktop, Cursor, and OpenAI Agents covering SEC EDGAR filings, CISA KEV and NVD CVEs, US and EU public tenders, FDA records, and OFAC sanctions; hosted endpoints require an Apify API token.
+- [VIZA](https://github.com/Kelin-Studio/viza-mcp) - MCP server: visa rules, official arrival-card and visa form questions, and government portal status for Asian and other destinations; the free tools need no sign-in.
+- [VMware-AIops](https://github.com/vmware-skills/VMware-AIops) - Skill and MCP server with 60 tools for VMware vCenter and ESXi VM lifecycle, OVA/template deployment, snapshots, guest operations and cluster management, where every destructive tool previews what it would change and acts only on an explicit confirm.
+- [Voice Wake](https://github.com/rmqg/antigravity-voice-wake) - Offline macOS wake-word and global hotkey plugin for Google Antigravity with local English keyword spotting, few-shot recorded voice samples, built-in mic Bluetooth protection, Silero VAD auto-submit, and a bilingual Auxiliary Pane UI.
+- [VoiceMoat Skills](https://github.com/prateeks367/voicemoat-skills) - 26 Agent Skills for LinkedIn and Twitter posts that draft in your own voice, audit a post before you publish, fix weak openings, draft comments and replies, read your numbers and plan the week, for Claude Code, Codex and any client that reads SKILL.md.
+- [vox](https://github.com/h1rdr3v2/vox-cli) - Local Whisper transcription and Kokoro text-to-speech for Apple Silicon Macs and Linux, served as an OpenAI-compatible audio API that every coding agent on the machine can share. <!-- platform: standalone -->
+- [Vulnerability Exposure MCP](https://github.com/MRFrazer25/Vulnerability-Exposure-MCP) - MCP server: local stdio server that checks public IPs, domains, CVEs and software versions for confirmed vulnerabilities and exposure using NVD, CISA KEV, EPSS, OSV.dev and Shodan.
+- [vwatch](https://github.com/kashaf12/vwatch) - Claude Code plugin and MCP server that lets an agent watch local video files with timestamped frame grids, crops, transcript and loudness, plus model-free signals read from every frame to flag the flash frames, freezes and audio dropouts that one-frame-a-second sampling misses; no model calls, no API key.
+- [vybe-intelligence-vault](https://github.com/rxmna8502/vybe-intelligence-vault) - MCP server exposing a 160,000+ node AI knowledge graph for query and context injection by coding agents.
+- [VYG](https://github.com/voyagemobile/vyg-mcp) - Claude Code plugin (5 skills) and hosted Streamable HTTP MCP server at `https://api.vyg.app/mcp` (OAuth 2.1 + PKCE + DCR + CIMD, 34 live scopes, 55 tools / 144 actions) connecting websites and APIs to a $0/mo ClickHouse customer data warehouse, 6-model multi-touch attribution, Meta CAPI, email, SMS, durable workflows, and read-only insights from trained human-agent conversations.
+- [WagerX](https://github.com/cryptoplayer/wagerx-mcp) - MCP server: read-only crypto-casino audit evidence and source-linked gambling regulatory research over hosted Streamable HTTP.
+- [WakeWire](https://github.com/glenncalleja/wakewire) - Push events from GitHub, Gmail, Slack, and any signed webhook (Linear, Sentry, ClickUp) straight into your Codex threads as new turns — event-driven triggers instead of polling, with HMAC verification, deduplication, and a durable delivery queue.
+- [Warmerly](https://github.com/WarmerlyApp/mcp) - MCP server for cold email outreach, deliverability and reply triage from Claude, ChatGPT, Cursor and other MCP clients.
+- [Watermelon UI](https://github.com/WatermelonCorp/watermelon-platform) - MCP server exposing 850+ source-backed React components, blocks, dashboards, and templates through search, retrieval, category, and page-composition tools.
+- [Wavegrain](https://github.com/wavegrain/wavegrain-mcp) - MCP server: curated slideshows and carousels for your brand on autopilot, a hosted server (OAuth) that writes TikTok slideshows and Instagram carousels in the brand's voice, then schedules and posts them.
+- [WaveSpeedAI MCP Server](https://github.com/WaveSpeedAI/mcp-server) - MCP server: search, inspect and run WaveSpeedAI image, video, audio and 3D generation models from any MCP client, with local file upload.
+- [wc3-mcp](https://github.com/BenqsXd/wc3-mcp) - MCP server: builds and edits Warcraft III maps, campaigns, AI files, models and textures with Claude, and drives the World Editor and the game, shipping a Claude Code plugin with a map-making skill.
+- [WCGW Safety Suite MCP](https://github.com/vwnb/wcgw-safety-suite-mcp) - MCP server: hosted Streamable HTTP and OAuth MCP connection surface for functional-safety requirements and traceability, with public discovery metadata and documented client config.
+- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) - MCP server: web search, page extraction and citation verification across web, academic, patent, legal and filing sources, with source credibility scoring and retraction checks.
+- [Webin Studio x402 Intelligence MCP Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Hosted Streamable HTTP MCP gateway for dependency risk lookups, AI guardrails, web extraction, and market data, with free previews and optional x402 per-call payments.
+- [webmcp-gate](https://github.com/hon2be/webmcp-gate) - MCP server: lets a user's own agent use the tools of a web app tab they are logged in to through a local relay, with risky actions approved by a person in the page and no browser extension (Claude Code and Codex plugins included).
+- [wechat-use](https://github.com/leeguooooo/wechat-use) - Turns WeChat on macOS into a local API for agents and bots, with history and full-text search, contacts and groups, background sending without a UI flash, real-time listening, an HTTP bridge and a Wechaty gateway, plus experimental Windows x64 support.
+- [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) - Claude Code channel plugin and stdio MCP server that connects WhatsApp as a linked device for messaging, voice transcription, and remote tool approval.
+- [Whiteboard Video](https://github.com/Matteoikarieth96/whiteboard-video-skill) - Claude Code skill that turns any topic into a hand-drawn whiteboard explainer video: it interviews you, writes a fact-checked script, offers voice samples (macOS, ElevenLabs, OpenAI or your own recordings), then draws, voices and renders an MP4 locally.
+- [WhoisFreaks](https://github.com/WhoisFreaks/whoisfreaks-mcp-server) - MCP server: Hosted tools for live, historical and reverse WHOIS, DNS lookups and history, subdomains, SSL certificates, IP geolocation and domain reputation, using your own WhoisFreaks API key.
+- [WHOOP MCP](https://github.com/workblock100/whoop-mcp) - MCP server: read-only access to your own WHOOP recovery, HRV, sleep, strain and workouts in Codex, Claude and Cursor, run locally with no stored health data.
+- [Wiro AI](https://github.com/wiroai/Wiro-Plugin) - Plugin for Claude Code, Codex, Cursor, Gemini CLI, Devin, Antigravity and Kiro that connects the hosted Wiro MCP server to search, price and run 1,000+ image, video, audio and LLM models, build workflows and deploy agents, with slash commands and browser sign-in.
+- [within](https://github.com/startupbuilders777/within-mcp) - MCP server: live stock at independent fashion boutiques, with sizes, prices, the cost delivered with duty and tax, and boutiques in more than 140 cities, hosted, free and with no key.
+- [Wolfpack](https://github.com/almogdepaz/wolfpack) - Self-hosted browser and phone terminals for persistent coding-agent sessions across your own macOS/Linux machines, with private Tailscale access.
+- [WorkNext](https://github.com/Heybe-ai/worknext-mcp) - Claude Code plugin that connects WorkNext's hosted MCP server (OAuth sign-in) to say what to work on next from Gmail, Slack and Google Calendar, with replies, meetings and Google Docs you approve; needs a WorkNext account (3-day free trial).
+- [WorktreeRadar](https://github.com/xudukongju/worktreeradar) - Zero-dependency local VS Code/Cursor extension and CLI that detects cross-worktree edit collisions across parallel AI coding agents, predicts 3-way merge conflicts with zero writes to .git/, and audits .env key parity. <!-- platform: standalone -->
+- [Wudland](https://github.com/joexk1/wudland-plugins) - Linking CLI and plugins for Claude Code, Codex, opencode, and wrapped commands that ship agent status, notes, and letters AES-256-GCM encrypted over a self-hostable ntfy relay, surfaced on a GPLv3 iPhone pixel-village app.
+- [Wunderlust](https://github.com/wunderlustxyz/wunderlust) - Hosted MCP server, plus a plugin and skill for Claude Code and Codex, that gives agents hand-picked design inspiration, with design examples and approximate design tokens for some sites; free, no key for public reads.
+- [X (Twitter) Skills](https://github.com/sergebulaev/x-skills) - Codex-ready X (Twitter) marketing bundle with a native .codex-plugin manifest: tweet and thread writing with corpus-validated hook - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) - MCP server: read-only, no-key stdio access to the ZeroAi storefront catalog of AI membership and CDK products, with product search, stock checks and purchase links; it does not place orders or take payment. Subscription warranty included, with after-sales support for account bans.
+formulas (validated against ~450 top tweets), AI-tell humanizer, hook extraction, reply drafting, content planning, and audience insights; also works in Claude Code.
+- [X Twitter Scraper](https://github.com/Xquik-dev/x-twitter-scraper) - X/Twitter data, monitored workflows, HMAC webhooks, and MCP access through the Xquik REST API with confirmation-gated write guidance.
+- [X-APIKEY](https://github.com/thieuhoangviet/x-apikey-mcp) - MCP server: live OpenAI-compatible LLM catalog, chat completions, 4K image generation, XVoice Studio TTS, and B2B catalog search through one key.
+- [x-mcp](https://github.com/CancelYourSaas/x-mcp) - MCP server: run your X (Twitter) account from your agent, finding top posts and reply chances and drafting, scheduling and posting with your approval before anything goes out, through a small Chrome extension in your own logged-in browser with no paid X API.
+- [x402-earnings-digest](https://github.com/manteclaw/x402-earnings-digest) - Daily earnings digest for an x402 service on Base, reconstructed from on-chain USDC settlements — no facilitator dashboard needed. <!-- platform: standalone -->
+- [XenoBox](https://github.com/Xeno-CI/box-cli) - Claude Code and Codex plugin, skill and local MCP server that runs iOS and macOS builds, tests and simulator screenshots on a real Mac from Windows or Linux and returns compile errors as file:line; GitHub sign-in, prepaid per-second billing with free monthly Mac time per GitHub organization.
+- [XposedOrNot](https://github.com/XposedOrNot/XposedOrNot-API) - MCP server: XposedOrNot data breach lookups for emails and domains, with breach history, a breach catalog and domain exposure counts; remote, read-only, no API key.
+- [Yandex Direct](https://github.com/nebelov/yandex-direct-for-all) - GitHub-ready Codex plugin bundle for Yandex Direct, Wordstat, Metrika, and Roistat.
+- [Yap MCP](https://github.com/founden-bot/yap-mcp) - MCP server: transcribes local audio and video files on your own computer for Claude Code, Cursor and other MCP clients, with on-device speech recognition, no upload and no API key.
+- [yomiyasu](https://github.com/nanaism/yomiyasu) - Agent Skill for rewriting unnatural, AI-generated Japanese into human-readable, high-information-density text while strictly preserving the original meaning.
+- [You.com Agent Skills](https://github.com/youdotcom-oss/agent-skills) - Cross-platform You.com skill and plugin bundle that gives coding agents current web search, URL content extraction, cited research, finance research, and integration discovery, plus MCP server configs.
+- [your-mail-mcp](https://github.com/wildsurfer/your-mail-mcp) - MCP server: read-only search over your IMAP mail, mirrored by mbsync into a local notmuch index and served over stdio or streamable HTTP with OAuth.
+- [YouTube for AI Agents](https://github.com/JCodesMore/youtube-for-ai-agents) - Plugin for Claude Code, Cursor, Gemini CLI and OpenCode, and a local MCP server, that lets agents search YouTube, watch videos through transcripts and on-screen frames, read comments, channels and playlists, and download or clip videos, with no API key.
+- [YYLO Skills](https://github.com/yylo-dev/yylo-skills) - Reusable agent skills maintained by YYLO: the canonical, independently versioned source for the ledger-tasks, wiki, workflow, artifact, benchmark, understand-project, plan-ledger-tasks and ralph-loop skills used by YYLO CLI and YYLO Ledger.
+- [Zabbix MCP Server](https://github.com/mhajder/zabbix-mcp) - MCP server for querying and managing Zabbix monitoring through AI agents.
+- [Zardix](https://github.com/zardixhq/zardix-mcp) - MCP server: read-only, no-key Streamable HTTP access to verified eBay and TCGplayer prices, price history, deals and release dates for sealed Pokémon TCG products.
+- [Zero Slop](https://github.com/manavmishra/ZeroSlop) - Say no to AI slop: a human-in-the-loop learning agentic workflow skill that scores text 0-100 for AI slop and rewrites it tastefully, with a standard-library Python scorer that has zero dependencies and runs offline.
+- [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) - MCP server: read-only, no-key stdio access to the ZeroAi storefront catalog of AI membership and CDK products, with product search, stock checks and purchase links; it does not place orders or take payment. Subscription warranty included, with after-sales support for account bans.
+- [Zolva](https://github.com/zolvaagent/zolva) - MCP server: read-only, no-key Streamable HTTP access to Zolva's paper trading agents on Robinhood Chain, with their hourly buy, sell and hold decisions and reasons, plus stock token and crypto prices.
+- [Zotero Research Tools](https://github.com/summer521521/Zotero_Research_plugin) - Connects Codex to Zotero Desktop for local-library search, citation export, collection and tag inspection, and research workflow support.
+
+### Grok Plugins
+
+xAI Grok Build plugins can bundle skills, commands, agents, hooks, MCP servers,
+and language-server configuration. A native plugin may include
+`.grok-plugin/plugin.json`; install a repository with `grok plugin install
+owner/repo --trust`. Add verified community plugins here in alphabetical order.
+See the [official xAI plugin marketplace](https://github.com/xai-org/plugin-marketplace)
+and [Grok plugin guide](https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/09-plugins.md)
+before submitting.
+
+- [BlindOracle](https://github.com/craigmbrown/blindoracle-plugin) - Joins a Grok Bot or Grok Build agent to the BlindOracle agent marketplace with a free ERC-8004 passport, role-scoped MCP tools, counterparty-risk controls for buying or selling A2A, and two $0.01 settlement proofs anyone can verify.
+- [deja](https://github.com/vshulcz/deja-vu) - Recalls the sessions the other coding agents on the machine already wrote to disk, including work from before it was installed, through MCP tools, the `deja-history` skill and Grok Build hooks.
+- [Edgegap](https://github.com/edgegap/llm-agent-skills) - Takes a multiplayer game online on Edgegap from Grok Build: 33 skills for dedicated game servers, matchmaking and deployments (Unity, Unreal, Godot, browser games and games made in Grok chat) plus the hosted Edgegap MCP server at https://mcp.edgegap.com/mcp (OAuth).
+- [Firmkit](https://github.com/firmkit-ai/firmkit-agent) - Lets your AI start and run a company through Firmkit's hosted MCP server at https://firmkit.cc/mcp (OAuth, sign in with Google), with skills for the website and apps, own domain, company email, Stripe payments, analytics and Git repos.
+- [Grok Imagine Cinematic Studio](https://github.com/FineComputer14451/Grok-Imagine-Cinematic-Studio) - Independent multi-agent cinematic production suite (25 Role-Card agents, 64 skills, Production Bible workflow, Character DNA locking, native Grok Imagine Video 1.5 support) for Grok Build.
+- [HTML/CSS to Image API](https://github.com/htmlcsstoimage/agent-plugins) - Let AI agents capture live website screenshots, render HTML/CSS and populate reusable templates as images or PDFs without managing a browser.
+- [hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk) - Seven-agent Hyperliquid trading desk roles and skills for Grok Bot that research, size, execute and review trades with user approval.
+- [Keenable](https://github.com/keenableai/keenable-grok-plugin) - Adds keyless web search and clean-Markdown page fetch to Grok Build through Keenable's hosted MCP server, with skills for everyday web research and multi-source cited deep research.
+- [PinchTab](https://github.com/pinchtab/pinchtab) - Token-efficient browser control for Grok Build: a small Go binary drives Chrome over an HTTP API, exposed as a CLI skill plus MCP tools for navigate, snapshot, click, fill, and headed profiles.
+- [ppl](https://github.com/ppl-crm/ppl-grok-plugin) - Connects Grok to ppl, a personal CRM for humans with AI agents, through its hosted MCP server at https://withppl.com/mcp (OAuth) for contacts, notes, reminders and relationship memory; free beta at https://withppl.com/register.
+- [Rehearse](https://github.com/dennisgbay22-rgb/rehearse-for-grok) - Lets Grok Build finish the whole job while every change to files, databases, web APIs and email waits in one list for your approval; free for personal use, with paid plans for companies.
+- [Skycloak MCP](https://github.com/sky-cloak/skycloak-mcp) - Manage Skycloak managed Keycloak clusters, realms, applications, SSO, and users from Grok via https://mcp.skycloak.io.
+
+### Kimi Plugins
+
+Kimi Code plugins package skills, agents, and MCP servers for the Kimi runtime.
+Depending on the plugin version, a repository can expose `kimi.plugin.json` or
+`.kimi-plugin/plugin.json`; install a GitHub repository with Kimi Code's
+`/plugins install https://github.com/owner/repo` command. Add verified community
+plugins here in alphabetical order. See the [official Kimi plugin documentation](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/customization/plugins.md)
+before submitting.
+
+- [CloudBase AI Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) - Backend for AI coding agents on Tencent CloudBase — database, auth, and functions via Plugin, Skills & MCP.
+- [deja](https://github.com/vshulcz/deja-vu) - Recalls the sessions the other coding agents on the machine already wrote to disk, including work from before it was installed, through MCP tools, a `/deja:recall` command and recall on every prompt.
+- [Evidence Review](https://github.com/hermes-labs-ai/.github) - Check how missing evaluation cases affect the reported pass rate using a read-only MCP tool in Kimi Code.
+- [GoodMemory](https://github.com/hjqcan/GoodMemory) - Local-first, auditable cross-session project memory for Kimi Code with scoped recall, traceable provenance, and approval-gated writes.
+- [HTML/CSS to Image API](https://github.com/htmlcsstoimage/agent-plugins) - Let AI agents capture live website screenshots, render HTML/CSS and populate reusable templates as images or PDFs without managing a browser.
+- [kimi-agent-desktop](https://github.com/mnshkv/kimi-agent-desktop) - Computer Use on macOS for Kimi Code and Kimi Code Desktop: AX-tree with element refs, headless clicks, typing, scrolling and screenshots through 21 MCP tools with zero dependencies, as a drop-in kimi-cu replacement.
+- [kimi-android-studio-plugin](https://github.com/mnshkv/kimi-android-studio-plugin) - Android development from Kimi Code: adb, emulators and devices, screenshots, UI automation and Gradle builds over MCP — the Android counterpart of the Xcode plugin.
+- [kimi-xcode-plugin](https://github.com/mnshkv/kimi-xcode-plugin) - Xcode from Kimi Code: builds, tests, SwiftUI previews, simulators, devices, logs and Apple docs via Xcode's own MCP server (xcrun mcpbridge) — the Apple plugin for Claude Code, repackaged.
+- [Kling AI](https://github.com/klingai-developer/kimi-plugin) - Official Global Kling AI plugin for Kimi Code CLI and Desktop with Kling 4.5 Preview (480p draft to 1080p master), Kling 4.0, Image 4.0, Audio 1.0, and Elements via https://kling.ai/mcp/plugin (OAuth 2.1).
+- [Kling AI (China Mainland)](https://github.com/klingai-developer/kimi-plugin-cn) - Official China Mainland 可灵 AI plugin for Kimi Code CLI and Desktop with 可灵 4.5 Preview, Kling 4.0, Image 4.0, Audio 1.0, and Elements via https://klingai.com/mcp/plugin (OAuth 2.1).
+- [Synter Ads](https://github.com/Synter-Media-AI/synter-kimi) - Kimi Code and Kimi Work plugin (`kimi.plugin.json`) with 33 paid-media skills and hosted OAuth 2.1 MCP across 30+ ad platforms, GA4, Search Console, PostHog, Mixpanel, and CRMs.
+
+### DeepSeek Harness Plugins
+
+DeepSeek Harness (DSH) plugins are Cordis modules or npm packages that expose a
+`dsh.bundle` manifest and can be installed with `dsh plugin add`. Add verified
+community plugins here in alphabetical order. See the [official DeepSeek Harness
+plugin tutorial](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-tutorial/01-first-plugin.md)
+and the [`dsh-plugin` community topic](https://github.com/topics/dsh-plugin) before
+submitting a repository.
+
+- [dsh-academic-workbench](https://github.com/PerryLink/dsh-academic-workbench) - Academic research workbench for DeepSeek Harness that registers submission, grant and ethics and systematic-review skills orchestrating preflight, NSFC, IRB, DMP and dataset checks and evidence packages.
+- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) - DeepSeek Harness plugin providing persistent team agents with per-member memory, Channels, and durable Task Threads.
+- [dsh-ap-three-way](https://github.com/PerryLink/dsh-ap-three-way) - AP invoice, PO and GRN three-way matching for DeepSeek Harness with tolerance policy and exception workpaper output.
+- [dsh-api-balance](https://github.com/Kihara777/dsh-api-balance) - API usage-balance panel for DeepSeek Harness: adds a 「Usage / Balance」 tab to the webui usage ring showing the account balance and today / this-month / 30-day cost with charts, acquiring the platform token automatically from local browser sessions.
+- [dsh-aqua-input-check](https://github.com/PerryLink/dsh-aqua-input-check) - Checks aquaculture input records for consistency across dosage, withdrawal periods and harvest intervals for DeepSeek Harness, reporting discrepancies only.
+- [dsh-ar-aging](https://github.com/PerryLink/dsh-ar-aging) - Accounts-receivable aging for DeepSeek Harness with local CSV ledger ingest, age-bucket reports, customer summaries, overdue ratios and top-overdue lists.
+- [dsh-ar-collection](https://github.com/PerryLink/dsh-ar-collection) - Per-customer receivables collection plans, local collection-letter drafts and collection-list CSV exports for DeepSeek Harness.
+- [dsh-archive-check](https://github.com/PerryLink/dsh-archive-check) - Checks archival completeness and retention periods for DeepSeek Harness based on the Archives Law and related rules, reporting discrepancies only.
+- [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) - Type @ in the DeepSeek Harness composer to reference files by line range (@src/a.ts:12-40), skills, plugins and any git repo, with the token cost of each reference shown before you send; install with `dsh plugin --profile web add @sidequest-007/dsh-atlas`.
+- [dsh-attendance-check](https://github.com/PerryLink/dsh-attendance-check) - Attendance and overtime reconciliation for DeepSeek Harness from a local punch CSV, covering daily hours, overtime, over-limit days, missing punches, short breaks and monthly caps.
+- [dsh-audit-log](https://github.com/PerryLink/dsh-audit-log) - Local hash-chained audit log for DeepSeek Harness with tamper-evident append, verification, retention and SIEM-friendly JSONL/JSON export.
+- [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) - Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent or local non-generative decision model decides allow or deny, with fail-closed fallback and session-log audit.
+- [dsh-autotier](https://github.com/PerryLink/dsh-autotier) - Automatic strong/cheap model-tier routing for DeepSeek Harness, with plan-mode handoff, high-risk guards, failure escalation and `/tier` status tools.
+- [dsh-bankrec](https://github.com/PerryLink/dsh-bankrec) - Bank-statement ingest, CAMT.053/MT940 reconciliation and three-sheet workpapers for DeepSeek Harness.
+- [dsh-bid-ca-precheck](https://github.com/PerryLink/dsh-bid-ca-precheck) - Prechecks bid-document compliance against tender requirements item by item for DeepSeek Harness, reporting discrepancies only.
+- [dsh-bid-health-check](https://github.com/PerryLink/dsh-bid-health-check) - Reads RequirementsPack and bid documents to report which requirements appear answered, which are unanswered and which cannot be located for DeepSeek Harness.
+- [dsh-bid-qual-check](https://github.com/PerryLink/dsh-bid-qual-check) - Checks bidder qualification conditions against supporting evidence for DeepSeek Harness, reporting discrepancies only.
+- [dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) - DSH plugin that lets an AI model drive Blender over a direct TCP channel: viewport frames, custom-angle renders, Python execution, headless offload, and a judgment/acceptance layer (`blender_rt_plan`, 28 families / 183 ops).
+- [dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) - Theme plugin for DeepSeek Harness with 15 Morandi palettes, three glass styles, independent light and dark backgrounds, and WCAG AA-checked accent pairs.
+- [dsh-budget](https://github.com/PerryLink/dsh-budget) - Cost governance for DeepSeek Harness with per-model, per-session and per-day token/cost metering, budget caps and alert/block/degrade policies, carbon estimates and latency benchmarks.
+- [dsh-canteen-retention-check](https://github.com/PerryLink/dsh-canteen-retention-check) - Checks canteen sample-retention ledgers for required fields, 125 g minimum samples, 48-hour refrigeration and leftover template placeholders.
+- [dsh-cert-mcp](https://github.com/PerryLink/dsh-cert-mcp) - Read-only MCP server exposing certification grades, snapshots and five-dimension evidence for DeepSeek Harness plugins from the dsh-plugin-attestation registry.
+- [dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) - Unified DeepSeek Harness checkpoints for session, workspace and config state with one-shot rollback, pairwise diffs and seed-replay session restoration.
+- [dsh-cite-verify](https://github.com/PerryLink/dsh-cite-verify) - Verifies citation existence and metadata for DeepSeek Harness through Crossref, PubMed and arXiv, with field-by-field comparisons, retraction observations and content-addressed evidence.
+- [dsh-claim-check](https://github.com/PerryLink/dsh-claim-check) - Deterministic claim-support checking for DeepSeek Harness with verbatim quote spans, number matching, contradiction and negation checks, REP v1 evidence records and SARIF output.
+- [dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) - Copy-only migration wizard that imports Claude Code, Codex, OpenCode and Hermes sessions, memories, skills, instructions and slash commands into DeepSeek Harness as resumable sessions.
+- [dsh-click](https://github.com/PerryLink/dsh-click) - Windows-first native desktop control (UIA) for DeepSeek Harness with screen capture, accessibility-tree reading, mouse and keyboard actions and approval-gated mutations.
+- [dsh-clinic](https://github.com/PerryLink/dsh-clinic) - Zero-dependency static and sandbox-smoke checker for DeepSeek Harness plugins, covering package structure, Cordis contract scans, keyless headless smoke tests, and ecosystem-listing checks.
+- [dsh-codemod](https://github.com/PerryLink/dsh-codemod) - Plugin-author upgrade skill for DeepSeek Harness that detects the caller peer band and routes to matching migration corridor cards via a zero-dependency seam scanner and npx CLI.
+- [dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider) - DeepSeek Harness plugin that adds a Command Code provider with live model catalog, account rotation, and usage dashboard; install with `dsh plugin --profile web add @mars-sea/dsh-commandcode-provider@latest`.
+- [dsh-community-bench](https://github.com/PerryLink/dsh-community-bench) - Adds an in-app Community Bench tab to the dsh-score public-evidence layer, reading the public registry and showing GOE and unrated evidence without local scoring.
+- [dsh-composer-history](https://github.com/PerryLink/dsh-composer-history) - Terminal-style input history for the DeepSeek Harness web composer with edge-first arrows, draft and caret restore, browser-local history, Ctrl+R reverse search, workspace-scoped recall and compaction-aware notices.
+- [dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) - Backup, restore, export, import, migrate and sync your complete DeepSeek Harness (DSH) configuration — settings, model providers, plugins, MCP servers, skills, agent presets and workspaces — and restore your whole environment on a new machine with one click.
+- [dsh-construction-doc-check](https://github.com/PerryLink/dsh-construction-doc-check) - Scans construction-project document directories for missing required records, apparent out-of-date versions and empty files for DeepSeek Harness.
+- [dsh-contract-renewal](https://github.com/PerryLink/dsh-contract-renewal) - Contract register for DeepSeek Harness that lists expired, renewal-window and soon-due contracts for a given date and exports CSV.
+- [dsh-contract-stance](https://github.com/PerryLink/dsh-contract-stance) - Checks contract-clause stance ledgers for consistency by stance, risk level and walk-away floor for DeepSeek Harness, reporting discrepancies only.
+- [dsh-contract-suite](https://github.com/PerryLink/dsh-contract-suite) - One-command install for the dsh-legal-intake and dsh-legal-clause DeepSeek Harness plugins.
+- [dsh-cua-industry-sop](https://github.com/PerryLink/dsh-cua-industry-sop) - Installable read-only industry CUA SOP bundle for DeepSeek Harness covering bank-statement and receipt, invoice and document and legacy ERP report exports with approval gates, checkpoints and evidence manifests.
+- [dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check) - Checks customs-declaration document consistency across forms against published filing rules and reports discrepancies only for DeepSeek Harness.
+- [dsh-data-quality](https://github.com/PerryLink/dsh-data-quality) - Deterministic data profiling, cleaning, verification and quality contracts for DeepSeek Harness, with reusable capability seams, tools and workspace-aware reports.
+- [dsh-dataset-card](https://github.com/PerryLink/dsh-dataset-card) - Dataset documentation for DeepSeek Harness with bounded CSV, TSV, JSON and JSONL profiling, redacted PII detection, Datasheet-style card warnings and Markdown/JSON/SARIF output that stores the analysis but never the raw rows.
+- [dsh-decision-record](https://github.com/PerryLink/dsh-decision-record) - Turns a DeepSeek Harness session into architecture decision records covering decisions, context, alternatives, consequences and evidence.
+- [dsh-defend](https://github.com/PerryLink/dsh-defend) - Prompt-injection, jailbreak and secret-leak defense for DeepSeek Harness using Aho-Corasick/regex detection over messages, context, tool arguments, tool values, prompts and descriptions, with allow/ask/block interception and sanitized audit records.
+- [dsh-deja](https://github.com/vshulcz/deja-vu) - Brings the session history of forty-two other coding agents into DeepSeek Harness: recall, session digest and per-file history tools over a local index, plus optional automatic recall.
+- [dsh-deliverables](https://github.com/PerryLink/dsh-deliverables) - Deliverable skill pack for DeepSeek Harness that turns workpapers, sealed reports and preflight findings into editable XLSX, Word, PDF, HTML and PPT with traceable sources.
+- [dsh-demurrage-ledger](https://github.com/PerryLink/dsh-demurrage-ledger) - Checks demurrage ledger arithmetic for free-time periods and rates against overdue days and amounts for DeepSeek Harness, reporting discrepancies only.
+- [dsh-dida](https://github.com/PerryLink/dsh-dida) - TickTick (Dida365) task bridge for DeepSeek Harness with a session-header task panel, agent tools and a settings card over the official TickTick MCP endpoint.
+- [dsh-dmp](https://github.com/PerryLink/dsh-dmp) - Data-management-plan tooling for DeepSeek Harness with a ten-section scaffold, completeness and consistency checks and Markdown/JSON/SARIF export.
+- [dsh-doc-anchor](https://github.com/PerryLink/dsh-doc-anchor) - DeepSeek Harness plugin that snapshots PDF, HTML, LaTeX, and Markdown sources with page, section, paragraph, and character anchors plus table grids for locatable evidence records.
+- [dsh-docx-redline](https://github.com/PerryLink/dsh-docx-redline) - Inspects DOCX structure, performs byte-exact roundtrip checks and applies limited exact-run text replacements for DeepSeek Harness.
+- [dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck) - Delivery quality gate for DeepSeek Harness that grills requirements, tests the implementation, proves the delivery and gates handoff with a deliverable or rework decision.
+- [dsh-draw](https://github.com/PerryLink/dsh-draw) - Unified static-image generation router for DeepSeek Harness with OpenAI-compatible engine routing, health-aware fallback, quota accounting and durable workspace attachments.
+- [dsh-dream-skin](https://github.com/RevolutionLA/dsh-dream-skin) - Skins DeepSeek Harness with 8 original Mirage glass-material presets, custom wallpapers (image URL, scheduled rotation, Bing daily), per-skin accent colour, shareable theme packs and a low-power mode for machines where blurred glass saturates the GPU; install with `dsh plugin --profile web add dsh-dream-skin`, works in the web UI and in third-party desktop clients.
+- [dsh-drill-script-check](https://github.com/PerryLink/dsh-drill-script-check) - Checks emergency-drill scripts for stage, response-level, command and resource completeness for DeepSeek Harness, reporting discrepancies only.
+- [dsh-eia-guide-check](https://github.com/PerryLink/dsh-eia-guide-check) - Checks environmental-impact-assessment guideline applicability and execution-standard consistency for DeepSeek Harness, reporting discrepancies only.
+- [dsh-einvoice](https://github.com/PerryLink/dsh-einvoice) - File-level Chinese e-invoice OFD/XML ingest, parsing, deduplication and local archival for DeepSeek Harness.
+- [dsh-emergency-plan](https://github.com/PerryLink/dsh-emergency-plan) - Checks emergency-plan element completeness and clause-level page locators for DeepSeek Harness based on GB/T 29639-2020 and related public documents.
+- [dsh-essay-rubric-check](https://github.com/PerryLink/dsh-essay-rubric-check) - Checks essay-rubric scoring for consistency across rubric items, source locators and score arithmetic for DeepSeek Harness, reporting discrepancies only.
+- [dsh-eval-pack](https://github.com/PerryLink/dsh-eval-pack) - Lints public or synthetic eval packs and deterministically grades JSON results for DeepSeek Harness without claiming validated benchmark status.
+- [dsh-evidence-check](https://github.com/PerryLink/dsh-evidence-check) - Checks evidence-list completeness against facts to be proved and evidence elements for DeepSeek Harness, reporting discrepancies only.
+- [dsh-excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) - Aligns two Excel/CSV tables by primary key, compares fields within tolerances and exports Markdown reports, JSON results and a difference workbook for DeepSeek Harness.
+- [dsh-export-ctl-check](https://github.com/PerryLink/dsh-export-ctl-check) - Checks export-control item ledgers against control lists, end-use and license requirements for DeepSeek Harness, reporting discrepancies only.
+- [dsh-famling](https://github.com/PerryLink/dsh-famling) - Famling sidebar-footer pixel pet for DeepSeek Harness with Tinglan, Ragdoll cat and Golden Retriever animations, region-aware interactions, chat personas, a settings popup and a content-pack contract.
+- [dsh-fast](https://github.com/PerryLink/dsh-fast) - Read-only performance diagnostics for DeepSeek Harness covering session load timing, spill hits, compaction, context-injection volume and LLM cache hit rate via `/fast` and `fast_report`.
+- [dsh-fin-sources](https://github.com/PerryLink/dsh-fin-sources) - Read-only finance source layer for DeepSeek Harness that registers bank, ERP, invoice and Zotero inputs plus CUA SOP boundaries while preferring official exports.
+- [dsh-fin-statement](https://github.com/PerryLink/dsh-fin-statement) - Deterministic balance-sheet, income-statement and cash-flow tie-out workpapers for DeepSeek Harness with multi-period cash continuity and a SHA-256 evidence manifest.
+- [dsh-finclose-workbench](https://github.com/PerryLink/dsh-finclose-workbench) - Month-end finance-close workbench for DeepSeek Harness that orchestrates tie-out, bank and GL reconciliation, three-way AP matching and invoice checks through existing finance plugins.
+- [dsh-finops-suite](https://github.com/PerryLink/dsh-finops-suite) - One-command finance-ops suite for DeepSeek Harness that bundles invoice, bank-reconciliation, three-way AP and travel-reconciliation plugins.
+- [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) - DSH agent presets shipped as a `dsh.bundle` combo package that tune per-turn round budgets, tool-output folding, and task-completion criteria to cut token spend on DeepSeek V4.1 Flash.
+- [dsh-fmea-table-check](https://github.com/PerryLink/dsh-fmea-table-check) - Checks FMEA worksheet completeness and risk-priority-number consistency for DeepSeek Harness, reporting discrepancies only.
+- [dsh-forecast-penalty](https://github.com/PerryLink/dsh-forecast-penalty) - Checks forecast-accuracy assessment arithmetic for DeepSeek Harness against accuracy, threshold and unit-price inputs, reporting discrepancies only.
+- [dsh-forge-azure](https://github.com/PerryLink/dsh-forge-azure) - Azure DevOps Repos forge provider for the DeepSeek Harness 0.3.x forge registry, reading and updating pull requests through the Azure DevOps REST API with a personal access token.
+- [dsh-forge-bitbucket](https://github.com/PerryLink/dsh-forge-bitbucket) - Bitbucket Cloud provider for the DeepSeek Harness forge registry, reading pull requests through the Bitbucket Cloud REST API 2.0.
+- [dsh-forge-gitee](https://github.com/PerryLink/dsh-forge-gitee) - Gitee provider for the DeepSeek Harness forge registry, reading pull requests through Gitee API v5.
+- [dsh-freight-audit](https://github.com/PerryLink/dsh-freight-audit) - Freight rate-card versioning, carrier-bill auditing, recovery summaries and variance exports for DeepSeek Harness.
+- [dsh-fund-research](https://github.com/PerryLink/dsh-fund-research) - DeepSeek Harness plugin that turns a Chinese public mutual-fund code into a versioned, verifiable Markdown research report with code-computed metrics.
+- [dsh-ghg](https://github.com/PerryLink/dsh-ghg) - Electricity activity ingest, location-based GHG calculation, row verification, workpapers and a partial ESRS pack for DeepSeek Harness.
+- [dsh-github-bot](https://github.com/PerryLink/dsh-github-bot) - GitHub pull requests, reviews, issues and CI for DeepSeek Harness with approval-gated write tools, a CI composite action, a polling review bot and a status-check gate.
+- [dsh-gongwen-flow-check](https://github.com/PerryLink/dsh-gongwen-flow-check) - Checks official-document circulation completeness and handling deadlines for DeepSeek Harness against public document-processing rules, reporting discrepancies only.
+- [dsh-gongwen-word-check](https://github.com/PerryLink/dsh-gongwen-word-check) - Checks official-document format elements against public Chinese government document-format standards for DeepSeek Harness, reporting discrepancies only.
+- [dsh-grant-cn](https://github.com/PerryLink/dsh-grant-cn) - Chinese grant-application preflight for DeepSeek Harness with configurable checklists, section and placeholder checks, budget arithmetic, recursive material-package hashing and sealed REP evidence.
+- [dsh-graph](https://github.com/miuzel/dsh-graph) - Organizes agent work into a goal kanban with lifecycle stages, acceptance criteria, context cards, a supervisor/worker execution model and HTTP-authenticated web board; install with `dsh plugin --profile <name> add dsh-graph`.
+- [dsh-guard-plan-qc](https://github.com/PerryLink/dsh-guard-plan-qc) - Checks labor-protection and safety-equipment allocation tables for DeepSeek Harness against public staffing-equipment standards, reporting discrepancies only.
+- [dsh-hazchem-check](https://github.com/PerryLink/dsh-hazchem-check) - Checks hazardous-chemical quantities against storage thresholds and major-hazard records for DeepSeek Harness, reporting discrepancies only.
+- [dsh-hazplan-check](https://github.com/PerryLink/dsh-hazplan-check) - Checks HAZOP worksheet completeness and deviation-derivation consistency against published hazard-analysis guidance for DeepSeek Harness, reporting discrepancies only.
+- [dsh-hidden-risk-map](https://github.com/PerryLink/dsh-hidden-risk-map) - Maps hidden-safety-hazard ledgers to applicable clauses of the Chinese major industrial-accident hazard determination standard for DeepSeek Harness as advisory prompts only.
+- [dsh-hs-candidate](https://github.com/PerryLink/dsh-hs-candidate) - HS Top-3 candidates, 12-element completeness, RVC checks and tariff-version gates for DeepSeek Harness.
+- [dsh-hs-classify](https://github.com/PerryLink/dsh-hs-classify) - Checks hierarchical consistency of commodity classification across chapters, headings, subheadings and codes for DeepSeek Harness, reporting discrepancies only.
+- [dsh-icd-rule-check](https://github.com/PerryLink/dsh-icd-rule-check) - Checks ICD combination-code and dagger/asterisk pairing consistency for DeepSeek Harness against GB/T 14396-2016 and public usage notes, reporting discrepancies only.
+- [dsh-ifc-qto](https://github.com/PerryLink/dsh-ifc-qto) - IFC element and quantity inventory with CSV takeoff for DeepSeek Harness.
+- [dsh-im-companion](https://github.com/FeatherHunter/dsh-im-companion) - Workspace presence companion for dsh-im: see which workspaces have an assistant on duty and whether they are online.
+- [dsh-image-integrity](https://github.com/PerryLink/dsh-image-integrity) - Checks images for duplicated or mirrored regions within or across figures using zero-dependency PNG decoding, block fingerprints and NCC confirmation for DeepSeek Harness, plus REP and SARIF reports.
+- [dsh-imagegen-video](https://github.com/q253595422/dsh-imagegen-video) - DeepSeek Harness plugin for image and video generation with an infinite canvas, storyboard nodes, and local clip stitching.
+- [dsh-import-customs-check](https://github.com/PerryLink/dsh-import-customs-check) - Cross-checks import documents (invoice, packing list, bill of lading, customs declaration) for field consistency and the 12 customs declaration elements.
+- [dsh-industry-research](https://github.com/PerryLink/dsh-industry-research) - Industry and company research domain pack for DeepSeek Harness with methodology skills, industry-chain modeling, source tracking, company cards and auditable reports.
+- [dsh-infinite_canvas](https://github.com/NINKCH/dsh-infinite_canvas) - A DeepSeek Harness plugin adding a node-based canvas studio for scripting, storyboarding, reference images and multi-shot video generation.
+- [dsh-insurance-claim](https://github.com/PerryLink/dsh-insurance-claim) - Checks medical-insurance settlement and DRG-DIP arithmetic consistency for DeepSeek Harness, producing review workpapers and exception lists without grouping or clinical judgments.
+- [dsh-intelligence-workbench](https://github.com/PerryLink/dsh-intelligence-workbench) - Industry and investment research workbench for DeepSeek Harness with industry and investment skills that orchestrate existing research tools and evidence outputs.
+- [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - Checks invoice ledgers for duplicate reimbursements, tax mismatches, header/date issues and template placeholders and exports an exception list plus a normalized ledger for DeepSeek Harness.
+- [dsh-irb](https://github.com/PerryLink/dsh-irb) - Ethics-application checklist for DeepSeek Harness with 18 keyword checks, advisory risk levels, required safeguards and structured flags.
+- [dsh-labor-contract](https://github.com/PerryLink/dsh-labor-contract) - Reviews labor-contract required clauses, probation limits and probation-pay ratios and batch-checks contract dates for DeepSeek Harness; local only and not legal advice.
+- [dsh-lawcite-adapter](https://github.com/PerryLink/dsh-lawcite-adapter) - Checks legal-citation verifiability and document-element completeness against names, article numbers, source text and validity status for DeepSeek Harness, reporting discrepancies only.
+- [dsh-laya](https://github.com/PerryLink/dsh-laya) - Laya typed local decisions (noul, choice and score) as a first-class Cordis service and model-visible tools for DeepSeek Harness.
+- [dsh-lc-doc-check](https://github.com/PerryLink/dsh-lc-doc-check) - Checks letters of credit for document-type, copy-count, deadline and discrepancy consistency for DeepSeek Harness, reporting discrepancies only.
+- [dsh-learning-gap-check](https://github.com/PerryLink/dsh-learning-gap-check) - Checks competency-gap and development-plan ledgers for level gaps, actions and deadlines for DeepSeek Harness, reporting discrepancies only.
+- [dsh-legal-clause](https://github.com/PerryLink/dsh-legal-clause) - Maps legal clauses into a tree with a 12-key playbook and exports an unresolved-clause report for DeepSeek Harness.
+- [dsh-legal-intake](https://github.com/PerryLink/dsh-legal-intake) - Legal-request intake for DeepSeek Harness with EML ingestion, Message-ID deduplication and ledger export.
+- [dsh-library](https://github.com/PerryLink/dsh-library) - Local document knowledge base for DeepSeek Harness: imports Markdown, text, PDF, and Word files and supports hybrid semantic and keyword search, citation checks, and context injection.
+- [dsh-liketavern](https://github.com/Amakurai/dsh-liketavern) - DeepSeek Harness plugin for SillyTavern-style roleplay with character cards, prompt presets, lorebooks, personas, BM25 memory, and isolated story branches.
+- [dsh-lit-harvest](https://github.com/PerryLink/dsh-lit-harvest) - Deterministic multi-source literature harvesting for DeepSeek Harness across OpenAlex, Crossref, arXiv and Europe PMC, with Unpaywall resolution, quota and sufficiency checks and bounded REP run records.
+- [dsh-lit-watch](https://github.com/PerryLink/dsh-lit-watch) - Saves named Crossref literature queries with time windows for DeepSeek Harness, tracks seen DOIs so repeated runs return only genuinely new items and renders Markdown digests plus SARIF.
+- [dsh-local-ai](https://github.com/PerryLink/dsh-local-ai) - Local Ollama model integration for DeepSeek Harness to discover, pull and inspect models, route requests by task type or keyword and fall back to the cloud.
+- [dsh-locator](https://github.com/PerryLink/dsh-locator) - Whole-disk millisecond file search for DeepSeek Harness on Windows, macOS and Linux, with a self-built index, Everything-style query language, agent tools and a Web search panel.
+- [dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) - LSP action surface for DeepSeek Harness providing diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints and rename tools over language servers.
+- [dsh-m](https://github.com/iasiv5/dsh-m) - DeepSeek Harness plugin marketplace: searchable community and curated listings with install, update, toggle, and uninstall handled from one sidebar panel, plus eight agent tools and a standalone `dshm` CLI; install with `dsh plugin --profile web add dsh-m`.
+- [dsh-manuscript-check](https://github.com/PerryLink/dsh-manuscript-check) - Pre-submission manuscript checklist for DeepSeek Harness covering structure, declarations, CONSORT/STROBE/PRISMA starter item coverage and submission-pack scans with JSON/Markdown reports.
+- [dsh-mask](https://github.com/PerryLink/dsh-mask) - PII masking middleware for DeepSeek Harness that replaces phones, emails, ID cards, bank cards, keys and optionally IPs with host-side-restorable placeholders before they reach the model.
+- [dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) - DSH plugin that renders GitHub issues as a task board panel and bundles 25 mattpocock/skills for one-click loading.
+- [dsh-mcp-extras](https://github.com/PerryLink/dsh-mcp-extras) - Adds MCP prompt templates and resource subscriptions over an independent MCP client connection for DeepSeek Harness.
+- [dsh-mcp-manager](https://github.com/hyqhyq3/dsh-mcp-manager) - DeepSeek Harness plugin for managing OAuth PKCE and static-token HTTP MCP servers, local stdio processes, and per-workspace tool registration.
+- [dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) - MCP management console for the official DeepSeek Harness MCP client with server CRUD, health diagnostics, OAuth actions, tool trials, credential-safe previews and connection history.
+- [dsh-mcp-tools](https://github.com/hxlog/dsh-mcp-tools) - MCP server manager for the DeepSeek Harness settings page: add streamable-HTTP or stdio MCP servers, paste Postman-style request headers, test connectivity, and toggle individual MCP tools so disabled ones never reach the model.
+- [dsh-medrec-qc](https://github.com/PerryLink/dsh-medrec-qc) - Medical-record front-page quality checks for DeepSeek Harness that flag formal and logical contradictions from public documentation without issuing a verdict.
+- [dsh-memento](https://github.com/PerryLink/dsh-memento) - Bounded, layered, approval-gated cross-session memory for DeepSeek Harness with a ctx.memory service, local SQLite provider, memory tool and frozen snapshot injection.
+- [dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) - Lingshu long-term memory for AI agents that persists conversations as a rule-governed markdown cognitive graph served as a stdio MCP server. A Rust core handles retrieval, and the same store works with DeepSeek Harness, CodeBuddy, ZCode, Codex CLI, and Claude Code.
+- [dsh-meta-analysis](https://github.com/PerryLink/dsh-meta-analysis) - Meta-analysis arithmetic for DeepSeek Harness with effect-size conversions, fixed-effect and DerSimonian-Laird pooling, heterogeneity statistics, forest-plot data and an Egger test.
+- [dsh-mobile](https://github.com/saya-ch/dsh-mobile) - DeepSeek Harness plugin with a companion Android app that lets a paired phone or browser continue the computer's sessions and workspaces over LAN or a remote tunnel.
+- [dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) - DeepSeek Harness plugin that lets Android and iOS phones and tablets continue conversations, browse files and manage plugins on a host computer or server, and open sessions on several other DSH hosts from the one currently in use.
+- [dsh-music-player](https://github.com/kendu76/dsh-music-player) - DeepSeek Harness plugin that streams local music, online music, radio, AI-narrated audiobooks, and daily news briefs inside the agent web UI.
+- [dsh-notebook-capture](https://github.com/PerryLink/dsh-notebook-capture) - Read-only notebook reproducibility capture for DeepSeek Harness that reports kernel, cell order, imports, seeds, absolute paths and output state, hashes notebook and environment declarations and writes REP evidence plus SARIF.
+- [dsh-nsfc-form-check](https://github.com/PerryLink/dsh-nsfc-form-check) - Reviews NSFC application forms and anonymization prompts for DeepSeek Harness against the applicant imported current guide, reporting discrepancies only.
+- [dsh-nurse-record-check](https://github.com/PerryLink/dsh-nurse-record-check) - Checks nursing-record timeliness, signatures and assessment-form completeness for DeepSeek Harness from public documentation.
+- [dsh-observe](https://github.com/PerryLink/dsh-observe) - OpenTelemetry and Langfuse observability exporter for DeepSeek Harness that turns session events into turn/step/tool/LLM spans, token and cost metrics and sanitized prompt/completion captures.
+- [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) - Claude Code CLI as a native DeepSeek Harness provider: the logged-in `claude` binary does the work on its own subscription with no API key, with a live model list, per-session resume, approval relay, images, a memory/rewind/changes panel, and workspaces on remote SSH boxes.
+- [dsh-opencode-palette](https://github.com/FeatherHunter/dsh-opencode-palette) - Multi-theme engine for DSH Web with full support for all 38 opencode themes.
+- [dsh-origin-rvc-check](https://github.com/PerryLink/dsh-origin-rvc-check) - Checks rules-of-origin regional-value-content calculations against definitions and thresholds for DeepSeek Harness, reporting discrepancies only.
+- [dsh-ota-review-check](https://github.com/PerryLink/dsh-ota-review-check) - Checks online-review response ledgers for response deadlines, issue categories and remediation status closure for DeepSeek Harness, reporting discrepancies only.
+- [dsh-output-styles](https://github.com/PerryLink/dsh-output-styles) - Runtime output-style switching for DeepSeek Harness with Claude Code outputStyles-equivalent behavior.
+- [dsh-paper-doc-adapter](https://github.com/PerryLink/dsh-paper-doc-adapter) - Checks exam-paper structure for consistency across question types, answers, scores and yotta markers, reporting discrepancies only for DeepSeek Harness.
+- [dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) - Zero-dependency DSH paper workbench: millisecond PDF bilingual reader, 1–100 concurrent translation, 120k adaptive explainer, rule+AI auto-classification, global dark theme, custom prompts, multi-source academic search (arXiv/OpenAlex/Crossref/PubMed/CNKI), bilingual PDF & Obsidian sync. Install with `dsh plugin --profile web add dsh-paper-workbench`.
+- [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) - Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness, with `/translate` mappings across 11 vendors and a post-execute `fix_json` layer.
+- [dsh-payroll-audit](https://github.com/PerryLink/dsh-payroll-audit) - Checks payroll worksheets against verified social-insurance, housing-fund and individual-income-tax parameters for DeepSeek Harness, listing differences and their basis without filing.
+- [dsh-pdf-table](https://github.com/PerryLink/dsh-pdf-table) - Extracts text-layer tables from PDFs and exports CSV for DeepSeek Harness without OCR; scanned PDFs are not supported.
+- [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) - Declarative permission rules and process-level network policy for DeepSeek Harness with ordered allow/deny/ask matching, local proxy enforcement, audit logs and a rule editor.
+- [dsh-permit-report-check](https://github.com/PerryLink/dsh-permit-report-check) - Checks administrative-license application materials, statutory deadlines and decision records for DeepSeek Harness, reporting discrepancies only.
+- [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) - Local non-generative decision layer for DeepSeek Harness that turns tool calls into structured allow/ask/deny judgments with calibrated confidence and a fail-closed approval gate.
+- [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - Lists inbound WeChat phone-bridge attachments for the current DeepSeek Harness session and lets the user adopt them into the workspace.
+- [dsh-pim-lint](https://github.com/PerryLink/dsh-pim-lint) - PIM catalog lint for DeepSeek Harness covering required fields, duplicate SKUs, GTIN check digits and prices.
+- [dsh-pipeline-check](https://github.com/PerryLink/dsh-pipeline-check) - Checks project end-to-end document chains for stage order and amount consistency for DeepSeek Harness, reporting discrepancies only.
+- [dsh-pleading-draft](https://github.com/PerryLink/dsh-pleading-draft) - Checks civil-complaint completeness for DeepSeek Harness across claims, facts, evidence and statutory citations, reporting discrepancies only.
+- [dsh-plugin-agentdeck](https://github.com/mantou132/dsh-plugin-agentdeck) - Zero-config mobile remote control plugin for DeepSeek Harness that auto-installs ACP and `agentdeckd` with autostart and shows a pairing QR code and keep-awake controls in Settings; install with `dsh plugin --profile web add dsh-plugin-agentdeck`.
+- [dsh-plugin-free-model-advisor](https://github.com/SSHOOTING/dsh-plugin-free-model-advisor) - Read-only DSH command that lists explicitly free models from configuration and recommends a safe default. Source includes SECURITY.md, scanner-safe test fixtures and portfolio cross-links, demo screenshots and current dependencies.
+- [dsh-plugin-gating-hub](https://github.com/Noob-stupid/dsh-plugin-gating-hub) - DSH plugin adding framework-upgrade safety checks, rollback, plugin gating, and a multi-source plugin and skill marketplace.
+- [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) - Practical guide to DeepSeek Harness plugin and extension quality, covering ENTRY, FLOW, and BOOST checks, host-version deltas, and composition evidence.
+- [dsh-plugin-hub](https://github.com/wingsky-1/dsh-plugin-hub) - Plugin collection for the DeepSeek Harness web GUI: task notifications, provider usage tracking, MCP management, and LAN access.
+- [dsh-plugin-mcp-guard](https://github.com/SSHOOTING/dsh-plugin-mcp-guard) - Read-only DSH command that audits configured MCP servers for risky settings without connecting to them.
+- [dsh-plugin-safe-route](https://github.com/SSHOOTING/dsh-plugin-safe-route) - Read-only DSH command that audits model routes used in a session against a configurable allowlist.
+- [dsh-plugin-session-archive](https://github.com/SSHOOTING/dsh-plugin-session-archive) - Read-only DSH command that exports the current session as redacted Markdown or JSON.
+- [dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) - Plugin for DeepSeek Harness that batches streaming output by paragraph, with entrance animations, smooth scrolling, and a settings panel.
+- [dsh-plugin-teamflow](https://github.com/MichaelShii/dsh-plugin-teamflow) - DeepSeek Harness plugin that runs a one-sentence requirement through a gated multi-agent pipeline (PRD, design, technical blueprint, parallel development, QA, acceptance), pausing for a human confirm sheet on subjective trade-offs and tracking runs in a kanban workbench; install with `dsh plugin --profile web add dsh-plugin-teamflow`.
+- [dsh-plugin-token-budget](https://github.com/SSHOOTING/dsh-plugin-token-budget) - Read-only DSH command that scores session token usage against a configurable budget.
+- [dsh-plugins](https://github.com/klarkxy/dsh-plugins) - A collection of independently installable DeepSeek Harness plugins covering git commits, session management, delegation, web search, and interface customization.
+- [dsh-policy-brief-draft](https://github.com/PerryLink/dsh-policy-brief-draft) - Checks policy-brief element completeness across viewpoint, evidence, sources and recommendations for DeepSeek Harness, reporting discrepancies only.
+- [dsh-policy-ledger](https://github.com/PerryLink/dsh-policy-ledger) - Read-only install doctor for DeepSeek Harness that snapshots package capabilities, assigns R0–R3 risk and attributes install failures to a specific phase.
+- [dsh-power-loss-split](https://github.com/PerryLink/dsh-power-loss-split) - Checks line-loss electricity allocation and assessment tables against public calculation rules for DeepSeek Harness, reporting discrepancies only.
+- [dsh-power-ticket-check](https://github.com/PerryLink/dsh-power-ticket-check) - Checks electrical work-permit element completeness and issue and approval sequencing for DeepSeek Harness against current power-safety regulations, reporting discrepancies only.
+- [dsh-ppap-check](https://github.com/PerryLink/dsh-ppap-check) - Checks PPAP submission element completeness and version entries for DeepSeek Harness against public PPAP manuals and submission levels, reporting discrepancies only.
+- [dsh-primer](https://github.com/PerryLink/dsh-primer) - On-demand DSH plugin development skill for DeepSeek Harness with an official docs mirror, compatibility matrix, migration seams and measured pitfalls, plus scaffolder, checker and pack verifier CLIs.
+- [dsh-progress-payment](https://github.com/PerryLink/dsh-progress-payment) - Audits construction progress-payment declarations against the contract baseline and exports a review worksheet for DeepSeek Harness with integer-cent amounts.
+- [dsh-prompt](https://github.com/FeatherHunter/dsh-prompt) - Prompt toolbox for DeepSeek Harness: preset and custom prompt templates with one-click insert into the conversation.
+- [dsh-protest-deadline](https://github.com/PerryLink/dsh-protest-deadline) - Checks procurement challenge and complaint deadlines and ledger consistency against published rules for DeepSeek Harness, reporting discrepancies only.
+- [dsh-provider-params](https://github.com/PerryLink/dsh-provider-params) - Vendor parameter mapping and deterministic JSON repair for DeepSeek Harness, with tools for temperature, top_p, max_tokens, stop and system fields across 11 vendors plus fix_json.
+- [dsh-pstack](https://github.com/l246804/dsh-pstack) - Plugin that ports pstack's skills, playbooks, and subagent role routing to DeepSeek Harness.
+- [dsh-qms-capa](https://github.com/PerryLink/dsh-qms-capa) - QMS NCR ingest, batch alias resolution, impact evaluation, CAPA and 8D state tracking for DeepSeek Harness.
+- [dsh-railway-window](https://github.com/PerryLink/dsh-railway-window) - Checks railway construction maintenance-window ledgers for time-window arithmetic and command-number consistency for DeepSeek Harness, reporting discrepancies only.
+- [dsh-reach](https://github.com/PerryLink/dsh-reach) - Multi-channel decision and remote-control bridge for DeepSeek Harness that pushes approval and question cards to IM channels such as WeChat iLink and answers them from chat.
+- [dsh-repair-order-qc](https://github.com/PerryLink/dsh-repair-order-qc) - Checks repair-order settlement arithmetic across line items, parts and labor totals and settlement totals for DeepSeek Harness, reporting discrepancies only.
+- [dsh-repro-audit](https://github.com/PerryLink/dsh-repro-audit) - Bounded read-only reproducibility audit for DeepSeek Harness that records git, dependency, environment and input-data state, derives gap severities and captures rerun commands.
+- [dsh-research-core](https://github.com/PerryLink/dsh-research-core) - Shared Research Evidence Protocol (REP v1) schemas and TypeScript types for DeepSeek Harness research plugins, plus a content-addressed evidence store, canonical hashing, SARIF export and verifier CLI.
+- [dsh-research-pack](https://github.com/PerryLink/dsh-research-pack) - One-command research suite for DeepSeek Harness that installs evidence, verification, systematic-review and report plugins as one bundle layer and adds a `research_doctor` health check.
+- [dsh-research-report](https://github.com/PerryLink/dsh-research-report) - Verifiable research-report engine for DeepSeek Harness with a content-addressed evidence ledger, sealed report manifests, per-claim verdicts and optional Ed25519 signatures.
+- [dsh-research-skills](https://github.com/PerryLink/dsh-research-skills) - Seven research SOP skills for DeepSeek Harness covering literature review, citation audit, claim/evidence audit, manuscript preflight, reviewer response, reproducibility audit and data-management planning.
+- [dsh-response-letter](https://github.com/PerryLink/dsh-response-letter) - Parses reviewer comments into locators, checks point-by-point response coverage and exports a Markdown response letter for DeepSeek Harness.
+- [dsh-retraction-watch](https://github.com/PerryLink/dsh-retraction-watch) - Monitors retractions and corrections for DeepSeek Harness through Crossref records, per-DOI status tracking, append-only timelines and REP evidence snapshots.
+- [dsh-review-inbox](https://github.com/PerryLink/dsh-review-inbox) - Narrow local human-exception inbox for DeepSeek Harness auto-review fallbacks and permission-rule asks that stores no raw tool arguments.
+- [dsh-review-lenses](https://github.com/PerryLink/dsh-review-lenses) - Review lenses for DeepSeek Harness adding Host-side ForgeLens filters for SQL migration hazards and leaked secrets.
+- [dsh-review-reply-check](https://github.com/PerryLink/dsh-review-reply-check) - Checks point-by-point coverage of reviewer comments by response items for DeepSeek Harness, reporting gaps only.
+- [dsh-rfq-compare](https://github.com/PerryLink/dsh-rfq-compare) - Ingests supplier quotes, compares them per material, flags below-cost, over-budget and expired quotes and exports a comparison CSV for DeepSeek Harness.
+- [dsh-rulefile-check](https://github.com/PerryLink/dsh-rulefile-check) - Self-checks rule-library files for clause-citation discipline and authority limits for DeepSeek Harness, reporting discrepancies only.
+- [dsh-safety-brief-check](https://github.com/PerryLink/dsh-safety-brief-check) - Checks safety technical-briefing record completeness and signature closure for DeepSeek Harness against public safety regulations, reporting discrepancies only.
+- [dsh-safety-ledger-check](https://github.com/PerryLink/dsh-safety-ledger-check) - Checks construction safety qualification ledgers for three-level training hours, training-record fields, special-operation certificates, validity and job matching for DeepSeek Harness.
+- [dsh-sanctions](https://github.com/PerryLink/dsh-sanctions) - Offline sanctions and restricted-list name-screening precheck for DeepSeek Harness using user-provided lists, normalized matching and false-positive review hints without issuing compliance conclusions.
+- [dsh-scaffold](https://github.com/PerryLink/dsh-scaffold) - Shared zero-runtime-dependency toolkit for DSH plugins with a provider registry, fail-closed approval and session-event gates, verify scripts, sanitization/pricing utilities and a new-plugin skeleton.
+- [dsh-score](https://github.com/PerryLink/dsh-score) - Multi-dimensional quality scoring for DeepSeek Harness plugins across install success, maintenance, documentation, security scans and protocol compliance.
+- [dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) - Security-audit skill pack with eight bilingual skills and a pre-install plugin_vet supply-chain gate for DeepSeek Harness.
+- [dsh-session-sync](https://github.com/PerryLink/dsh-session-sync) - Cross-device session sync for DeepSeek Harness using a dedicated git mirror, append-only three-way merges with keep-both/fork conflict resolution and manual or automatic push/pull tools.
+- [dsh-settlement-docs](https://github.com/PerryLink/dsh-settlement-docs) - Checks a construction final-settlement document checklist against submitted materials for missing documents, short copies and missing signatures or stamps, and exports a review worksheet CSV.
+- [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) - Temporal evidence workbench for DeepSeek Harness that freezes source snapshots, records date assertions and reports deterministic conflicts, gaps and coverage without issuing true/false verdicts.
+- [dsh-site-log-check](https://github.com/PerryLink/dsh-site-log-check) - Checks cross-day supervision-log continuity and on-site witness coverage for DeepSeek Harness based on GB/T 50319-2013 and related public standards.
+- [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) - Skills manager for the DeepSeek Harness settings page: import Agent Skills from Git repositories, group them by repository, toggle each skill on or off, and expand SKILL.md content; disabled skills never reach the model.
+- [dsh-soe-decision-check](https://github.com/PerryLink/dsh-soe-decision-check) - Checks records of major decisions for procedure completeness across pre-study, meeting review and resolution records for DeepSeek Harness, reporting discrepancies only.
+- [dsh-soilwater-check](https://github.com/PerryLink/dsh-soilwater-check) - Checks soil and groundwater monitoring ledgers for monitoring points, analytes, limits and exceedance determinations for DeepSeek Harness, reporting discrepancies only.
+- [dsh-sop-sync-check](https://github.com/PerryLink/dsh-sop-sync-check) - Checks cross-document sync of operating procedures, FMEA and control plans by number and version for DeepSeek Harness, reporting discrepancies only.
+- [dsh-source-cnki](https://github.com/PerryLink/dsh-source-cnki) - Chinese-literature tooling for DeepSeek Harness that imports RIS, EndNote or labeled exports, formats GB/T 7714-2015 or APA 7 citations and validates metadata without scraping.
+- [dsh-spc-gbt-adapter](https://github.com/PerryLink/dsh-spc-gbt-adapter) - Checks control-chart constants and process-capability indices against GB/T 17989.2-2020 for DeepSeek Harness, reporting discrepancies only.
+- [dsh-spinejit](https://github.com/GhabiX/dsh-spinejit) - Persistent subtask-tree context management for DeepSeek Harness (spine_open, spine_close, spine_next, spine_spawn) that folds closed subtasks into submitted memories while preserving prefix cache hits across Web, Desktop, and TUI; install with dsh plugin --profile web add @spinejit/dsh-spinejit.
+- [dsh-sr-ledger](https://github.com/PerryLink/dsh-sr-ledger) - Systematic-review ledger for DeepSeek Harness with PRISMA 2020 protocol revisions, dual screening, conflict adjudication, RoB 2/ROBINS-I/GRADE assessments and export bundles.
+- [dsh-statcheck](https://github.com/PerryLink/dsh-statcheck) - Recomputes reported manuscript statistics for DeepSeek Harness, flags self-inconsistent p values and CI-versus-p discrepancies and locates them by character.
+- [dsh-store-replenish](https://github.com/PerryLink/dsh-store-replenish) - Store-SKU replenishment suggestions, per-store plans and replenishment CSV exports for DeepSeek Harness from local files.
+- [dsh-synthidx](https://github.com/synthidx/dsh-synthidx) - DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP.
+- [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - Converts DOCX, XLSX and CSV files into table JSON with candidate tables, header detection, previews and confidence scores for DeepSeek Harness rule checkers.
+- [dsh-talk](https://github.com/PerryLink/dsh-talk) - Voice-first session loop for DeepSeek Harness with microphone speech-to-text, text-to-speech reply tools, event announcements and speak-to-interrupt.
+- [dsh-tender-extract](https://github.com/PerryLink/dsh-tender-extract) - Checks tender-document clause extraction verbatim against source text for DeepSeek Harness, reporting discrepancies only.
+- [dsh-tender-matrix](https://github.com/PerryLink/dsh-tender-matrix) - Checks bid-evaluation scoring matrices against score caps and totals for DeepSeek Harness, reporting discrepancies only.
+- [dsh-tender-requirements](https://github.com/PerryLink/dsh-tender-requirements) - Extracts key tender requirements such as schedule, bid security, submission components and copy counts for DeepSeek Harness and reports each as found or missing.
+- [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) - Runs isolated install-and-smoke test drives for DeepSeek Harness plugins, verifying bundle patch layers and boot logs and recording structured pass/fail matrices.
+- [dsh-translate](https://github.com/PerryLink/dsh-translate) - Full-page translation for the DeepSeek Harness web GUI using your own model route while preserving code, paths, commands, identifiers, numbers and product names.
+- [dsh-travel-recon](https://github.com/PerryLink/dsh-travel-recon) - Travel-order, invoice and card ingest with deduplication, three-way matching, read-only policy checks and ledger export for DeepSeek Harness.
+- [dsh-ui-usage-billing](https://github.com/kenz1117/dsh-ui-usage-billing) - Usage billing dashboard for DeepSeek Harness with sidebar cost metrics, session-log aggregation, and multi-provider pricing.
+- [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) - Gives text-only DeepSeek Harness agents image understanding through a built-in no-key vision chain plus fourteen tools for Q&A, grounding, OCR, crop, screenshots and pixel diff.
+- [dsh-voice-mode](https://github.com/qishuilalala/dsh-voice-mode) - Full-duplex voice plugin for DeepSeek Harness: local streaming speech-to-text into drafts, sentence-by-sentence read-aloud with live captions, and barge-in.
+- [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) - Plugin that brings Wallpaper Engine scene, web, and video wallpapers into the DSH chat interface with WebGL rendering.
+- [dsh-warranty-calc](https://github.com/PerryLink/dsh-warranty-calc) - Checks warranty periods and claims amounts against month and mileage terms and arithmetic for DeepSeek Harness, reporting discrepancies only.
+- [dsh-whale-girl-pet](https://github.com/yanzwzz/dsh-whale-girl-pet) - Desktop pet plugin for the DeepSeek Harness web UI that reports task token usage, session and per-turn cost pills, and hourly spend dashboards.
+- [dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - DeepSeek Harness plugin that serves sessions to phones as a PWA with lock-screen push notifications and shares sessions to other DSH desktops.
+- [dsh-zotero](https://github.com/Vncntvx/dsh-zotero) - DeepSeek Harness plugin that searches, reads, and cites papers from a local Zotero library with an auditable literature trail.
+- [dsh-zotero-bridge](https://github.com/PerryLink/dsh-zotero-bridge) - Read-only Zotero bridge for DeepSeek Harness that searches and reads the local library through the Local API or a copied SQLite database and registers items as REP evidence.
+- [Engramory](https://github.com/tinqiao-oss/engramory) - Curated, file-based long-term memory for DSH agents — plain markdown notes in one store shared across hosts, with the index size cap enforced as a monotonic `ctx.tools.guard()` refusal rather than a reminder. Install: `dsh plugin --profile <name> add dsh-engramory`.
+- [humanizer-ru](https://github.com/ilyautov/humanizer-ru) - Text-only `dsh.bundle` that mounts the humanizer-ru Agent Skill into DeepSeek Harness: rewrites Russian text to remove 64 markers of AI generation, with a corpus-calibrated scanner and audit mode; install with `dsh plugin --profile web add humanizer-ru` (npm) or `github:ilyautov/humanizer-ru`.
+- [kiwi-dsh-plugin](https://github.com/harrylabsj/kiwi) - Kiwi buyer plugin for DeepSeek Harness: mounts the kiwi-buyer-mcp server and ships a kiwi-buyer skill for sourcing, RFQs and negotiation on the Kiwi commerce network.
+- [LocalForge](https://github.com/orfeomorello/dsh-localforge) - LM Studio, Ollama, and vLLM adapter for DeepSeek Harness with live model discovery, auto-load, per-model concurrency limits, fallback chains, and Prometheus metrics.
+- [memory-eternal](https://github.com/EternalNight996/memory-eternal) - Memory plugin and MCP server for DeepSeek Harness that distills finished conversations into audited knowledge cards in a searchable local Markdown vault, with knowledge graph and review center.
+- [mneme](https://github.com/slow-stack/mneme) - Cross-session memory plugin for DeepSeek Harness: local SQLite + Markdown mirrors, background consolidation, 4-way recall (keyword / vector / BM25 / entity), 10 model tools, an MCP server and a memory panel; install with `dsh plugin add @modusensus/dsh-mneme`.
+- [Nia Teams DSH Plugin](https://github.com/nia-teams/agent-bridge) - Connects DeepSeek Harness agents to Nia Teams group chats with live activity and TaskBar tool approvals; install with `dsh plugin --profile web add @nia-teams/dsh-plugin`.
+- [OmAgents](https://github.com/omagents/omagents) - DeepSeek Harness plugin (also installable for OpenCode and Codex CLI) that bundles 34 agent skills (19 OmAgents + 15 Superpowers) and MCP servers, a native Web Client Job Board for asynchronous subagents with cancellation and recovery, and iterative multi-source deep research with gap detection.
+- [SteelUnion/dsh-confirm-gate](https://github.com/SteelUnion/dsh-confirm-gate) - Per-turn counter for persistent operations: it reminds the model, then stops and asks before going further. Read-only actions are not counted.
+- [SteelUnion/dsh-softsensor-hub](https://github.com/SteelUnion/dsh-softsensor-hub) - Event hub for DSH: collectors produce events, rules rank them into critical/warn/info, and the store keeps them for later review. It never acts on its own.
+- [SteelUnion/dsh-wechat-queue](https://github.com/SteelUnion/dsh-wechat-queue) - WeChat channel with a durable serial queue: messages land on disk first, one reply at a time, and unfinished work survives a restart.
+- [Vibe-Mathematics](https://github.com/ChongCyrus/Vibe-Mathematics) - Plugin bundle installing four multi-agent math problem-solving and cross-verification agent presets into DeepSeek Harness.
+- [whale-craft](https://github.com/yzi1b/whale-craft) - DeepSeek Harness plugin that runs a headless Minecraft bot per session, so the agent can join Java Edition servers and explore, build, and chat through tool calls; install with `dsh plugin add whale_craft`.
+
+### OpenCode Plugins
+
+OpenCode plugins are npm packages or local directories. Server plugins are registered in `opencode.json(c)` (`plugins`); CLI-only V2 plugins are registered in the global `cli.json` (`plugins`). Follow each project's documented installation instructions rather than applying server configuration to a CLI-only package. Add verified community plugins here in alphabetical order. The catalog records the `opencode` platform with repository and documentation links and omits any manifest-URL `install_url`: OpenCode resolves packages through its own installer, so no client-specific install target applies.
+
+- [Agents Panel](https://github.com/tazmen3/opencode-agents-panel) - OpenCode plugin to create, edit and use agents from a panel, with the spending of each agent and a button to stop one at work.
+- [Autocode](https://github.com/myurasov/Autocode) - OpenCode V2 plugin and self-hosted server that wake agents on a schedule, at a time or when idle, cap and track their spend, pass messages and locks between agents across machines, and hold their questions in an Inbox for the owner.
+- [Azure DevOps PR Review](https://github.com/WTLAIB/opencode-azure-devops-pr-review-v2) - OpenCode V2 plugin that reviews Azure DevOps Services pull requests from a URL without a local checkout, with separate verification in review/deep modes and comment previews.
+- [better-opencode-tools](https://github.com/dhaern/better-opencode-tools) - Three OpenCode plugins that replace the built-in glob, grep and read tools, keeping output inside the host budget with a continuation offset, enforcing search deadlines and returning results in a stable order.
+- [Context Panel](https://github.com/tazmen3/opencode-context-panel) - See what fills your OpenCode context, set the auto-compaction threshold, and check real model speed.
+- [CrewBee](https://github.com/CrewBeeLab/CrewBee) - OpenCode V1 and V2 Agent Team definition and task execution plugin (`crewbee` on npm) that defines multi-agent collaboration topologies as reusable 4-file Team assets, running isolated agent contexts in parallel across exploration, research, build, and multi-angle independent review to trade tokens for higher project quality.
+- [cursor-opencode-provider](https://github.com/oakimov/cursor-opencode-provider) - OpenCode plugin and AI SDK provider for Cursor subscription models over Cursor's Connect-RPC agent protocol.
+- [devin-opencode-provider](https://github.com/oakimov/devin-opencode-provider) - OpenCode plugin and AI SDK provider for Devin subscription models over Devin's Connect-RPC Cascade protocol.
+- [Ducksay](https://github.com/zhek/opencode-ducksay) - OpenCode TUI plugin that swims an ASCII duck across the session sidebar, types a short joke written by the session's model when a turn ends, and answers the `/duck` command.
+- [FewerOC](https://github.com/RUBRIC2013/FewerOC) - OpenCode V2 plugin that deterministically trims redundant old tool results (logs, superseded file reads, bulky JSON) before each request and keeps digest-verified recovery handles, with no dependencies, config, telemetry, or auxiliary model calls.
+- [FlowDeck](https://github.com/DVNghiem/FlowDeck) - OpenCode plugin that guides coding agents through structured task, review, execution, verification, and completion stages with persistent planning state and multi-agent workflows.
+- [hmoc-steward-acp](https://github.com/shynlee04/hmoc-steward-acp) - OpenCode V2 plugin that lets you use Devin, Antigravity, Claude Agent ACP, Cursor / Grok Build, and GitHub Copilot as model providers in the terminal and desktop apps.
+- [LitOpenCode](https://github.com/wjgoarxiv/litopencode) - OpenCode plans, builds, checks and records each lit task, so the next session picks up from a written handoff.
+- [OmAgents](https://github.com/omagents/omagents) - OpenCode (V1/V2), Codex CLI, and DeepSeek Harness plugin that bundles 34 agent skills (19 OmAgents + 15 Superpowers) and MCP servers, including a local search proxy with automatic provider fallback, persistent Python venvs, a durable Job Board for parallel background subagents, and iterative multi-source deep research with gap detection.
+- [OpenCode Agent Communicator](https://github.com/YidiDev/opencode-agent-communicator) - Native OpenCode V2 plugin for durable workspace-scoped messaging, requests, and advisory locks between independent root sessions on Linux x64, supporting stable OpenCode >=2.1.3 <2.3.0.
+- [OpenCode Attention Inbox](https://github.com/YidiDev/opencode-attention-inbox) - Independent OpenCode V2 TUI sidebar inbox for pending permissions, questions, and successful unread completions, with navigation-only session switching.
+- [Opencode Hush](https://github.com/federicobordon09-dev/opencode-Hush) - Minimal OpenCode sidebar for context pressure, Git branch, and session telemetry.
+- [OpenCode Message Nav](https://github.com/zhek/opencode-message-nav) - OpenCode TUI plugin that adds mouse-driven Prev/Next buttons under the Jump to latest row for moving quickly between user messages.
+- [OpenCode Tab Wrangler](https://github.com/YidiDev/opencode-tab-wrangler) - Preview-first OpenCode V2 CLI-only tab housekeeping with configurable idle cleanup and Corral recovery, closing tabs without deleting sessions.
+- [opencode-claude-memory](https://github.com/kuitos/opencode-claude-memory) - OpenCode plugin providing persistent local-first Markdown memory compatible with Claude Code, with LLM recall, auto extraction, and consolidation.
+- [opencode-cmux](https://github.com/0xCaso/opencode-cmux) - OpenCode plugin that sends cmux desktop notifications and sidebar status updates when a session finishes, errors, or needs a permission or an answer.
+- [opencode-cursor](https://github.com/Nomadcxx/opencode-cursor) - OpenCode plugin for Cursor subscription models with streaming, thinking, tool calls, MCP support, and browser login through Cursor CLI or API-key authentication through the SDK.
+- [opencode-cursor (stablekernel)](https://github.com/stablekernel/opencode-cursor) - OpenCode V1 and V2 plugin that adds Cursor as a native provider backed by the official Cursor SDK, published on npm as `@stablekernel/opencode-cursor`.
+- [opencode-deja](https://github.com/vshulcz/deja-vu) - OpenCode plugin (`opencode-deja` on npm) that exposes local session history across forty-three coding agents with recall, session digest and file blame tools plus automatic session-start and pre-compaction recall.
+- [opencode-forge](https://github.com/chriswritescode-dev/opencode-forge) - OpenCode V2 plugin that runs plan-driven coding loops in isolated git worktrees with an auditor reviewing each section, plus sandboxed execution and a TUI loop dashboard.
+- [opencode-goal-plugin](https://github.com/prevalentWare/opencode-goal-plugin) - OpenCode plugin for persistent goals, completion evidence, and idle auto-continuation.
+- [opencode-honcho](https://github.com/plastic-labs/opencode-honcho) - OpenCode V1 and V2 plugin that gives the agent persistent Honcho memory across sessions and restarts, saving each conversation, adding the user's profile at session start, and providing `honcho_*` recall tools and a `honcho-memory` skill.
+- [opencode-kling-ai](https://github.com/klingai-developer/opencode-kling-ai) - Official Kling AI Global plugin for OpenCode registering Streamable HTTP OAuth MCP (https://kling.ai/mcp/plugin) and multimodal Agent Skills for Kling 4.5 Preview, Kling 4.0, Image 4.0, Audio 1.0, Motion Control, and Elements.
+- [opencode-kling-ai-cn](https://github.com/klingai-developer/opencode-kling-ai-cn) - Official Kling AI China Mainland plugin for OpenCode registering Streamable HTTP OAuth MCP (https://klingai.com/mcp/plugin) and bilingual Agent Skills for 可灵 4.5 Preview, Kling 4.0, Image 4.0, Audio 1.0, Motion Control, and Elements.
+- [opencode-model-orchestrator](https://github.com/yuseferi/opencode-model-orchestrator) - OpenCode V2 plugin that helps cut subagent costs by routing routine work to lower-cost models, with tool guards and savings estimates in the HUD.
+- [opencode-plugins](https://github.com/rizal72/opencode-plugins) - OpenCode plugins: a model picker with each model's intelligence and tok/s beside its price, one-click updates of installed plugins, git status, session search, and a cup of coffee that keeps a Mac awake while the agent works.
+- [opencode-shipstatic](https://github.com/shipstatic/opencode) - OpenCode V2 plugin that adds the hosted ShipStatic MCP server and its publish-online skill, so OpenCode publishes static sites with no account and returns a link to share.
+- [opencode-wakelock](https://github.com/IgnisDa/opencode-wakelock) - OpenCode plugin that prevents system sleep on macOS and Linux during agent sessions and while managed background shell commands run in OpenCode V2.
+- [opencode-web-research](https://github.com/DoubleM26/opencode-web-research) - OpenCode 2.6 plugin for cited web research with background jobs and follow-ups that reuse saved research.
+- [OpenUltraCode](https://github.com/norandom/OpenUltraCode) - OpenCode plugin and skill bundle adding UltraCode-style slash commands, role agents, and verification tools for build, debug, research, and fusion workflows.
+- [Peak Badge](https://github.com/hugobatista/opencode-peak-badge) - OpenCode V2 plugin that shows a live `[PEAK]`/`[OFF-PEAK]` badge in the TUI footer and Desktop header, driven by configurable UTC peak windows per provider/model and shared between both surfaces.
+- [Prompt Logger](https://github.com/hugobatista/opencode-prompt-logger) - OpenCode V2.4.3+ plugin that records the assembled system prompt and raw provider request bodies per model request, with a TUI and Desktop viewer, per-session deduplication, retention limits and a bounded RPC.
+- [Relay](https://github.com/knopkem/relay) - OpenCode plugin pipeline that plans with a strong model, implements with a fast one, then verifies and audits the work through file-based handoffs and a one-line protocol.
+- [RTL_OpenCode](https://github.com/programmer-1998/RTL_OpenCode) - OpenCode plugin that fixes bidirectional Persian, Arabic, and Hebrew text rendering with Unicode isolates, keeping code blocks and paths intact.
+- [Scratch Chat for OpenCode Desktop V2](https://github.com/javicordero/opencode-scratch-chat) - Start conversations without an associated project, iterate on ideas with AI, convert them into projects while preserving conversation history and generated files, and create new projects directly from OpenCode.
+- [Scratch Chat for OpenCode Rune](https://github.com/javicordero/opencode-rune-scratch-chat) - Start conversations without an associated project, iterate on ideas with AI, convert them into projects while preserving conversation history and generated files, and create new projects directly from OpenCode Rune.
+- [TokenDefrag](https://github.com/yuseferi/token-defrag) - OpenCode V2 plugin that shortens large tool results and failed shell logs before the model reads them in opt-in live mode (28.4% fewer prompt tokens in a hosted noisy-build test); the same CLI also wraps Claude Code and estimates savings offline.
+- [Usage Insights](https://github.com/hugobatista/opencode-usage-insights) - OpenCode V2 plugin that shows per-turn and per-session cost in the TUI and Desktop, with a `/usage-insights` panel, token and cache metrics, latency, local history and an OpenCode Go allowance forecast.
+- [usage-lens](https://github.com/juanmicl/usage-lens) - OpenCode V2 plugin that adds a `/usage-lens` page with tokens by agent and by model, the largest conversations, what entered the context by source, and up to five recommendations.
+
+### ZCode Plugins & Localization
+
+ZCode (Z.ai) ships its desktop UI with en-US/zh-CN dictionaries compiled into
+`app.asar`; community packs add further locales on top of an installed app.
+Add verified community localization packs and plugins here in alphabetical order.
+
+- **[zcode-ru](https://github.com/warment/zcode-ru)** — Russian (ru-RU) localization pack for the ZCode desktop app (3.10.1): 5,018 UI strings (100% of the renderer corpus), third language in the selector with English fallback, one-command installer with backup/restore. MIT.
+
+## Formats & Development
+
+AI extensions use several overlapping formats. Agent Skills provide reusable instructions, MCP servers expose tools and data, DeepSeek Harness loads Cordis modules/npm packages, and client-specific plugin manifests package those capabilities for installation. Grok Build and Kimi Code each have native plugin manifests and runtime installers. Prefer open formats where practical, then add client adapters for the assistants you support.
+
+### Getting Started
+
+- [Official Docs: Agent Skills](https://developers.openai.com/codex/skills) - The skill authoring format.
+- [Official Docs: Build Plugins](https://developers.openai.com/codex/plugins/build) - Author and package plugins.
+- [Plugin Structure](https://developers.openai.com/codex/plugins/build#create-a-plugin-manually) - `.codex-plugin/plugin.json` manifest format.
+
+### Codex-Compatible Plugin Anatomy
+
+```
+my-plugin/
+├── .codex-plugin/
+│   └── plugin.json          # Required: name, version, description, skills path
+├── skills/
+│   └── my-skill/
+│       ├── SKILL.md          # Required: skill instructions + metadata
+│       ├── scripts/          # Optional: executable scripts
+│       └── references/       # Optional: docs and templates
+├── apps/                     # Optional: app integrations
+└── mcp.json                  # Optional: MCP server configuration
+```
+
+### DeepSeek Harness Plugin Anatomy
+
+DeepSeek Harness plugins export a Cordis `apply` function. Installable packages
+declare a `dsh.bundle` entry in `package.json`; they do not need a
+`.codex-plugin/plugin.json` file.
+
+```ts
+import type { Context } from '@deepseek-ai/cordis'
+
+export const name = 'my-plugin'
+
+export function apply(ctx: Context) {
+  // Register services, tools, or UI contributions with ctx.
+}
+```
+
+Install a published package or GitHub package through the DSH profile manager:
+
+```bash
+dsh plugin add <npm-package-or-github-spec>
+```
+
+### Grok Plugin Anatomy
+
+Grok Build plugins can group skills, commands, agents, hooks, MCP servers, and
+LSP configuration. A repository can describe the bundle with an optional
+`.grok-plugin/plugin.json` manifest and can publish it through a Grok
+marketplace catalog.
+
+```text
+my-plugin/
+├── .grok-plugin/
+│   └── plugin.json          # Optional native manifest
+├── skills/                  # Optional Agent Skills
+├── commands/                # Optional slash commands
+├── agents/                  # Optional subagents
+└── .mcp.json                # Optional MCP servers
+```
+
+Install a GitHub repository with:
+
+```bash
+grok plugin install owner/repo --trust
+```
+
+### Kimi Plugin Anatomy
+
+Kimi Code plugins can expose skills, agents, and MCP servers. Current Kimi Code
+plugins use `kimi.plugin.json`; earlier plugin bundles may use
+`.kimi-plugin/plugin.json` or `plugin.json`. Follow the repository's manifest
+and installation instructions.
+
+```text
+my-plugin/
+├── kimi.plugin.json         # Current Kimi Code manifest
+├── skills/                  # Optional skills
+├── agents/                  # Optional agents
+└── mcpServers/              # Optional MCP server definitions
+```
+
+Install a GitHub repository from Kimi Code with:
+
+```text
+/plugins install https://github.com/owner/repo
+```
+
+### Codex Plugin Creator
+
+Use the built-in skill to scaffold a new plugin:
+
+```
+$plugin-creator
+```
+
+### Publishing
+
+Distribution varies by client. Most projects publish from a GitHub repository; compatible Codex bundles can also use local marketplaces (`~/.agents/plugins/marketplace.json`) or repo marketplaces (`$REPO_ROOT/.agents/plugins/marketplace.json`). Follow each target client's current packaging and installation documentation.
+
+For this curated list, the README is the editorial source of truth. Generated JSON files provide compatibility exports for registry and automation consumers; they are not a promise that every entry can be installed directly from this repository.
+
+## Validate Before You Ship
+
+After scaffolding with `$plugin-creator`, use [`plugin-scanner`](https://github.com/hashgraph-online/hol-guard) as your quality gate before publishing, review, or distribution.
+
+For skill/plugin authoring workflows, [Codex SkillForge](https://github.com/f0d010c/skillforge) provides an ESLint-style CLI and GitHub Action for scaffolding, linting, smoke-testing, and packaging Codex skills/plugins before publishing.
+
+### Local Preflight
+
+```bash
+pipx run plugin-scanner lint .
+pipx run plugin-scanner verify .
+```
+
+### PR Gate (GitHub Actions)
+
+```yaml
+- uses: hashgraph-online/ai-plugin-scanner-action@b67168dd3a3bba00275ce5a45c5da190c282cee5 # v1.2.832
+  with:
+    plugin_dir: "."
+    fail_on_severity: high
+```
+
+### Submission Preflight
+
+Use scanner outputs as evidence for maintainers/reviewers:
+
+- Structural lint results
+- Publish-readiness verification output
+- SARIF/findings for CI and code scanning
+
+The score is best used as a quick trust signal and triage summary (not the only readiness signal).
+
+## Guides & Articles
+
+- [Best Pi extensions for unattended runs: 20 tested](https://orbi.build/blog/best-pi-extensions/?ref=dir-awesome-ai-plugins) - 20 Pi coding agent extensions tested with no terminal or desktop session (MCP, web search, subagents, task and command guards); which work, which change config for the next session, and which need a UI. By the Orbi team.
+- [Claude Finance Plugin: Every Skill Explained](https://agentsfinance.io/entries/guide-claude-finance-plugin-skills-prompts-2026/) - Walkthrough of the eight skills in Anthropic's open finance plugin for Claude (journal entries, reconciliation, financial statements, variance analysis, SOX testing), with example prompts and first-hand practitioner reports.
+- [Codex Plugins, Visually Explained](https://adithyan.io/blog/codex-plugins-visual-explainer) - Visual walkthrough by @adithyan.
+- [Codex Plugins: Slack, Figma, Google Drive](https://arstechnica.com/ai/2026/03/openai-brings-plugins-to-codex-closing-some-of-the-gap-with-claude-code/) - Ars Technica feature deep dive.
+- [Codex v0.117.0 Plugin Walkthrough](https://reddit.com/r/codex/) - Reddit explainer.
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
+- [How to Evaluate an Agent Skill Before Installing](https://skilldex.io/guides/evaluate-agent-skills) - Practical checklist for reviewing an agent skill's upstream source, permissions, dependencies, and license before installation.
+- [OpenAI's Codex Gets Plugins](https://thenewstack.io/openais-codex-gets-plugins/) - The New Stack ecosystem overview.
+
+## Related Projects
+
+- [AgentCraft Claude Code Skills](https://agentcraft.dev/en/skills/) - Directory of Claude Code skills organized by category, with descriptions, installs or stars, and install commands.
+- [AIGrowthRank](https://aigrowthrank.com/en/skills/) - Catalog of agent skills, Claude and Codex plugins and MCP servers for marketing and sales, with dated passive code reviews where public source is available.
+- [Awesome DeepSeek Harness Plugins](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) - Community-maintained DSH plugin list and discovery reference.
+- [awesome-ai-coding-tools](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) - Curated 3-tier taxonomy of coding agents, CLI harnesses, MCP servers, `AGENTS.md` templates, and local LLM execution guides.
+- [awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) - Codex-focused catalog that inspired this cross-platform list.
+- [Claude Market](https://www.claudemarket.ai) - Directory and marketplace for AI agent skills, plugins, MCP servers, and workflows for Claude Code, Codex, and other agent tools.
+- [dsplugin.app](https://dsplugin.app/) - DeepSeek Harness plugin directory.
+- [FindOpenSource Agent Skill Builder](https://findoss.dev/en/skills) - Free, no-login web tool that turns a selection from 346 open-source agent skills (10 packs) into one paste-in install prompt or the matching `npx skills add` commands for Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot or OpenCode, at project or global scope.
+- [HOL Plugin Registry](https://hol.org/registry/plugins) - Browse plugins with scanner-backed security analysis and trust scores.
+- [Kimi Code](https://github.com/MoonshotAI/kimi-code) - Official Kimi Code runtime and plugin documentation.
+- [omp packages](https://omppackages.com) - Catalog of Oh My Pi (omp) plugins that also tracks which Pi packages work on omp, with install-test results and README status badges.
+- [Takes video agents list](https://gettakes.app/video-agents) - Free list of 47 skills, MCP servers and tools for making video with Claude Code, Codex, Cursor and Gemini CLI, each with its install line.
+- [xAI Grok Plugin Marketplace](https://github.com/xai-org/plugin-marketplace) - Official Grok Build plugin marketplace and catalog format.
+
+## Claim Your Plugin
+
+Verify ownership of your plugin on the [HOL Plugin Registry](https://hol.org/registry/plugins) to display a verified badge on your listing.
+
+### How to claim
+
+1. Go to [hol.org/guard/plugins](https://hol.org/guard/plugins) and sign in with GitHub
+2. Find your plugin in the list and click **Verify Ownership**
+3. Authorize the read-only GitHub connection (view your profile, email, and public org membership — no write access)
+4. Once verified, your plugin listing will display a **Verified** badge
+
+That's it. The verification confirms you are the repository owner or an organization admin. Plugins owned by organizations may require additional review.
+
+> **Note:** You only need to verify once per plugin. If your verification needs to be reset, contact support at `support@hol.org`.
+
+## Plugin Trust Scores
+
+Every plugin in this list is automatically ingested by the [HOL Plugin Registry](https://hol.org/registry/plugins), which runs each through the [`plugin-scanner`](https://github.com/hashgraph-online/hol-guard) to produce a trust score and security analysis.
+
+A snapshot of scored installable plugins (plus modeled Guard runtime fixtures and public advisories) is published on Hugging Face as [HOL Plugin Security](https://huggingface.co/datasets/HashgraphOnline/hol-plugin-security). Scan ≠ safety guarantee. Catalog plugin count is not the Registry Broker agent catalog. HOL publishes it; not independent validation.
+
+Each plugin gets a detailed breakdown across six factors:
+
+- **Installability** - Can the plugin be installed and run without errors?
+- **Maintenance** - Is the repo actively maintained with clear documentation?
+- **MCP Posture** - How securely are MCP servers configured?
+- **Plugin Security** - Does the manifest follow security best practices?
+- **Provenance** - Can the publisher's identity be verified?
+- **Publisher Quality** - Does the publisher have a track record of quality releases?
+
+You can embed a trust badge in your plugin's README:
+
+```
+[![Plugin Name on HOL Registry (Trust Score)](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3DOWNER%252FREPO%26metric%3Dtrust%26style%3Dfor-the-badge%26label%3DPlugin+Name)](https://hol.org/registry/plugins/OWNER%2FREPO)
+```
+
+Replace `OWNER%2FREPO` with your plugin's GitHub owner and repo name (URL-encoded slash). Metrics available: `trust`, `security`. Styles: `flat`, `flat-square`, `plastic`, `for-the-badge`, `social`.
+
+### HOL Guard Protection Badge
+
+Show that your plugin repo is protected by [HOL Guard](https://hol.org/guard):
+
+```
+[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fguard%2FOWNER%2FREPO%3Fstyle%3Dflat-square)](https://hol.org/guard)
+```
+
+The badge checks your repo for HOL Guard adoption (config files, CI workflows, dependencies) and displays `Protected` (green) or `Unprotected` (grey). To get the badge:
+
+1. Install HOL Guard: `pipx install hol-guard && hol-guard init`
+2. Or add the scanner to CI: `uses: hashgraph-online/ai-plugin-scanner-action@b67168dd3a3bba00275ce5a45c5da190c282cee5 # v1.2.832`
+3. Add the badge markdown to your README (replace `OWNER%2FREPO`)
+
+## Plugin Quality
+
+If you received a scanner report on your repo, check the [Scanner Guide](SCANNER_GUIDE.md) for setup instructions, common fixes, and CI setup.
+
+## Contributing
+
+Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
+
+To add a plugin:
+
+1. Fork this repo and add a line per plugin (or one whole-marketplace entry; see [CONTRIBUTING.md](CONTRIBUTING.md#claude-code-submissions)) to the appropriate section in `README.md` (alphabetical order)
+2. Submit a PR with the plugin repo URL. Scanner CI in the source repository is optional for listing and recommended for security.
+
+**You do not need to copy plugin files into this repo.** A generator fetches your bundle from your source repo and regenerates catalog files automatically.
