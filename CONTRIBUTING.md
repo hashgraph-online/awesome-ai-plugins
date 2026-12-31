@@ -106,7 +106,12 @@ is no separate `Claude Code Plugins` subsection.
     `.claude-plugin/plugin.json` represents all plugins in the marketplace. If
     `.claude-plugin/marketplace.json` contains only one valid plugin entry, a
     single listing resolves that plugin's `install_url` even when the display
-    name differs.
+    name differs. This single-entry fallback applies only while the repository
+    is otherwise unlisted. When the repository already appears in an upstream
+    feed (for example the Codex catalog), or this catalog lists the repository
+    more than once, the row is a shared-repository entry and must use the
+    individual-name rule below; an unrelated display label does not claim the
+    lone marketplace entry.
   - **Individual named entries:** To list plugins from a shared marketplace
     repository separately with their own `install_url`, add one alphabetical
     line per plugin linking to the same `https://github.com/owner/repo` URL.
@@ -147,9 +152,9 @@ these optional steps. Do not claim, sign up, or buy anything on their behalf.
    the owner-verified badge and opens the plugin dashboard.
 2. **From the dashboard:** add the verified badge to the README (HOL opens the
    pull request, the owner merges it) and publish a short story about the plugin.
-3. **Optional, paid:** [HOL Blue or HOL Gold](https://hol.org/checkmark?utm_source=github&utm_medium=docs&utm_campaign=agent_handoff&utm_content=contributing)
-   adds a checkmark beside the listing name and full owner insights.
-   Paid plans and sponsored placements do not change trust score or ranking.
+3. **Optional, free:** [download HOL Guard](https://hol.org/guard/download?utm_source=github&utm_medium=docs&utm_campaign=agent_handoff&utm_content=contributing).
+   It asks the owner before a coding agent runs a risky command and can cut token use.
+   Installing Guard does not change trust score or ranking.
 
 The contribution-gate comment on the pull request repeats these steps with the
 exact claim link.
@@ -213,16 +218,21 @@ trust-score benefit. Missing scanner CI does not replace or waive the required
 centralized scan.
 Reruns update the existing bot comment and check in place.
 
-Every pull request author must star this repository before their pull request
-can merge. The trusted `.github/workflows/require-repo-star.yml` workflow
-publishes the `Repository Star Gate` check on the pull request head. It reads
-only pull request metadata and GitHub star state; it does not execute fork
-code. The check runs on pull request activity, when a repository star is
-created, every 15 minutes, and through manual workflow dispatch. If the check
-fails, star the repository and wait for the automatic refresh. Removing the
-star returns the check to failure during the next reconciliation. Pull requests
-authored by GitHub automation accounts are exempt because those accounts cannot
-star repositories.
+Every author of a pull request opened at or after the default-branch rollout
+commit recorded by `.github/hol-guard-star-gate-activation` must star
+[HOL Guard](https://github.com/hashgraph-online/hol-guard) before their pull
+request can merge. Pull requests opened before that rollout commit retain a
+legacy exemption. The trusted
+`.github/workflows/require-repo-star.yml` workflow publishes the `Repository
+Star Requirement` status on the pull request head; the status name is retained
+for ruleset compatibility. The workflow reads only pull request metadata and
+public HOL Guard star state. It does not execute fork code. Because GitHub does
+not send this repository an event when HOL Guard is starred, the status
+refreshes on pull request activity, every 15 minutes, and through manual
+workflow dispatch. If the status fails, star HOL Guard and wait for the
+automatic refresh. Removing the star returns the status to failure during the
+next reconciliation. Pull requests authored by GitHub automation accounts are
+exempt because those accounts cannot star repositories.
 
 The scheduled `.github/workflows/audit-catalog.yml` workflow rechecks every
 Community Plugins listing, including entries added before ecosystem-surface
@@ -273,7 +283,8 @@ Guard. Your source repository needs no code or scanner-CI changes for this
 separate contribution.
 
 To request a guide for your project, check the optional guide request in this
-repository's PR template. You can also begin with the
+repository's PR template. It arrives as a comment on your pull request, usually
+within a few minutes. You can also begin with the
 [MCP contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/mcp-server-contributions.md)
 or the [command contribution guide](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/extensions/contributing.md).
 The guide request does not guarantee that a useful profile can be established.
