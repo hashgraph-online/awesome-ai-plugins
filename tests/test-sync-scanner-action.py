@@ -66,6 +66,26 @@ class SyncScannerActionTests(unittest.TestCase):
                 self.assertEqual(MODULE.update_files("v1.1.0", "b" * 40, check=False), [template])
             self.assertEqual(template.read_text(), current)
 
+    def test_update_files_pins_movable_tags_and_nothing_else(self) -> None:
+        action = "hashgraph-online/ai-plugin-scanner-action"
+        pin = f"{action}@{'b' * 40} # v1.1.0"
+        cases = {
+            f"- uses: {action}@v1\n": f"- uses: {pin}\n",
+            f"add `uses: {action}@v1` to CI\n": f"add `uses: {pin}` to CI\n",
+            f"- uses: {action}@v1.0.3\n": f"- uses: {pin}\n",
+            f"- uses: {action}@{'a' * 40}\n": f"- uses: {pin}\n",
+            f"- uses: {action}@{'a' * 40}  # v1.0.0\n": f"- uses: {pin}\n",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "guide.md"
+            for old, new in cases.items():
+                other = f"{action}@<full-commit-sha>\nactions/checkout@v1\n"
+                path.write_text(old + other)
+                with patch.object(MODULE, "PINNED_FILES", (path,)):
+                    MODULE.update_files("v1.1.0", "b" * 40, check=False)
+                    self.assertEqual(path.read_text(), new + other)
+                    self.assertEqual(MODULE.update_files("v1.1.0", "b" * 40, check=False), [])
+
 
 if __name__ == "__main__":
     unittest.main()
