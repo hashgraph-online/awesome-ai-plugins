@@ -413,6 +413,8 @@ INSTALL_EVIDENCE_RE = re.compile(
     r"(?i)(?:npx\s+skills\s+add|agent\s+skills?|mcp\s+server|"
     r"model\s+context\s+protocol|(?:claude|codex|grok|kimi|herdr|opencode)\s+plugin|"
     r"dsh\s+plugin|"
+    r"(?m:^[ \t]*(?:\$[ \t]+)?|`)hermes[ \t]+plugins[ \t]+enable[ \t]+"
+    r"[a-z0-9][a-z0-9_-]*(?=`|[ \t]*\r?(?:\n|$))|"
     r"(?m:^[ \t]*(?:\$[ \t]+)?|`)omp[ \t]+plugin[ \t]+install[ \t]+"
     r"[a-z0-9][a-z0-9._-]*@[a-z0-9][a-z0-9._-]*(?=`|[ \t]*\r?(?:\n|$)))"
 )
@@ -453,6 +455,11 @@ def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -
     for path, surface in KNOWN_MANIFESTS.items():
         if path in paths:
             surfaces.add(surface)
+    if ".claude-plugin/marketplace.json" in paths and any(
+        re.fullmatch(r"plugins/[^/]+/\.claude-plugin/plugin\.json", path)
+        for path in paths
+    ):
+        surfaces.add("claude-code")
     if any(
         path.endswith("/SKILL.md")
         and not path.startswith(("docs/", "examples/"))
