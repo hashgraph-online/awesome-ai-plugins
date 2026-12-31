@@ -530,13 +530,18 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         body = self.render(self.scan_result(), "success", [self.scan_report(score=88, findings=[])])
 
         self.assertIn(MODULE.HANDOFF_HEADING, body)
-        self.assertIn("once this pull request merges", body)
+        self.assertIn("- **Your team's project?** Claim it after the merge: [claim `owner/plugin`]", body)
         self.assertIn("https://hol.org/guard/plugins?claim=owner%2Fplugin&utm_source=github&utm_medium=pr_comment"
                       "&utm_campaign=agent_handoff&utm_content=pr_open", body)
-        self.assertIn("**Optional, free:** [download HOL Guard](https://hol.org/guard/download?utm_source=github", body)
+        self.assertNotIn("guard/download", body)
         self.assertNotIn("HOL Gold", body)
-        self.assertIn(MODULE.HANDOFF_GUARD_NOTE, body)
         self.assertLess(body.index(MODULE.HANDOFF_HEADING), body.index(MODULE.COMMENT_MARKER))
+
+    def test_contributor_can_claim_an_own_project_before_the_merge(self):
+        body = self.render({**self.scan_result(), "author_login": "Owner"}, "success", [self.scan_report(score=88)])
+        self.assertIn("- **Claim the listing** (now, active after the merge): [claim `owner/plugin`]", body)
+        self.assertLess(body.index("|"), body.index(MODULE.HANDOFF_HEADING))
+        self.assertLess(body.index(MODULE.HANDOFF_HEADING), body.index("<details>"))
 
     def test_failed_listing_still_hands_off_after_fix_instructions(self):
         body = self.render(self.scan_result(), "failure", [self.scan_report()])
@@ -601,7 +606,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
             with self.subTest(name=name):
                 text = (root / name).read_text(encoding="utf-8")
                 self.assertIn(MODULE.HANDOFF_HEADING, text)
-                self.assertIn(MODULE.HANDOFF_GUARD_NOTE, text)
+                self.assertIn("Installing Guard does not change trust score or ranking.", text)
                 self.assertIn("utm_campaign=agent_handoff", text)
 
 class PullRequestStillOpenTests(unittest.TestCase):
