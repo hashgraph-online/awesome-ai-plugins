@@ -6,7 +6,7 @@
 
 <h1 align="center">Awesome AI Plugins</h1>
 
-<p align="center">A curated, cross-platform list of plugins, skills MCP servers, apps, and agent tools for AI assistants.</p>
+<p align="center">A curated, cross-platform list of plugins, skills, MCP servers, apps, and agent tools for AI assistants.</p>
 
 <p align="center">
   <a href="https://hol.org/registry/plugins">
