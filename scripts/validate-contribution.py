@@ -455,6 +455,11 @@ def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -
     for path, surface in KNOWN_MANIFESTS.items():
         if path in paths:
             surfaces.add(surface)
+    if ".claude-plugin/marketplace.json" in paths and any(
+        re.fullmatch(r"plugins/[^/]+/\.claude-plugin/plugin\.json", path)
+        for path in paths
+    ):
+        surfaces.add("claude-code")
     if any(
         path.endswith("/SKILL.md")
         and not path.startswith(("docs/", "examples/"))
@@ -473,6 +478,15 @@ def source_ecosystem_evidence(contribution: Contribution, default_branch: str) -
     return EcosystemEvidence(tuple(sorted(surfaces)), guard_signals(readme))
 
 
+def missing_surface_error(contribution: Contribution) -> ValidationError:
+    """Name the failure. publish-open-pr-checks.py recognizes this text and explains what to add."""
+
+    return ValidationError(
+        f"{contribution.url} does not expose a recognized AI extension surface "
+        "such as a plugin manifest, Agent Skill, MCP server, or documented client install"
+    )
+
+
 def validate_ecosystem_entry(
     contribution: Contribution, default_branch: str | None
 ) -> EcosystemEvidence:
@@ -484,10 +498,7 @@ def validate_ecosystem_entry(
         )
     evidence = source_ecosystem_evidence(contribution, default_branch)
     if not evidence.surfaces:
-        raise ValidationError(
-            f"{contribution.url} does not expose a recognized AI extension surface "
-            "such as a plugin manifest, Agent Skill, MCP server, or documented client install"
-        )
+        raise missing_surface_error(contribution)
     marker = re.search(r"<!--\s*platform:\s*([a-z0-9-]+)\s*-->", contribution.description)
     if marker and marker.group(1) == "standalone" and evidence.has_skill and set(evidence.surfaces) <= {
         "agent-skills",
