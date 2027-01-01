@@ -298,7 +298,8 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertIn("@builder", body)
         self.assertIn("12 more points", body)
         self.assertIn("| Source repository |", body)
-        self.assertIn("| Severity | Rule | Hits | How to fix |", body)
+        self.assertIn("- **🔴 high** `HARDCODED_SECRET`", body)
+        self.assertNotIn("| How to fix |", body)
         self.assertIn("`HARDCODED_SECRET`", body)
         self.assertIn("blob/" + "a" * 40 + "/src/config.py#L12", body)
         self.assertIn("×2", body)
@@ -353,10 +354,10 @@ class PublishOpenPrChecksTests(unittest.TestCase):
             reports=[self.scan_report(score=88, findings=[])],
             guard_candidates=[{"owner": "owner", "repo": "plugin", "signals": ("write-verification", "receipts")}],
         )
-        self.assertIn("Optional HOL Guard opportunity", body)
-        self.assertIn("`write-verification`", body)
-        self.assertIn("`receipts`", body)
-        self.assertIn("does not affect the scanner score or merge decision", body)
+        self.assertIn("### Optional: a HOL Guard extension", body)
+        self.assertIn("commands of `owner/plugin`", body)
+        self.assertNotIn("write-verification", body)
+        self.assertIn("does not affect the score or the review", body)
 
     def test_guard_detector_reads_only_public_readme_signals(self):
         encoded = MODULE.base64.b64encode(b"Writes use reconciliation and produce signed receipts.").decode()
@@ -489,7 +490,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
 
         output = published[0]["output"]
         self.assertEqual(output["title"], "Scan score 63 / 100 (needs 75)")
-        self.assertIn("| Severity | Rule | Hits | How to fix |", output["summary"])
+        self.assertIn("- **🔴 high** `HARDCODED_SECRET`", output["summary"])
         self.assertNotIn(MODULE.COMMENT_MARKER, output["summary"])
         upsert.assert_called_once()
 
@@ -530,13 +531,18 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         body = self.render(self.scan_result(), "success", [self.scan_report(score=88, findings=[])])
 
         self.assertIn(MODULE.HANDOFF_HEADING, body)
-        self.assertIn("once this pull request merges", body)
+        self.assertIn("- **Your team's project?** Claim it after the merge: [claim `owner/plugin`]", body)
         self.assertIn("https://hol.org/guard/plugins?claim=owner%2Fplugin&utm_source=github&utm_medium=pr_comment"
                       "&utm_campaign=agent_handoff&utm_content=pr_open", body)
-        self.assertIn("**Optional, free:** [download HOL Guard](https://hol.org/guard/download?utm_source=github", body)
+        self.assertNotIn("guard/download", body)
         self.assertNotIn("HOL Gold", body)
-        self.assertIn(MODULE.HANDOFF_GUARD_NOTE, body)
         self.assertLess(body.index(MODULE.HANDOFF_HEADING), body.index(MODULE.COMMENT_MARKER))
+
+    def test_contributor_can_claim_an_own_project_before_the_merge(self):
+        body = self.render({**self.scan_result(), "author_login": "Owner"}, "success", [self.scan_report(score=88)])
+        self.assertIn("- **Claim the listing** (now, active after the merge): [claim `owner/plugin`]", body)
+        self.assertLess(body.index("|"), body.index(MODULE.HANDOFF_HEADING))
+        self.assertLess(body.index(MODULE.HANDOFF_HEADING), body.index("<details>"))
 
     def test_failed_listing_still_hands_off_after_fix_instructions(self):
         body = self.render(self.scan_result(), "failure", [self.scan_report()])
@@ -601,7 +607,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
             with self.subTest(name=name):
                 text = (root / name).read_text(encoding="utf-8")
                 self.assertIn(MODULE.HANDOFF_HEADING, text)
-                self.assertIn(MODULE.HANDOFF_GUARD_NOTE, text)
+                self.assertIn("Installing Guard does not change trust score or ranking.", text)
                 self.assertIn("utm_campaign=agent_handoff", text)
 
 class PullRequestStillOpenTests(unittest.TestCase):
