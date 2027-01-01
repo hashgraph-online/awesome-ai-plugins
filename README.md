@@ -1352,6 +1352,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Afar](https://github.com/nk-batman21/afar) - Claude Code plugin to watch and approve sessions from a phone or browser over an end-to-end encrypted link, let Claude use the Chrome you are signed in to, and keep your own work and personal accounts apart.
 - [affine-mcp-server](https://github.com/DAWNCR0W/affine-mcp-server) - MCP server exposing AFFiNE workspaces, documents, and databases to AI clients over stdio or HTTP.
 - [Agent Face](https://github.com/ericphamhoangdev/agent-face-skills) - Agent skills that give a coding agent a small always-on-top desktop face showing its state (working, thinking, happy, stuck) with captions and lip-synced voice clips.
+- [Agent Lookout](https://github.com/Olanetsoft/agent-lookout) - Local, read-only dashboard that shows every running Claude Code and Codex session on one page and which Claude Code sessions are waiting for you.
 - [Agent Message Queue](https://github.com/avivsinai/agent-message-queue) - File-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations.
 - [Agent QA](https://github.com/vostride/agent-qa) - MCP server and Agent Skills for authoring, running, and triaging natural-language web and mobile tests with reusable execution memory.
 - [Agent Vision](https://github.com/zfifteen/agent-vision) - macOS-only local camera plugin for explicit snapshots, streaming controls, and file-backed image input.
