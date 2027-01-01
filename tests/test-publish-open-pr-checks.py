@@ -1,6 +1,7 @@
 import importlib.util
 import io
 import json
+import sys
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
@@ -13,6 +14,14 @@ SPEC = importlib.util.spec_from_file_location(
 )
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
+
+VALIDATOR_SPEC = importlib.util.spec_from_file_location(
+    "validate_contribution_for_publisher",
+    Path(__file__).resolve().parents[1] / "scripts/validate-contribution.py",
+)
+VALIDATOR = importlib.util.module_from_spec(VALIDATOR_SPEC)
+sys.modules[VALIDATOR_SPEC.name] = VALIDATOR
+VALIDATOR_SPEC.loader.exec_module(VALIDATOR)
 
 
 class PublishOpenPrChecksTests(unittest.TestCase):
@@ -429,6 +438,37 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertTrue(body.endswith("\n" + MODULE.COMMENT_MARKER))
         self.assertIn("- entry is not alphabetical", body)
         self.assertNotIn("scanner CI", body)
+        self.assertIn("### ✍️ Expected format", body)
+        self.assertNotIn("artifact", body)
+
+    def failed(self, *reasons):
+        return MODULE.remediation_comment(
+            {"pr_number": 411, "state": "failure", "author_login": "builder", "failure_reasons": list(reasons)},
+            "failure", "Contribution requirements failed", "summary", "https://github.com/example/repo/actions/runs/1",
+        )
+
+    def test_missing_extension_surface_says_what_to_add(self):
+        missing = [
+            str(VALIDATOR.missing_surface_error(VALIDATOR.Contribution("Name", f"https://github.com/example/{name}", "example", name, "text")))
+            for name in ("one", "two", "one")
+        ]
+        body = self.failed(*missing)
+
+        self.assertTrue(body.startswith("## ❌ No plugin, skill or MCP server found"))
+        self.assertIn("@builder, your entry was read, but the check found nothing in `example/one`, `example/two` that", body)
+        self.assertIn("`.claude-plugin/plugin.json`", body)
+        self.assertNotIn("Expected format", body)
+        self.assertNotIn("artifact", body)
+        self.assertTrue(body.endswith("\n" + MODULE.COMMENT_MARKER))
+
+        mixed = self.failed(missing[0], "entry is not alphabetical")
+        self.assertTrue(mixed.startswith("## ❌ Contribution checks failed"))
+        self.assertIn("does not expose a recognized AI extension surface", mixed)
+
+    def test_other_reasons_do_not_blame_the_format(self):
+        body = self.failed("https://github.com/example/gone is not a reachable public GitHub repository")
+        self.assertIn("not a reachable public GitHub repository", body)
+        self.assertNotIn("Expected format", body)
 
     def test_failed_scan_check_links_sanitized_artifact_for_new_title(self):
         published = []

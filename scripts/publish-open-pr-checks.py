@@ -35,6 +35,10 @@ WORKFLOW_TEMPLATE = REPO_ROOT / "templates/hol-plugin-scanner.yml"
 WORKFLOW_TEMPLATE_URL = "https://github.com/hashgraph-online/awesome-ai-plugins/blob/main/templates/hol-plugin-scanner.yml"
 WORKFLOW_PATH = ".github/workflows/hol-plugin-scanner.yml"
 NAME_RE = re.compile(r"[A-Za-z0-9_.-]+")
+NO_SURFACE_RE = re.compile(
+    r"https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+) does not expose a recognized AI extension surface\b.*"
+)
+FORMAT_REASON_RE = re.compile(r"entries must use|alphabetical|duplicate|section", re.I)
 BRANCH_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._/-]{0,99}")
 RULE_RE = re.compile(r"[A-Z0-9_.-]{1,100}")
 PATH_RE = re.compile(r"[A-Za-z0-9_./+ -]{1,240}")
@@ -684,6 +688,45 @@ def footer_lines(run_url: str, artifact_prefix: str) -> list[str]:
     ]
 
 
+def unscanned_footer_lines() -> list[str]:
+    """Close a comment about a pull request that was not scanned, so there is no report to link."""
+
+    return [
+        "---",
+        "",
+        f"<sub>[Contribution requirements]({CONTRIBUTING_URL}) · [Scanner guide]({SCANNER_GUIDE_URL})</sub>",
+        "",
+        COMMENT_MARKER,
+    ]
+
+
+def no_surface_comment(mention: str | None, repositories: list[str]) -> str:
+    """Explain what a project needs when nothing in it can be added to an AI tool."""
+
+    names = ", ".join(f"`{name}`" for name in repositories)
+    return "\n".join([
+        "## ❌ No plugin, skill or MCP server found",
+        "",
+        addressed(mention, f"Your entry was read, but the check found nothing in {names} that people can add to an AI tool. "
+                  "This list only takes projects with one of the parts below."),
+        "",
+        "### How to fix it",
+        "",
+        "Add **one** of these to the default branch of your project:",
+        "",
+        "- **A plugin file**, for example `.claude-plugin/plugin.json` or `.codex-plugin/plugin.json`",
+        "- **An Agent Skill:** a `SKILL.md` in its own folder, outside `docs/` and `examples/`",
+        "- **An MCP server:** a `.mcp.json`, or a `README.md` that explains how to connect your MCP server",
+        "- **Install steps** in your `README.md`, for example `npx skills add owner/repo`",
+        "",
+        "Keep this pull request open. The check runs again every day, and right away when you push to this pull request.",
+        "",
+        "If your project is not made to be added to an AI tool, it does not fit this list, and you can close this pull request.",
+        "",
+        *unscanned_footer_lines(),
+    ])
+
+
 def scan_report_comment(
     result: dict[str, object],
     items: list[dict[str, object]],
@@ -802,28 +845,35 @@ def remediation_comment(
             "",
             addressed(mention, "No new Community Plugins entries require validation in this pull request. No action is needed."),
             "",
-            *footer_lines(run_url, "scan-findings-pr-"),
+            *unscanned_footer_lines(),
         ])
 
     reasons = result.get("failure_reasons")
-    reason_lines = [f"- {table_cell(item)}" for item in reasons if isinstance(item, str)] if isinstance(reasons, list) else []
-    return "\n".join([
+    texts = [item for item in reasons if isinstance(item, str)] if isinstance(reasons, list) else []
+    missing = [NO_SURFACE_RE.fullmatch(item) for item in texts]
+    if texts and all(missing):
+        return no_surface_comment(mention, list(dict.fromkeys(f"{match[1]}/{match[2]}" for match in missing)))
+
+    lines = [
         "## ❌ Contribution checks failed",
         "",
         addressed(mention, "The catalog entry needs a fix before it can be scanned:"),
         "",
-        *(reason_lines or [f"- {table_cell(summary)}"]),
+        *([f"- {table_cell(item)}" for item in texts] or [f"- {table_cell(summary)}"]),
         "",
-        "### ✍️ Expected format",
-        "",
-        "```markdown",
-        "- [Name](https://github.com/owner/repo) - description",
-        "```",
-        "",
-        "Put the entry in the correct section, keep it alphabetical, and avoid duplicates.",
-        "",
-        *footer_lines(run_url, "scan-findings-pr-"),
-    ])
+    ]
+    if any(FORMAT_REASON_RE.search(item) for item in texts or [summary]):
+        lines += [
+            "### ✍️ Expected format",
+            "",
+            "```markdown",
+            "- [Name](https://github.com/owner/repo) - description",
+            "```",
+            "",
+            "Put the entry in the correct section, keep it alphabetical, and avoid duplicates.",
+            "",
+        ]
+    return "\n".join([*lines, *unscanned_footer_lines()])
 
 
 def upsert_remediation_comment(
