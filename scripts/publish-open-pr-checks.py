@@ -654,11 +654,13 @@ def owner_handoff_section(items: list[dict[str, object]], pr_state: object, auth
     if not repos:
         return []
 
+    merged = pr_state == "merged"
+    verb = "claim" if merged else "verify ownership of"
+
     def links(names: list[str]) -> str:
-        return ", ".join(f"[claim `{repo}`]({handoff_link(CLAIM_URL, 'pr_open', claim=repo)})" for repo in names)
+        return ", ".join(f"[{verb} `{repo}`]({handoff_link(CLAIM_URL, 'pr_open', claim=repo)})" for repo in names)
 
     # Nobody can claim a project of another account before it is listed.
-    merged = pr_state == "merged"
     own = [repo for repo in repos
            if merged or (isinstance(author, str) and repo.split("/")[0].lower() == author.lower())]
     others = [repo for repo in repos if repo not in own]
@@ -670,7 +672,7 @@ def owner_handoff_section(items: list[dict[str, object]], pr_state: object, auth
         "",
     ]
     if own:
-        lines.append(f"- **Claim the listing** ({'now' if merged else 'now, active after the merge'}): {links(own)}")
+        lines.append(f"- **{'Claim the listing' if merged else 'Get a head start on your owner badge and project page'}**: {links(own)}")
     if others:
         lines.append(f"- **Your team's project?** Claim it after the merge: {links(others)}")
     return [*lines, "", CLAIM_BENEFITS]
