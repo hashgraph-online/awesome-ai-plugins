@@ -571,7 +571,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         body = self.render(self.scan_result(), "success", [self.scan_report(score=88, findings=[])])
 
         self.assertIn(MODULE.HANDOFF_HEADING, body)
-        self.assertIn("- **Your team's project?** Claim it after the merge: [claim `owner/plugin`]", body)
+        self.assertIn("- **Your team's project?** Claim it after the merge: [verify ownership of `owner/plugin`]", body)
         self.assertIn("https://hol.org/guard/plugins?claim=owner%2Fplugin&utm_source=github&utm_medium=pr_comment"
                       "&utm_campaign=agent_handoff&utm_content=pr_open", body)
         self.assertNotIn("guard/download", body)
@@ -580,7 +580,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
 
     def test_contributor_can_claim_an_own_project_before_the_merge(self):
         body = self.render({**self.scan_result(), "author_login": "Owner"}, "success", [self.scan_report(score=88)])
-        self.assertIn("- **Claim the listing** (now, active after the merge): [claim `owner/plugin`]", body)
+        self.assertIn("- **Get a head start on your owner badge and project page**: [verify ownership of `owner/plugin`]", body)
         self.assertLess(body.index("|"), body.index(MODULE.HANDOFF_HEADING))
         self.assertLess(body.index(MODULE.HANDOFF_HEADING), body.index("<details>"))
 
@@ -592,7 +592,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
     def test_handoff_follows_pull_request_state(self):
         merged = self.render({**self.scan_result(), "pr_state": "merged"}, "success",
                              [self.scan_report(score=88, findings=[])])
-        self.assertIn("**Claim the listing** (now)", merged)
+        self.assertIn("**Claim the listing**: [claim `owner/plugin`]", merged)
 
         closed = self.render({**self.scan_result(), "pr_state": "closed"}, "failure", [self.scan_report()])
         self.assertNotIn(MODULE.HANDOFF_HEADING, closed)
