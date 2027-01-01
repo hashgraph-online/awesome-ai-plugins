@@ -80,6 +80,28 @@ class ValidateContributionTests(unittest.TestCase):
                 pull_requests = MODULE.list_open_pull_requests("hashgraph-online/awesome-ai-plugins", 7)
             self.assertEqual([pull.number for pull in pull_requests], expected)
 
+    def test_open_pull_request_compares_exact_commit_from_renamed_fork(self) -> None:
+        catalog = "hashgraph-online/awesome-ai-plugins"
+        pull = MODULE.OpenPullRequest(
+            number=7,
+            title="Add example plugin",
+            head_repository="octocat/renamed-catalog-fork",
+            head_ref="add-plugin",
+            head_sha="a" * 40,
+            base_ref="main",
+            base_sha="b" * 40,
+        )
+        base_readme = "## Community Plugins\n\n### Tools & Integrations\n\n"
+        head_readme = base_readme + "- [Example Plugin](https://github.com/example/example-plugin) - An example plugin.\n"
+        with (
+            patch.object(MODULE, "github_json", return_value={"merge_base_commit": {"sha": "c" * 40}}) as compare,
+            patch.object(MODULE, "content_file", side_effect=[base_readme, head_readme]) as read_content,
+        ):
+            entries = MODULE.entries_for_open_pull_request(catalog, pull)
+        compare.assert_called_once_with(f"https://api.github.com/repos/{catalog}/compare/main...{pull.head_sha}")
+        self.assertEqual(read_content.call_args_list[-1].args, (pull.head_repository, "README.md", pull.head_sha))
+        self.assertEqual([entry.repo for entry in entries], ["example-plugin"])
+
     def test_repository_without_scanner_ci_is_valid_and_enters_scan_matrix(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             matrix_path = Path(directory) / "matrix.json"
@@ -118,6 +140,41 @@ class ValidateContributionTests(unittest.TestCase):
         ):
             evidence = MODULE.validate_ecosystem_entry(contribution(), "main")
         self.assertEqual(evidence.surfaces, ("herdr",))
+
+    def test_ecosystem_validation_accepts_documented_omp_plugin_install(self) -> None:
+        tree = {"tree": [{"path": "README.md"}]}
+        for readme in (
+            "```sh\n"
+            "omp plugin marketplace add https://github.com/example/example-plugin/releases/latest/download/marketplace.json\n"
+            "omp plugin install example-plugin@example-plugin\n"
+            "```",
+            "Run `omp plugin install example-plugin@community` to install.",
+        ):
+            with self.subTest(readme=readme), patch.object(
+                MODULE, "github_json", return_value=tree
+            ), patch.object(MODULE, "content_file", return_value=readme):
+                evidence = MODULE.validate_ecosystem_entry(contribution(), "main")
+                self.assertEqual(evidence.surfaces, ("documented-install",))
+
+    def test_ecosystem_validation_rejects_non_install_omp_examples(self) -> None:
+        tree = {"tree": [{"path": "README.md"}]}
+        for readme in (
+            "An OMP plugin for developers.",
+            "omp plugin marketplace add https://github.com/example/example-plugin/releases/latest/download/marketplace.json",
+            "omp plugin remove example-plugin@community",
+            "omp plugin install example-plugin",
+            "omp plugin install example-plugin@",
+            "omp plugin install @community",
+            "omp plugin install example-plugin@community@extra",
+            "other-omp plugin install example-plugin@community",
+            "echo omp plugin install example-plugin@community",
+            "omp plugin install\nexample-plugin@community",
+        ):
+            with self.subTest(readme=readme), patch.object(
+                MODULE, "github_json", return_value=tree
+            ), patch.object(MODULE, "content_file", return_value=readme):
+                with self.assertRaisesRegex(MODULE.ValidationError, "recognized AI extension surface"):
+                    MODULE.validate_ecosystem_entry(contribution(), "main")
 
     def test_large_recursive_tree_keeps_nested_skill_discovery(self) -> None:
         tree = (
