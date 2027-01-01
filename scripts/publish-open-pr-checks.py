@@ -44,6 +44,7 @@ REMEDIATION_RE = re.compile(r"[A-Za-z0-9 .,;:()'/-]{1,300}")
 GENERIC_REMEDIATION = "Review this rule at the reported location and fix it, or explain a false positive for maintainer review."
 SEVERITY_ORDER = ("critical", "high", "medium", "low", "info")
 SEVERITY_BADGES = {"critical": "🟣 critical", "high": "🔴 high", "medium": "🟠 medium", "low": "🟡 low", "info": "⚪ info"}
+GUARD_EXTENSION_URL = "https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/extensions/contributing.md"
 MAX_RULE_ROWS = 25
 MAX_LOCATION_ROWS = 50
 GITHUB_MARKDOWN_LIMIT = 65_535
@@ -460,11 +461,13 @@ def rule_rows(findings: list[dict[str, object]]) -> list[str]:
         if SEVERITY_ORDER.index(finding["severity"]) < SEVERITY_ORDER.index(entry["severity"]):
             entry["severity"] = finding["severity"]
     ordered = sorted(grouped.items(), key=lambda item: (SEVERITY_ORDER.index(item[1]["severity"]), -item[1]["count"], item[0]))
-    rows = ["| Severity | Rule | Hits | How to fix |", "| --- | --- | ---: | --- |"]
+    # A list, because a phone cuts off the last columns of a wide table.
+    rows = []
     for rule, entry in ordered[:MAX_RULE_ROWS]:
-        rows.append(f"| {SEVERITY_BADGES[entry['severity']]} | `{rule}` | {entry['count']} | {table_cell(entry['remediation'])} |")
+        hits = f" ×{entry['count']}" if entry["count"] > 1 else ""
+        rows.append(f"- **{SEVERITY_BADGES[entry['severity']]}** `{rule}`{hits}<br>{table_cell(entry['remediation'])}")
     if len(ordered) > MAX_RULE_ROWS:
-        rows.append(f"| | {len(ordered) - MAX_RULE_ROWS} more rules | | See the full report artifact. |")
+        rows.append(f"- {len(ordered) - MAX_RULE_ROWS} more rules: see the full report artifact.")
     return rows
 
 
@@ -756,14 +759,11 @@ def scan_report_comment(
     elif not passed:
         lines += ["", *rescan_section()]
     if guard_candidates:
-        lines += ["", "### Optional HOL Guard opportunity", "",
-                  "The public source README contains signals that may benefit from an optional "
-                  "[HOL Guard extension](https://github.com/hashgraph-online/hol-guard). "
-                  "This advisory does not affect the scanner score or merge decision.", ""]
-        for candidate in guard_candidates:
-            owner, repo = candidate["owner"], candidate["repo"]
-            signals = ", ".join(f"`{signal}`" for signal in candidate["signals"])
-            lines.append(f"- `{owner}/{repo}` signals {signals}")
+        names = ", ".join(f"`{candidate['owner']}/{candidate['repo']}`" for candidate in guard_candidates)
+        lines += ["", "### Optional: a HOL Guard extension", "",
+                  f"HOL Guard asks people before an AI agent runs a risky command. An extension tells it which "
+                  f"commands of {names} to ask about. "
+                  f"[How to write one]({GUARD_EXTENSION_URL}). It does not affect the score or the review."]
     scanner_ci = scanner_ci_section(result, items, passed)
     if scanner_ci:
         lines += ["", *scanner_ci]

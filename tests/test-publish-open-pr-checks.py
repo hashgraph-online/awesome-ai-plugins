@@ -298,7 +298,8 @@ class PublishOpenPrChecksTests(unittest.TestCase):
         self.assertIn("@builder", body)
         self.assertIn("12 more points", body)
         self.assertIn("| Source repository |", body)
-        self.assertIn("| Severity | Rule | Hits | How to fix |", body)
+        self.assertIn("- **🔴 high** `HARDCODED_SECRET`", body)
+        self.assertNotIn("| How to fix |", body)
         self.assertIn("`HARDCODED_SECRET`", body)
         self.assertIn("blob/" + "a" * 40 + "/src/config.py#L12", body)
         self.assertIn("×2", body)
@@ -353,10 +354,10 @@ class PublishOpenPrChecksTests(unittest.TestCase):
             reports=[self.scan_report(score=88, findings=[])],
             guard_candidates=[{"owner": "owner", "repo": "plugin", "signals": ("write-verification", "receipts")}],
         )
-        self.assertIn("Optional HOL Guard opportunity", body)
-        self.assertIn("`write-verification`", body)
-        self.assertIn("`receipts`", body)
-        self.assertIn("does not affect the scanner score or merge decision", body)
+        self.assertIn("### Optional: a HOL Guard extension", body)
+        self.assertIn("commands of `owner/plugin`", body)
+        self.assertNotIn("write-verification", body)
+        self.assertIn("does not affect the score or the review", body)
 
     def test_guard_detector_reads_only_public_readme_signals(self):
         encoded = MODULE.base64.b64encode(b"Writes use reconciliation and produce signed receipts.").decode()
@@ -489,7 +490,7 @@ class PublishOpenPrChecksTests(unittest.TestCase):
 
         output = published[0]["output"]
         self.assertEqual(output["title"], "Scan score 63 / 100 (needs 75)")
-        self.assertIn("| Severity | Rule | Hits | How to fix |", output["summary"])
+        self.assertIn("- **🔴 high** `HARDCODED_SECRET`", output["summary"])
         self.assertNotIn(MODULE.COMMENT_MARKER, output["summary"])
         upsert.assert_called_once()
 
