@@ -2,10 +2,8 @@
 """
 Post a claim notice on merged PRs that add plugins to the HOL catalog source.
 
-Direct claim links are emitted only for repositories already present in the live
-HOL Registry. Repositories that are merged into README.md but still waiting for
-Registry ingestion are called out as syncing so creators are not sent into a
-claim flow that cannot resolve their plugin yet.
+Merged catalog listings are enough to issue a claim link. Registry lookups only
+suppress redundant invitations for repositories whose ownership is verified.
 """
 
 import json
@@ -13,20 +11,45 @@ import os
 import re
 import sys
 import subprocess
+import random
+import time
 import urllib.request
 import urllib.error
-from urllib.parse import urlencode
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import urlencode, urlsplit
 
 # --- Config ---
-REGISTRY_API = os.environ.get("REGISTRY_API", "https://hol.org/registry/api/v1")
+REGISTRY_API = os.environ.get("REGISTRY_API", "https://hol.org/api/v1")
+CLAIM_STATUS_API = "https://hol.org/api/claims/status"
+# The only addresses a claim answer may add to a comment.
+LISTING_PATH = re.compile(r"/registry/plugins/[A-Za-z0-9._%-]{1,240}")
+REGISTRY_BROKER_API_KEY = os.environ.get("REGISTRY_BROKER_API_KEY", "")
 GH_TOKEN = os.environ.get("GH_TOKEN", "")
 PR_NUMBER = os.environ.get("PR_NUMBER", "")
 PR_TITLE = os.environ.get("PR_TITLE", "")
 PR_AUTHOR = os.environ.get("PR_AUTHOR", "")
 REPO_FULL = os.environ.get("GITHUB_REPOSITORY", "")
-MAX_CATALOG_PAGES = 100
+MAX_CATALOG_PAGES = 5
 MAX_COMMENT_PAGES = 20
 CATALOG_REPO_CACHE = {}
+REGISTRY_MAX_ATTEMPTS = 4
+REGISTRY_MAX_RETRY_DELAY = 60
+REGISTRY_RETRY_STATUSES = {429, 500, 502, 503, 504}
+NOTICE_DEFERRED = 75
+PR_AGENT_MARKED = False
+
+# Accounts whose repositories are maintained here; never mentioned as outside owners.
+MAINTAINER_OWNERS = {"hashgraph-online", "kantorcodes"}
+
+# Strict signs that a coding agent wrote or opened the pull request. These are a
+# floor: many agents leave none, and a miss only means the plain merge link.
+AGENT_BRANCH_PREFIXES = ("claude/", "codex/", "copilot/", "cursor/", "devin/", "jules/")
+AGENT_BODY_PATTERN = re.compile(
+    r"generated with|co-authored-by:\s*(claude|codex|copilot|cursor|devin)|\U0001F916",
+    re.IGNORECASE,
+)
 
 # Skip titles that aren't new plugin additions
 SKIP_PATTERNS = [
@@ -65,6 +88,10 @@ class RegistryCatalogFetchError(RuntimeError):
     """Raised when Registry catalog evidence is unavailable or incomplete."""
 
 
+class RegistryTemporarilyUnavailable(RegistryCatalogFetchError):
+    """Raised after bounded retries of a temporary Registry failure."""
+
+
 class GitHubCommentsFetchError(RuntimeError):
     """Raised when existing claim comments cannot be checked completely."""
 
@@ -77,7 +104,7 @@ DEFERRED_NOTICE_MARKERS = (
 )
 
 
-def claim_link(repo: str) -> str:
+def claim_link(repo: str, agent_marked: bool = False) -> str:
     return (
         "https://hol.org/guard/plugins?"
         + urlencode(
@@ -85,59 +112,121 @@ def claim_link(repo: str) -> str:
                 "claim": repo,
                 "utm_source": "github",
                 "utm_medium": "pr_comment",
-                "utm_campaign": "plugin_claim",
-                "utm_content": "merge_notice",
+                "utm_campaign": "agent_handoff" if agent_marked else "plugin_claim",
+                "utm_content": "merge_agent" if agent_marked else "merge_notice",
             }
         )
     )
 
 
-def build_comment_body(author: str, repositories=(), pending_repositories=()) -> str:
-    """Invite the author to verify ownership as soon as the catalog PR merges.
+def outside_owners(author: str, repositories) -> list[str]:
+    """Repository owners who did not open the pull request themselves."""
+
+    author_key = author.lower()
+    owners = {repo.split("/", 1)[0] for repo in repositories if "/" in repo}
+    return sorted(
+        owner
+        for owner in owners
+        if owner.lower() != author_key and owner.lower() not in MAINTAINER_OWNERS
+    )
+
+
+def is_agent_marked(pull: dict) -> bool:
+    head = pull.get("head")
+    branch = head.get("ref") if isinstance(head, dict) else ""
+    user = pull.get("user")
+    login = user.get("login") if isinstance(user, dict) else ""
+    body = pull.get("body") or ""
+    return (
+        (isinstance(branch, str) and branch.lower().startswith(AGENT_BRANCH_PREFIXES))
+        or (isinstance(login, str) and login.lower().endswith("[bot]"))
+        or (isinstance(body, str) and AGENT_BODY_PATTERN.search(body) is not None)
+    )
+
+
+def pull_request_is_agent_marked() -> bool:
+    """Best effort: a failed lookup only means the plain merge link."""
+
+    url = f"https://api.github.com/repos/{REPO_FULL}/pulls/{PR_NUMBER}"
+    data = api_request(url, headers={"Authorization": f"token {GH_TOKEN}"})
+    return isinstance(data, dict) and is_agent_marked(data)
+
+
+def claim_status(repository: str) -> dict:
+    """Ask hol.org whether the project already has a verified owner.
+
+    A contributor can claim before the merge, when no listing exists that could
+    show it. Without an answer the normal claim steps are sent.
+    """
+
+    url = f"{CLAIM_STATUS_API}?" + urlencode({"catalog": "plugins", "repository": repository})
+    data = api_request(url)
+    return data if isinstance(data, dict) and data.get("claimed") is True else {}
+
+
+def claimed_line(author: str, repository: str, listing) -> str:
+    """One line for a project that already has its owner."""
+
+    links = ["[Open your project page](https://hol.org/guard/plugins)"]
+    if isinstance(listing, str) and LISTING_PATH.fullmatch(listing):
+        links.insert(0, f"[See the listing](https://hol.org{listing})")
+    whose = "your" if repository.split("/")[0].lower() == author.lower() else "its"
+    return f"🎉 **`{repository}` is live**, and {whose} claim is active. {' · '.join(links)}"
+
+
+def build_comment_body(author: str, repositories=(), claimed=None) -> str:
+    """Tell the contributor that the project is live, and ask only for claims that are missing.
 
     Registry indexing is not a gate. A repository merged into the catalog
     source can be claimed before its public listing finishes syncing.
+
+    The marker must stay on its own line: a GitHub markdown HTML comment
+    consumes the whole line it appears on, so any content sharing that line
+    is emitted as raw text and its markdown (links, bold, code) never renders.
     """
 
-    claimable = sorted(set(repositories) | set(pending_repositories))
-    if not claimable:
-        return f"""<!-- hol-claim-notice -->
-🎉 Congrats @{author}, your plugin is live in the [HOL Registry](https://hol.org/registry/plugins) — and ownership is already verified!
-
-[Open your plugin dashboard](https://hol.org/guard/plugins)
-
-The listing shows its ✅ owner-verified badge, trust score, installs, and engagement."""
-
-    claim_links = "\n".join(
-        f"- [Verify ownership of `{repo}`]({claim_link(repo)})" for repo in claimable
-    )
-
-    return f"""<!-- hol-claim-notice -->
-🎉 Congrats @{author}, your plugin has been merged and is now listed in the [HOL Registry](https://hol.org/registry/plugins)!
-
-## Claim your plugin
-
-As the author, you can verify ownership to unlock:
-
-- **Owner-verified badge** on your plugin's registry listing
-- **Trust score** visibility and install analytics for your plugin
-- **Dashboard access** at [hol.org/guard/plugins](https://hol.org/guard/plugins) to track installs, trust, and engagement
-
-### How to claim
-
-{claim_links}
-
-Open your link and choose **"Continue with GitHub"**, using the GitHub account that maintains the repository. HOL requests only `read:user` and `user:email` — it does not request write access to your repositories.
-
-The whole process takes under 30 seconds, and your listing gets the ✅ owner-verified badge.
-
-If you have any questions, feel free to ask here or reach out at [support@hol.org](mailto:support@hol.org)."""
+    claimed = claimed or {}
+    claimable = sorted(set(repositories) - set(claimed))
+    parts = [claimed_line(author, repo, claimed[repo]) for repo in sorted(claimed)]
+    if claimable:
+        names = ", ".join(f"`{repo}`" for repo in claimable)
+        parts.append(f"🎉 **{names} {'is' if len(claimable) == 1 else 'are'} live** on "
+                     f"[HOL](https://hol.org/registry/plugins). Thank you for adding "
+                     f"{'it' if len(claimable) == 1 else 'them'}, @{author}!")
+        owners = outside_owners(author, claimable)
+        if owners:
+            parts.append(f"{' '.join(f'@{owner}' for owner in owners)}: this pull request listed your repository. "
+                         "If you maintain it, you can claim it with the link below.")
+        parts.append("## Claim your plugin")
+        parts.append("You get the verified owner badge, the page for your project, and a badge for your README. "
+                     "It is free, takes about 30 seconds with GitHub, and needs no write access.")
+        parts.extend(f"**[Claim `{repo}`]({claim_link(repo, PR_AGENT_MARKED)})**" for repo in claimable)
+    elif not claimed:
+        parts.append(f"🎉 Thank you, @{author}! Your plugin is live, and your claim is active. "
+                     "[Open your project page](https://hol.org/guard/plugins)")
+    return f"{MARKER}\n" + "\n\n".join(parts)
 
 
 MARKER = "<!-- hol-claim-notice -->"
 
 
-def api_request(url, headers=None, method="GET", data=None):
+def registry_retry_delay(attempt, retry_after=None):
+    """Use exponential backoff with jitter and respect Retry-After when valid."""
+    delay = 2 ** (attempt + 1) + random.uniform(0, 1)
+    if retry_after is not None:
+        try:
+            seconds = int(retry_after)
+        except (TypeError, ValueError):
+            try:
+                retry_at = parsedate_to_datetime(retry_after)
+                seconds = (retry_at - datetime.now(timezone.utc)).total_seconds()
+            except (TypeError, ValueError, OverflowError):
+                seconds = 0
+        delay = max(delay, seconds)
+    return delay
+
+
+def api_request(url, headers=None, method="GET", data=None, retry_registry=False):
     """Make an HTTP request and return parsed JSON."""
     req_headers = {"Accept": "application/json", "User-Agent": "hol-claim-notice/1.0"}
     if headers:
@@ -146,16 +235,40 @@ def api_request(url, headers=None, method="GET", data=None):
         data = json.dumps(data).encode("utf-8")
         req_headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, headers=req_headers, method=method, data=data)
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", errors="replace")
-        print(f"  HTTP {e.code} from {url}: {body[:200]}", file=sys.stderr)
-        return None
-    except Exception as e:
-        print(f"  Error fetching {url}: {e}", file=sys.stderr)
-        return None
+    if retry_registry and REGISTRY_BROKER_API_KEY:
+        target = urlsplit(url)
+        if (method != "GET" or target.scheme != "https" or target.netloc != "hol.org"
+                or target.path != "/api/v1/plugins/catalog"):
+            raise RegistryCatalogFetchError("Refusing to send the catalog key outside its read endpoint")
+        # urllib does not copy unredirected headers into redirected requests.
+        req.add_unredirected_header("x-api-key", REGISTRY_BROKER_API_KEY)
+    attempts = REGISTRY_MAX_ATTEMPTS if retry_registry and method == "GET" else 1
+    for attempt in range(attempts):
+        retry_after = None
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as error:
+            print(f"  HTTP {error.code} from {url}", file=sys.stderr)
+            retry_after = error.headers.get("Retry-After") if error.headers else None
+            error.close()
+            if attempts == 1 or error.code not in REGISTRY_RETRY_STATUSES:
+                return None
+        except (urllib.error.URLError, TimeoutError) as error:
+            print(f"  Error fetching {url}: {error}", file=sys.stderr)
+            if attempts == 1:
+                return None
+        except Exception as error:
+            print(f"  Error fetching {url}: {error}", file=sys.stderr)
+            return None
+
+        if attempt + 1 == attempts:
+            raise RegistryTemporarilyUnavailable("Registry retries exhausted")
+        delay = registry_retry_delay(attempt, retry_after)
+        if delay > REGISTRY_MAX_RETRY_DELAY:
+            raise RegistryTemporarilyUnavailable("Registry Retry-After exceeds retry budget")
+        print(f"  Retrying Registry request in {delay:.1f}s ({attempt + 2}/{attempts})", file=sys.stderr)
+        time.sleep(delay)
 
 
 def fetch_merged_pr_metadata():
@@ -177,40 +290,34 @@ def fetch_merged_pr_metadata():
 
 def should_skip_title(title: str) -> bool:
     """Return True if the PR title matches a non-plugin pattern."""
-    # `docs: add <plugin>` is a common legitimate contribution title. Allow it
+    # `docs: add/list <plugin>` are legitimate contribution titles. Allow them
     # through the title gate, while retaining specific docs-only exclusions below.
-    allow_docs_add = bool(re.match(r"^docs?:\s+add\b", title.strip(), re.IGNORECASE))
+    allow_docs_listing = bool(re.match(r"^docs?:\s+(?:add|list)\b", title.strip(), re.IGNORECASE))
     for pattern in SKIP_PATTERNS:
-        if pattern == r"^docs?:" and allow_docs_add:
+        if pattern == r"^docs?:" and allow_docs_listing:
             continue
         if re.search(pattern, title, re.IGNORECASE):
             return True
     return False
 
 
-def fetch_catalog_repos(owner_verified: bool = False):
-    """Fetch a complete Registry catalog repo set.
-
-    Missing/failed pages and pagination that exceeds the configured bound are
-    errors, not evidence that a repository is absent. This prevents transient
-    Registry failures from producing irreversible claim-notice markers.
-    """
-    cache_key = "owner_verified" if owner_verified else "all"
-    if os.environ.get("CLAIM_NOTICE_CACHE_CATALOG") == "1":
-        cached = CATALOG_REPO_CACHE.get(cache_key)
-        if cached is not None:
-            return cached
+def fetch_catalog_repos(repository: str):
+    """Look up verified ownership for one repository, never the full catalog."""
+    cache_key = normalize_repo_url(repository)
+    cached = CATALOG_REPO_CACHE.get(cache_key)
+    if cached is not None:
+        return cached
 
     repos = set()
     cursor = None
     seen_cursors = set()
-    base_url = f"{REGISTRY_API}/plugins/catalog?limit=50"
-    if owner_verified:
-        base_url += "&ownerVerified=true"
+    base_url = f"{REGISTRY_API}/plugins/catalog?" + urlencode(
+        {"limit": 50, "q": cache_key, "ownerVerified": "true"}
+    )
 
     for page_index in range(MAX_CATALOG_PAGES):
         url = base_url if not cursor else f"{base_url}&cursor={cursor}"
-        data = api_request(url)
+        data = api_request(url, retry_registry=True)
         if not isinstance(data, dict) or not isinstance(data.get("items"), list):
             raise RegistryCatalogFetchError(
                 f"registry catalog page {page_index + 1} unavailable"
@@ -219,17 +326,16 @@ def fetch_catalog_repos(owner_verified: bool = False):
         for plugin in data["items"]:
             if not isinstance(plugin, dict):
                 continue
-            repo = plugin.get("sourceRepo") or plugin.get("repository") or ""
+            repo = plugin.get("repository") or plugin.get("sourceRepo") or ""
             if not isinstance(repo, str):
                 continue
-            repo = repo.replace("https://github.com/", "").strip()
-            if repo:
-                repos.add(repo.lower())
+            if (repo and normalize_repo_url(repo) == cache_key
+                    and plugin.get("ownerVerified") is True):
+                repos.add(cache_key)
 
         next_cursor = data.get("nextCursor")
         if not next_cursor:
-            if os.environ.get("CLAIM_NOTICE_CACHE_CATALOG") == "1":
-                CATALOG_REPO_CACHE[cache_key] = repos
+            CATALOG_REPO_CACHE[cache_key] = repos
             return repos
         if not isinstance(next_cursor, str):
             raise RegistryCatalogFetchError(
@@ -330,9 +436,57 @@ def parse_pr_diff_for_repos():
     }
 
 
+def catalog_source_repos():
+    """Read repository identities from listings in the trusted base checkout."""
+    root = Path(__file__).resolve().parents[1]
+    with open(root / "README.md", encoding="utf-8") as readme:
+        content = readme.read()
+    # Only Community Plugins feeds the catalog; navigation and related links
+    # do not create registry listings that an owner can claim.
+    catalog_lines = []
+    in_catalog = False
+    for line in content.splitlines():
+        if line.startswith("## "):
+            in_catalog = line.strip() == "## Community Plugins"
+        elif in_catalog:
+            catalog_lines.append(line)
+    content = "\n".join(catalog_lines)
+    links = re.findall(
+        r"^\s*-\s+\[[^\]]+\]\((https://github\.com/|\./plugins/)"
+        r"([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)",
+        content, re.MULTILINE | re.IGNORECASE,
+    )
+    repos = set()
+    for prefix, repo in links:
+        if prefix.lower().startswith("https://"):
+            repos.add(normalize_repo_url(repo))
+            continue
+        manifest_path = (root / "plugins" / repo / ".codex-plugin" / "plugin.json").resolve()
+        if not manifest_path.is_relative_to((root / "plugins").resolve()):
+            raise OSError("Local plugin listing points outside the plugin catalog")
+        try:
+            with open(manifest_path, encoding="utf-8") as manifest_file:
+                manifest = json.load(manifest_file)
+        except FileNotFoundError:
+            # Imported listings can retain local links without bundling files.
+            # Their absence must not block unrelated GitHub listing notices.
+            continue
+        except (ValueError, TypeError) as error:
+            raise OSError(f"Invalid local plugin metadata for {repo}") from error
+        upstream = manifest.get("repository") if isinstance(manifest, dict) else None
+        if not isinstance(upstream, str) or not re.fullmatch(
+            r"(?:https://github\.com/)?[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?",
+            upstream, re.IGNORECASE,
+        ):
+            raise OSError(f"Local plugin listing has no GitHub repository identity: {repo}")
+        repos.add(normalize_repo_url(upstream))
+    return repos
+
+
 def has_existing_claim_comment():
     """Check if the PR already has a claim-notice or manual claim comment."""
     headers = {"Authorization": f"token {GH_TOKEN}"}
+    deferred_notice = None
     for page in range(1, MAX_COMMENT_PAGES + 1):
         url = (
             f"https://api.github.com/repos/{REPO_FULL}/issues/{PR_NUMBER}/comments"
@@ -349,41 +503,79 @@ def has_existing_claim_comment():
             body = comment.get("body") or ""
             if MARKER in body:
                 if any(marker in body for marker in DEFERRED_NOTICE_MARKERS):
-                    return {"id": comment.get("id"), "deferred": True}
+                    deferred_notice = {"id": comment.get("id"), "deferred": True}
+                    continue
                 return True
             # Also detect manual claim comments posted before automation
             if "Claim your plugin" in body and "hol.org/guard/plugins" in body:
                 return True
         if len(comments) < 100:
-            return False
+            return deferred_notice or False
 
     raise GitHubCommentsFetchError(
         f"comments exceeded {MAX_COMMENT_PAGES} pages"
     )
 
 
-def post_comment(author: str, repositories=(), pending_repositories=()):
+# Words shown in each notice until their end date. See announcement_text.
+ANNOUNCEMENT_PATH = Path(__file__).resolve().parents[1] / ".github" / "announcement.json"
+
+
+def announcement_text(now=None) -> str:
+    """The current announcement, or "" when there is none or it has ended.
+
+    The file holds `{"phases": [{"until": "2027-01-13T19:00:00Z", "text": "..."}]}`,
+    earliest end first. The first phase that has not ended counts. A mistake
+    in the file must not cost anyone the claim link, so it only warns.
+    """
+
+    try:
+        data = json.loads(ANNOUNCEMENT_PATH.read_text(encoding="utf-8"))
+        phases = [
+            (
+                datetime.strptime(phase["until"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc),
+                phase["text"].strip(),
+            )
+            for phase in data["phases"]
+        ]
+    except FileNotFoundError:
+        return ""
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
+        print(f"::warning::No announcement in the claim notice: {type(error).__name__}")
+        return ""
+    now = now or datetime.now(timezone.utc)
+    return next((text for until, text in phases if now < until), "")
+
+
+def with_announcement(body: str) -> str:
+    """Put the announcement below the news about the project."""
+
+    text = announcement_text()
+    return f"{body}\n\n---\n\n{text}" if text else body
+
+
+def post_comment(author: str, repositories=(), claimed=None):
     """Post the claim notice comment on the PR, tagging the author."""
     url = f"https://api.github.com/repos/{REPO_FULL}/issues/{PR_NUMBER}/comments"
     headers = {"Authorization": f"token {GH_TOKEN}"}
-    body = build_comment_body(author, repositories, pending_repositories)
+    body = with_announcement(build_comment_body(author, repositories, claimed))
     result = api_request(url, headers=headers, method="POST", data={"body": body})
     return result is not None
 
 
-def update_comment(comment_id, author: str, repositories=()) -> bool:
+def update_comment(comment_id, author: str, repositories=(), claimed=None) -> bool:
     """Replace a deferred sync notice with a claim link."""
     if not isinstance(comment_id, int):
         return False
     url = f"https://api.github.com/repos/{REPO_FULL}/issues/comments/{comment_id}"
     headers = {"Authorization": f"token {GH_TOKEN}"}
-    body = build_comment_body(author, repositories)
+    body = with_announcement(build_comment_body(author, repositories, claimed))
     result = api_request(url, headers=headers, method="PATCH", data={"body": body})
     return result is not None
 
 
 def main():
-    global PR_AUTHOR, PR_TITLE
+    global PR_AUTHOR, PR_TITLE, PR_AGENT_MARKED
 
     # Validate required environment variables
     missing = []
@@ -406,11 +598,6 @@ def main():
 
     print(f'PR #{PR_NUMBER}: "{PR_TITLE}" by @{PR_AUTHOR}')
 
-    # 1. Skip non-plugin PRs
-    if should_skip_title(PR_TITLE):
-        print("  Skipping: non-plugin PR title pattern")
-        return 0
-
     if PR_AUTHOR in ("kantorcodes", "github-actions[bot]"):
         print("  Skipping: bot/owner PR")
         return 0
@@ -426,6 +613,11 @@ def main():
     except GitHubCommentsFetchError as error:
         print(f"  Existing claim comment check failed: {error}", file=sys.stderr)
         return 1
+
+    # Recover an existing deferred notice even if its PR title was later edited.
+    if not existing_notice and should_skip_title(PR_TITLE):
+        print("  Skipping: non-plugin PR title pattern")
+        return 0
 
     # 3. Parse PR diff for GitHub repo URLs
     try:
@@ -443,87 +635,63 @@ def main():
 
     print(f"  Found repos in diff: {', '.join(pr_repos)}")
 
-    # 4. Fetch a complete Registry snapshot. A failed/partial snapshot is not
-    # evidence that a repository is still syncing, so fail closed without
-    # posting a marker and allow a later workflow dispatch to recover.
-    print("  Fetching registry catalog...")
+    # Only invite repositories present in the trusted, merged catalog source.
     try:
-        registry_repos = fetch_catalog_repos(owner_verified=False)
-    except RegistryCatalogFetchError as error:
-        print(f"  Registry catalog fetch failed: {error}", file=sys.stderr)
+        matched = pr_repos & catalog_source_repos()
+    except OSError as error:
+        print(f"  Could not read merged catalog source: {error}", file=sys.stderr)
         return 1
-    print(f"  Registry has {len(registry_repos)} plugins")
-
-    # 5. Split live Registry repos from catalog-source repos that are still syncing.
-    live_repos = pr_repos & registry_repos
-    pending_repos = set()
-    missing_from_registry = pr_repos - live_repos
-    if missing_from_registry:
-        print("  Some repos are not in the registry yet, checking local README.md...")
-        readme_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "README.md")
-        if os.path.exists(readme_path):
-            readme_content = open(readme_path, encoding="utf-8").read().lower()
-            pending_repos = {
-                repo
-                for repo in missing_from_registry
-                if re.search(
-                    r"(?<![A-Za-z0-9_.-])"
-                    + re.escape(repo.lower())
-                    + r"(?![A-Za-z0-9_.-])",
-                    readme_content,
-                )
-            }
-            if pending_repos:
-                print(f"  Pending registry sync: {', '.join(sorted(pending_repos))}")
-
-    if not live_repos and not pending_repos:
-        print("  Skipping: none of the PR repos are in the registry or merged catalog source")
+    if not matched:
+        print("  Skipping: none of the PR repos are listed in the merged catalog source")
         return 0
 
-    if live_repos:
-        print(f"  Live in registry: {', '.join(sorted(live_repos))}")
-
-    # 6. Check owner verification only for repos actually live in the Registry.
+    # Ownership is enforced by the claim flow. This optional query only avoids
+    # redundant invitations; unavailable Registry evidence must not drop notices.
     already_verified = set()
-    if live_repos:
-        print("  Checking owner verification status...")
+    for repo in sorted(matched):
         try:
-            verified_repos = fetch_catalog_repos(owner_verified=True)
+            already_verified |= fetch_catalog_repos(repo)
         except RegistryCatalogFetchError as error:
-            print(
-                f"  Owner-verification catalog fetch failed: {error}",
-                file=sys.stderr,
-            )
-            return 1
-        already_verified = live_repos & verified_repos
+            print(f"::warning::Owner verification lookup unavailable for {repo}: {error}; including its claim/dashboard link.")
 
-    claimable_repos = (live_repos | pending_repos) - already_verified
-    if already_verified:
-        print(f"  Already verified: {', '.join(sorted(already_verified))}")
+    claimed = {}
+    for repo in sorted(matched):
+        status = claim_status(repo)
+        if status or repo in already_verified:
+            claimed[repo] = status.get("listing")
+
+    claimable_repos = matched - set(claimed)
+    PR_AGENT_MARKED = bool(claimable_repos) and pull_request_is_agent_marked()
+    if claimed:
+        print(f"  Already claimed: {', '.join(sorted(claimed))}")
 
     if not claimable_repos:
         if isinstance(existing_notice, dict) and existing_notice.get("deferred"):
             print("  Clearing deferred notice; repositories are already verified")
-            if update_comment(existing_notice.get("id"), PR_AUTHOR, set()):
+            if update_comment(existing_notice.get("id"), PR_AUTHOR, set(), claimed):
                 print("  ✅ Deferred notice cleared")
                 return 0
             print("  ❌ Failed to clear deferred notice")
             return 1
-        print("  Skipping: all matched repos are already owner-verified")
-        return 0
+        print("  Posting verified-owner dashboard notice...")
+        if post_comment(PR_AUTHOR, set(), claimed):
+            print("  ✅ Dashboard notice posted successfully")
+            return 0
+        print("  ❌ Failed to post dashboard notice")
+        return 1
 
     # 7. Post or replace the comment. Catalog-source repos are claimable
     # before the public Registry listing finishes indexing.
     if isinstance(existing_notice, dict) and existing_notice.get("deferred"):
         print("  Replacing deferred claim notice...")
-        if update_comment(existing_notice.get("id"), PR_AUTHOR, claimable_repos):
+        if update_comment(existing_notice.get("id"), PR_AUTHOR, claimable_repos, claimed):
             print("  ✅ Comment updated successfully")
             return 0
         print("  ❌ Failed to update comment")
         return 1
 
     print("  Posting claim notice comment...")
-    if post_comment(PR_AUTHOR, claimable_repos):
+    if post_comment(PR_AUTHOR, claimable_repos, claimed):
         print("  ✅ Comment posted successfully")
         return 0
 
@@ -532,4 +700,5 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    result = main()
+    sys.exit(0 if result == NOTICE_DEFERRED else result)
