@@ -1091,7 +1091,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [OpenSea Skills](https://github.com/ProjectOpenSea/opensea-skill) - Five Agent Skills for OpenSea data, Seaport trading, ERC20 swaps, wallet signing, and ERC-8257 tool development.
 - [opus-ollama](https://github.com/rsreeju/opus-ollama) - Claude Code skill where Opus plans and a tool-less Ollama model (local or cloud) writes the code through a path-allowlisted script.
 - [Orbi](https://github.com/orbi-build/orbi) - Plugin and agent skills for Claude Code, Codex, Cursor, GitHub Copilot and Pi that draft GitHub Issues with testable acceptance criteria and, in repositories that run the open-source Orbi agent, hand them off to be implemented, tested, reviewed by a separate AI session and merged.
-- [OrchestKit](https://github.com/yonatangross/orchestkit) - Plugin for Claude Code that runs tests before commits, supports code review and verification, and checks shell commands with hooks.
+- [OrchestKit](https://github.com/yonatangross/orchestkit) - Plugin for Claude Code with skills and agents for planning, building, testing and reviewing code.
 - [Orchestrate Task Force](https://github.com/alexpsz/orchestrate-task-force) - Task orchestration skill for Codex Desktop, Claude Code, and Google Antigravity, with visible task ownership, scoped parallel work, and integrated review.
 - [orchflows](https://github.com/DanMcInerney/orchflows) - Use 2 simple skills to build complex, composable workflows for task-specific jobs.
 - [Orka](https://github.com/ugorur/orka) - Orchestrates headless coding-agent CLIs (Codex, Grok, Claude Code, Cursor, Gemini, OpenCode, Copilot) as a team in isolated git worktrees, with cross-model review, QA and a scored run ledger.
