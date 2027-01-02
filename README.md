@@ -2407,6 +2407,7 @@ plugin tutorial](https://github.com/deepseek-ai/deepseek-harness/blob/master/doc
 and the [`dsh-plugin` community topic](https://github.com/topics/dsh-plugin) before
 submitting a repository.
 
+- [cute-fat-fish-pet](https://github.com/12we21/cute-fat-fish-pet) - Desktop pet plugin for DeepSeek Harness (also a standalone Windows app): a chibi blue-haired maid with 106 hand-drawn transparent animations who chats through local Ollama or any OpenAI-compatible backend, optionally comments on your screen, and does offline speech recognition; MIT. Install with `dsh plugin add github:12we21/cute-fat-fish-pet`.
 - [dsh-academic-workbench](https://github.com/PerryLink/dsh-academic-workbench) - Academic research workbench for DeepSeek Harness that registers submission, grant and ethics and systematic-review skills orchestrating preflight, NSFC, IRB, DMP and dataset checks and evidence packages.
 - [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) - DeepSeek Harness plugin providing persistent team agents with per-member memory, Channels, and durable Task Threads.
 - [dsh-ap-three-way](https://github.com/PerryLink/dsh-ap-three-way) - AP invoice, PO and GRN three-way matching for DeepSeek Harness with tolerance policy and exception workpaper output.
