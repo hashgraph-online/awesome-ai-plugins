@@ -2057,6 +2057,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [opencode-stay-awake](https://github.com/AuroraAeon/opencode-stay-awake) - OpenCode plugin that holds a system sleep inhibitor while a session is running, using caffeinate on macOS and systemd-inhibit on Linux, and releases it as soon as the work finishes.
 - [opencode-visual-cache](https://github.com/Hotakus/opencode-visual-cache) - OpenCode TUI plugin that displays real-time token cache hit rate, token usage, cost savings, and provider balance in a sidebar.
 - [opencode-visualiser](https://github.com/psinetron/opencode-visualiser) - OpenCode plugin that renders live agent sessions as an animated pixel-art office with per-agent characters.
+- [OpenFigma MCP](https://github.com/mishafyi/OpenFigma-MCP) - MCP server: lets Claude Code, Codex, Cursor and other agents read and edit the files open in the Figma desktop app, through a plugin of its own; no API key and no monthly limit.
 - [OpenProject Codex](https://github.com/varaprasadreddy9676/openproject-codex-plugin) - OpenProject integration for Codex with project, team, work package, bulk workflow, boards, wiki, meeting, attachment, and reporting support.
 - [OpenZine](https://github.com/JosssphZhou/openzine) - Agent skill for Claude Code and Codex that turns a PDF or a folder of page images into a page-turning 3D booklet, saved as one offline HTML file.
 - [Ophis](https://github.com/ophis-fi/skills) - Onchain token swaps for Codex via the hosted Ophis MCP server, MEV-protected and gasless, built on CoW Protocol.
