@@ -2492,6 +2492,7 @@ submitting a repository.
 - [dsh-icd-rule-check](https://github.com/PerryLink/dsh-icd-rule-check) - Checks ICD combination-code and dagger/asterisk pairing consistency for DeepSeek Harness against GB/T 14396-2016 and public usage notes, reporting discrepancies only.
 - [dsh-ifc-qto](https://github.com/PerryLink/dsh-ifc-qto) - IFC element and quantity inventory with CSV takeoff for DeepSeek Harness.
 - [dsh-im-companion](https://github.com/FeatherHunter/dsh-im-companion) - Workspace presence companion for dsh-im: see which workspaces have an assistant on duty and whether they are online.
+- [dsh-image-gen](https://github.com/GooDAnDReaDY/dsh-image-gen) - DeepSeek Harness plugin adding image generation across eight providers plus background removal, upscaling, vectorizing, and image blending tools.
 - [dsh-image-integrity](https://github.com/PerryLink/dsh-image-integrity) - Checks images for duplicated or mirrored regions within or across figures using zero-dependency PNG decoding, block fingerprints and NCC confirmation for DeepSeek Harness, plus REP and SARIF reports.
 - [dsh-imagegen-video](https://github.com/q253595422/dsh-imagegen-video) - DeepSeek Harness plugin for image and video generation with an infinite canvas, storyboard nodes, and local clip stitching.
 - [dsh-import-customs-check](https://github.com/PerryLink/dsh-import-customs-check) - Cross-checks import documents (invoice, packing list, bill of lading, customs declaration) for field consistency and the 12 customs declaration elements.
