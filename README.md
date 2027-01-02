@@ -547,6 +547,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 
 
 </details>
+- [SameFont AI](https://github.com/windycylind/samefont-ai-mcp) - MCP server and Agent Skills for planning font-preserving image text edits, text removal, and zero-upload browser redaction.
 
 
 ### Development & Workflow
