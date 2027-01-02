@@ -2629,6 +2629,7 @@ submitting a repository.
 - [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) - Runs isolated install-and-smoke test drives for DeepSeek Harness plugins, verifying bundle patch layers and boot logs and recording structured pass/fail matrices.
 - [dsh-translate](https://github.com/PerryLink/dsh-translate) - Full-page translation for the DeepSeek Harness web GUI using your own model route while preserving code, paths, commands, identifiers, numbers and product names.
 - [dsh-travel-recon](https://github.com/PerryLink/dsh-travel-recon) - Travel-order, invoice and card ingest with deduplication, three-way matching, read-only policy checks and ledger export for DeepSeek Harness.
+- [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - DeepSeek Harness terminal interface with streaming output, double-Esc session rewind and a live context progress bar.
 - [dsh-ui-usage-billing](https://github.com/kenz1117/dsh-ui-usage-billing) - Usage billing dashboard for DeepSeek Harness with sidebar cost metrics, session-log aggregation, and multi-provider pricing.
 - [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) - Gives text-only DeepSeek Harness agents image understanding through a built-in no-key vision chain plus fourteen tools for Q&A, grounding, OCR, crop, screenshots and pixel diff.
 - [dsh-voice-mode](https://github.com/qishuilalala/dsh-voice-mode) - Full-duplex voice plugin for DeepSeek Harness: local streaming speech-to-text into drafts, sentence-by-sentence read-aloud with live captions, and barge-in.
