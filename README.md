@@ -2556,6 +2556,7 @@ submitting a repository.
 - [dsh-plugin-gating-hub](https://github.com/Noob-stupid/dsh-plugin-gating-hub) - DSH plugin adding framework-upgrade safety checks, rollback, plugin gating, and a multi-source plugin and skill marketplace.
 - [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) - Practical guide to DeepSeek Harness plugin and extension quality, covering ENTRY, FLOW, and BOOST checks, host-version deltas, and composition evidence.
 - [dsh-plugin-hub](https://github.com/wingsky-1/dsh-plugin-hub) - Plugin collection for the DeepSeek Harness web GUI: task notifications, provider usage tracking, MCP management, and LAN access.
+- [dsh-plugin-kit](https://github.com/hyzyn/dsh-plugin-kit) - DeepSeek Harness web interface plugins for MCP configuration, remote terminals, file transfers, containers, RSS feeds, search, profiles and Codegraph.
 - [dsh-plugin-mcp-guard](https://github.com/SSHOOTING/dsh-plugin-mcp-guard) - Read-only DSH command that audits configured MCP servers for risky settings without connecting to them.
 - [dsh-plugin-safe-route](https://github.com/SSHOOTING/dsh-plugin-safe-route) - Read-only DSH command that audits model routes used in a session against a configurable allowlist.
 - [dsh-plugin-session-archive](https://github.com/SSHOOTING/dsh-plugin-session-archive) - Read-only DSH command that exports the current session as redacted Markdown or JSON.
