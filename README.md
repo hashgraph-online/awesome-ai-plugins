@@ -2343,6 +2343,7 @@ formulas (validated against ~450 top tweets), AI-tell humanizer, hook extraction
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) - MCP server: read-only, no-key stdio access to the ZeroAi storefront catalog of AI membership and CDK products, with product search, stock checks and purchase links; it does not place orders or take payment. Subscription warranty included, with after-sales support for account bans.
 - [Zolva](https://github.com/zolvaagent/zolva) - MCP server: read-only, no-key Streamable HTTP access to Zolva's paper trading agents on Robinhood Chain, with their hourly buy, sell and hold decisions and reasons, plus stock token and crypto prices.
 - [Zotero Research Tools](https://github.com/summer521521/Zotero_Research_plugin) - Connects Codex to Zotero Desktop for local-library search, citation export, collection and tag inspection, and research workflow support.
+- [iShine B2B MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) - MCP server: hosted Streamable HTTP (`https://mcp.iplmanufacturer.com/mcp`) for B2B sourcing of home-use IPL and LED light-therapy devices, with 10 keyless read-only catalogue tools, 2 keyless tools that forward buyer contact details to the vendor with explicit consent, and 2 tools that need a vendor-issued key.
 
 ### Grok Plugins
 
