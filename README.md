@@ -1087,6 +1087,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [opencode-synced](https://github.com/iHildy/opencode-synced) - OpenCode plugin that syncs global configuration and skills across machines via Git, with optional sessions and secrets for private repositories.
 - [opencode-toolrouter](https://github.com/Nsilswal/opencode-toolrouter) - OpenCode plugin that uses TypeSafe's Jev to send the model only the MCP tools each request needs, cutting tool-schema tokens per model call by about 92% in a 296-tool benchmark.
 - [opencode-weave](https://github.com/weave-io/weave) - OpenCode plugin providing multi-agent orchestration with specialized agents, category task dispatch, and background sub-agent execution.
+- [openjev](https://github.com/darwintechlab/openjev) - OpenCode plugin that adds confidence-scored decision tools for safety checks, routing, triage, and review verdicts.
 - [OpenQodex](https://github.com/openqodex/openqodex) - Open source AI code review for coding agents: a separate reviewer process checks each change before git push, with plugins for Claude Code, Codex, and Cursor.
 - [OpenSea Skills](https://github.com/ProjectOpenSea/opensea-skill) - Five Agent Skills for OpenSea data, Seaport trading, ERC20 swaps, wallet signing, and ERC-8257 tool development.
 - [opus-ollama](https://github.com/rsreeju/opus-ollama) - Claude Code skill where Opus plans and a tool-less Ollama model (local or cloud) writes the code through a path-allowlisted script.
